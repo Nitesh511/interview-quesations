@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>60 JavaScript interview questions with pictures | Interview Board</title>
+<meta name="description" content="JavaScript interview questions from basic to hard: Closures, this, promises, event loop. Every answer is a picture that plays step by step.">
+<meta name="author" content="Nitesh Karki">
+<meta property="og:title" content="60 JavaScript interview questions with pictures | Interview Board">
+<meta property="og:description" content="JavaScript interview questions from basic to hard: Closures, this, promises, event loop. Every answer is a picture that plays step by step.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('interview-board-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="topic">
+<a class="skip" href="#main">Go to the content</a>
+<header class="top">
+<a class="brand" href="index.html">Interview Board</a>
+<nav class="top-nav" id="top-nav" aria-label="Main">
+<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: JavaScript</button><noscript><a href="index.html#topics">Topics</a></noscript>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html" aria-current="page">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+</nav>
+<button class="theme" type="button" aria-label="Change to dark"></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
+</header>
+<main id="main" tabindex="-1" style="outline:0">
+<div class="learn">
+<div class="learn-head"><h1>JavaScript</h1><p data-known>60 questions</p><span class="known-line" style="--done:0"></span><button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All questions</button></div>
+<nav class="q-list" id="q-list" aria-label="JavaScript questions">
+<div class="q-find"><label class="find"><span class="sr">Search the questions</span><input class="field" type="search" placeholder="Search 60 questions" autocomplete="off"></label><fieldset class="seg"><legend class="sr">Level</legend><label><input type="radio" name="level" value="" checked><span>All</span></label><label><input type="radio" name="level" value="1"><span>Basic</span></label><label><input type="radio" name="level" value="2"><span>Medium</span></label><label><input type="radio" name="level" value="3"><span>Hard</span></label></fieldset></div>
+<div class="q-scroll"><h3 class="q-group">Basic <span>22</span></h3>
+<ol><li><a class="q-link" href="#data-types"><span class="q-num">1</span><span>What data types does JavaScript have?</span></a></li>
+<li><a class="q-link" href="#equality"><span class="q-num">2</span><span>What is the difference between == and ===?</span></a></li>
+<li><a class="q-link" href="#coercion"><span class="q-num">3</span><span>Why is &#39;5&#39; + 1 equal to &#39;51&#39;, but &#39;5&#39; - 1 equal to 4?</span></a></li>
+<li><a class="q-link" href="#falsy"><span class="q-num">4</span><span>Which values are falsy in JavaScript?</span></a></li>
+<li><a class="q-link" href="#var-let-const"><span class="q-num">5</span><span>What is the difference between var, let and const?</span></a></li>
+<li><a class="q-link" href="#es6-features"><span class="q-num">6</span><span>Which new features came with ES6? What came after it?</span></a></li>
+<li><a class="q-link" href="#null-undefined"><span class="q-num">7</span><span>What is the difference between null and undefined?</span></a></li>
+<li><a class="q-link" href="#scope"><span class="q-num">8</span><span>What is scope, and what is the scope chain?</span></a></li>
+<li><a class="q-link" href="#value-reference"><span class="q-num">9</span><span>What happens when you copy a number, and when you copy an object?</span></a></li>
+<li><a class="q-link" href="#arrow-functions"><span class="q-num">10</span><span>How is an arrow function different from a normal function?</span></a></li>
+<li><a class="q-link" href="#callback"><span class="q-num">11</span><span>What is a callback, and what is a higher-order function?</span></a></li>
+<li><a class="q-link" href="#map-filter-reduce"><span class="q-num">12</span><span>What do map, filter and reduce do?</span></a></li>
+<li><a class="q-link" href="#map-foreach"><span class="q-num">13</span><span>What is the difference between map and forEach?</span></a></li>
+<li><a class="q-link" href="#slice-splice"><span class="q-num">14</span><span>What is the difference between slice and splice?</span></a></li>
+<li><a class="q-link" href="#for-in-for-of"><span class="q-num">15</span><span>What is the difference between for...in and for...of?</span></a></li>
+<li><a class="q-link" href="#spread-rest"><span class="q-num">16</span><span>What is the difference between spread and rest? Both are three dots.</span></a></li>
+<li><a class="q-link" href="#destructuring"><span class="q-num">17</span><span>What is destructuring? How do you rename a field and give a default?</span></a></li>
+<li><a class="q-link" href="#nullish"><span class="q-num">18</span><span>What is the difference between || and ??, and what does ?. do?</span></a></li>
+<li><a class="q-link" href="#timers"><span class="q-num">19</span><span>What is the difference between setTimeout and setInterval?</span></a></li>
+<li><a class="q-link" href="#call-stack"><span class="q-num">20</span><span>What is the call stack?</span></a></li>
+<li><a class="q-link" href="#query-selector"><span class="q-num">21</span><span>What is the difference between querySelector and querySelectorAll?</span></a></li>
+<li><a class="q-link" href="#prevent-stop"><span class="q-num">22</span><span>What is the difference between preventDefault and stopPropagation?</span></a></li></ol>
+<h3 class="q-group">Medium <span>29</span></h3>
+<ol><li><a class="q-link" href="#hoisting"><span class="q-num">23</span><span>What is hoisting?</span></a></li>
+<li><a class="q-link" href="#execution-context"><span class="q-num">24</span><span>What is an execution context?</span></a></li>
+<li><a class="q-link" href="#dead-zone"><span class="q-num">25</span><span>What is the temporal dead zone?</span></a></li>
+<li><a class="q-link" href="#closure"><span class="q-num">26</span><span>What is a closure? Give an example.</span></a></li>
+<li><a class="q-link" href="#loop-closure"><span class="q-num">27</span><span>Why does a loop with var and setTimeout print 3 3 3? How do you fix it?</span></a></li>
+<li><a class="q-link" href="#array-mutation"><span class="q-num">28</span><span>Which array methods change the original array, and which give a new one?</span></a></li>
+<li><a class="q-link" href="#shallow-deep-copy"><span class="q-num">29</span><span>What is the difference between a shallow copy and a deep copy?</span></a></li>
+<li><a class="q-link" href="#this"><span class="q-num">30</span><span>What is this in JavaScript?</span></a></li>
+<li><a class="q-link" href="#call-apply-bind"><span class="q-num">31</span><span>What is the difference between call, apply and bind?</span></a></li>
+<li><a class="q-link" href="#prototype"><span class="q-num">32</span><span>What is the prototype chain?</span></a></li>
+<li><a class="q-link" href="#classes"><span class="q-num">33</span><span>How do classes work in JavaScript? What are fields, private fields and static?</span></a></li>
+<li><a class="q-link" href="#new-operator"><span class="q-num">34</span><span>What does the new keyword do?</span></a></li>
+<li><a class="q-link" href="#map-set"><span class="q-num">35</span><span>When do you use a Map or a Set, and not a plain object or array?</span></a></li>
+<li><a class="q-link" href="#event-loop"><span class="q-num">36</span><span>How does the event loop work?</span></a></li>
+<li><a class="q-link" href="#promise"><span class="q-num">37</span><span>What is a promise? Which states does it have?</span></a></li>
+<li><a class="q-link" href="#async-await"><span class="q-num">38</span><span>What do async and await do? Does await block the page?</span></a></li>
+<li><a class="q-link" href="#async-errors"><span class="q-num">39</span><span>How do you handle errors with async and await? What happens with a 404?</span></a></li>
+<li><a class="q-link" href="#fetch-axios"><span class="q-num">40</span><span>What is the difference between fetch and axios?</span></a></li>
+<li><a class="q-link" href="#await-together"><span class="q-num">41</span><span>You have three requests that do not need each other. How do you load them fast?</span></a></li>
+<li><a class="q-link" href="#promise-combinators"><span class="q-num">42</span><span>What is the difference between Promise.all, allSettled, race and any?</span></a></li>
+<li><a class="q-link" href="#api-data-dom"><span class="q-num">43</span><span>How do you show data from an API on a page without a framework?</span></a></li>
+<li><a class="q-link" href="#event-bubbling"><span class="q-num">44</span><span>What are event bubbling and capturing?</span></a></li>
+<li><a class="q-link" href="#event-delegation"><span class="q-num">45</span><span>What is event delegation, and why is it useful?</span></a></li>
+<li><a class="q-link" href="#modules"><span class="q-num">46</span><span>What is the difference between ES modules and CommonJS?</span></a></li>
+<li><a class="q-link" href="#bundler-minifier"><span class="q-num">47</span><span>What do a bundler and a minifier do?</span></a></li>
+<li><a class="q-link" href="#debounce-throttle"><span class="q-num">48</span><span>What is the difference between debounce and throttle?</span></a></li>
+<li><a class="q-link" href="#debounce-search"><span class="q-num">49</span><span>A search box sends a request for every letter. How do you fix it?</span></a></li>
+<li><a class="q-link" href="#cors"><span class="q-num">50</span><span>What is CORS, and why do you see a CORS error?</span></a></li>
+<li><a class="q-link" href="#xss"><span class="q-num">51</span><span>What is XSS, and how do you stop it?</span></a></li></ol>
+<h3 class="q-group">Hard <span>9</span></h3>
+<ol><li><a class="q-link" href="#generators"><span class="q-num">52</span><span>What is a generator? Where would you use it?</span></a></li>
+<li><a class="q-link" href="#garbage-collection"><span class="q-num">53</span><span>How does JavaScript free memory?</span></a></li>
+<li><a class="q-link" href="#weakmap"><span class="q-num">54</span><span>What is a WeakMap, and when do you use it?</span></a></li>
+<li><a class="q-link" href="#memory-leaks"><span class="q-num">55</span><span>What causes memory leaks in a web page, and how do you find them?</span></a></li>
+<li><a class="q-link" href="#currying"><span class="q-num">56</span><span>What is currying? Why is it useful?</span></a></li>
+<li><a class="q-link" href="#abort-controller"><span class="q-num">57</span><span>The user types fast and an old answer arrives after the new one. How do you fix it?</span></a></li>
+<li><a class="q-link" href="#web-worker"><span class="q-num">58</span><span>When do you use a web worker?</span></a></li>
+<li><a class="q-link" href="#long-task"><span class="q-num">59</span><span>A big loop makes the page freeze. What can you do without a worker?</span></a></li>
+<li><a class="q-link" href="#csrf"><span class="q-num">60</span><span>What is CSRF, and how is it different from XSS?</span></a></li></ol><p class="empty" hidden style="padding-inline:10px"><b>Nothing fits.</b> Try a shorter word or another level.</p></div>
+</nav>
+<div class="q-view">
+<article class="q" id="data-types">
+<h2 class="q-title" tabindex="-1" style="outline:0">What data types does JavaScript have?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="data-types"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Every value is one of two kinds.</li><li>Text and numbers are primitives: simple values.</li><li>Seven types are primitive.</li><li>Seven types are primitive. Everything else is an object.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">There are seven primitive types: string, number, boolean, null, undefined, bigint and symbol. Everything else is an object, including arrays and functions. A primitive value itself cannot be changed.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">typeof</b> <span class="s">&#39;hi&#39;</span>      <span class="c">// &#39;string&#39;</span>
+<b class="k">typeof</b> 42        <span class="c">// &#39;number&#39;</span>
+<b class="k">typeof</b> undefined <span class="c">// &#39;undefined&#39;</span>
+<b class="k">typeof</b> [1, 2]    <span class="c">// &#39;object&#39;</span>
+<b class="k">typeof</b> (() =&gt; 1) <span class="c">// &#39;function&#39;</span>
+<b class="k">typeof</b> null      <span class="c">// &#39;object&#39;  (an old mistake)</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">typeof null gives &#39;object&#39;. It is an old mistake in the language. Check null with === null, and an array with Array.isArray.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Seven primitive types</li><li>Names some: string, number, boolean…</li><li>The rest are objects, also arrays</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-main btn-next push" href="#equality">Next</a></div>
+</article>
+<article class="q" id="equality">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between == and ===?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="equality"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>== changes &#39;1&#39; to a number. === sees two types.</li><li>== changes false to 0.</li><li>== treats null and undefined as equal.</li><li>NaN is never equal to anything, also not to itself.</li><li>Two objects are equal only when they are the same object.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">=== compares the value and the type, and changes nothing. == first changes the types so they match, so 1 == &#39;1&#39; is true. I use === everywhere. The one common exception is x == null, which finds null and undefined.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">To test for NaN use Number.isNaN(x). x === NaN is always false.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>=== compares value and type</li><li>== changes the type first</li><li>Use === by default</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#data-types">Previous</a><a class="btn btn-main btn-next" href="#coercion">Next</a></div>
+</article>
+<article class="q" id="coercion">
+<h2 class="q-title" tabindex="-1" style="outline:0">Why is &#39;5&#39; + 1 equal to &#39;51&#39;, but &#39;5&#39; - 1 equal to 4?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Type_coercion" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="coercion"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One side is text, so + joins text.</li><li>Minus needs numbers, so text becomes a number.</li><li>Times also needs numbers.</li><li>No text here, so true becomes 1.</li><li>Only + joins text. All other signs make numbers.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">JavaScript changes types by itself. This is called coercion. With +, if one side is text, the other side becomes text and they are joined. Minus, times and divide work only with numbers, so the text becomes a number.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Values from inputs are always text. Use Number(value) before you add, or 5 and 1 become &#39;51&#39;.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The name: coercion</li><li>+ with text joins</li><li>Other signs make numbers</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#equality">Previous</a><a class="btn btn-main btn-next" href="#falsy">Next</a></div>
+</article>
+<article class="q" id="falsy">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which values are falsy in JavaScript?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Falsy" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="falsy"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>if (value) asks: does it act like true or false?</li><li>Zero and empty text act like false.</li><li>null, undefined and NaN too. The list is complete.</li><li>Everything else is truthy, even empty arrays and objects.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">In a condition, these values act like false: false, zero, empty text, null, undefined and NaN. Zero also means -0 and 0n. All other values are truthy, even an empty array and an empty object.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> list = [];
+<b class="k">if</b> (list) show(list);         <span class="c">// runs, also with an empty list</span>
+<b class="k">if</b> (list.length) show(list);  <span class="c">// correct: does not run</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In React, {count &amp;&amp; &lt;List /&gt;} shows a 0 on the page when count is 0. Write count &gt; 0 &amp;&amp; &lt;List /&gt;.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>0 and empty text</li><li>null, undefined and NaN</li><li>Empty array and object are truthy</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#coercion">Previous</a><a class="btn btn-main btn-next" href="#var-let-const">Next</a></div>
+</article>
+<article class="q" id="var-let-const">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between var, let and const?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="var-let-const"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>var ignores the block. let and const stay inside it.</li><li>const cannot get a new value.</li><li>var gives undefined. let and const give an error.</li><li>let and const stop you when you repeat a name.</li><li>const must get its value on the same line.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">let and const live only inside their block. var ignores blocks and lives in the whole function. const cannot get a new value, let can. I use const by default, let when the value changes, and I do not use var.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">if</b> (true) {
+  <b class="k">var</b> a = 1;
+  <b class="k">let</b> b = 2;
+}
+console.log(a); <span class="c">// 1</span>
+console.log(b); <span class="c">// ReferenceError</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">const does not freeze an object. const user = {} still lets you write user.name = &quot;A&quot;. Only user = other is not allowed.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>let and const live in a block</li><li>var lives in the function</li><li>const cannot get a new value</li><li>const first, no var</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#falsy">Previous</a><a class="btn btn-main btn-next" href="#es6-features">Next</a></div>
+</article>
+<article class="q" id="es6-features">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which new features came with ES6? What came after it?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 60</span><a class="src" href="https://tc39.es/ecma262/" rel="noopener noreferrer" target="_blank">tc39.es<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="es6-features"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Before 2015, code looked like this.</li><li>ES6: names for one block, and short functions.</li><li>Template strings, destructuring and promises. Also classes and modules.</li><li>ES6 was the big step. Now a small version comes every year.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">ES6 came in 2015. It brought let and const, arrow functions, classes, template strings, destructuring, spread, modules, promises, Map and Set. After that, a smaller version comes every year. For example, async and await came in 2017, and ?. and ?? came in 2020.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> hi = <span class="s">`Hi </span><b class="k">${</b>user.name<b class="k">}</b><span class="s">`</span>;          <span class="c">// template string</span>
+<b class="k">const</b> { name, age } = user;           <span class="c">// destructuring</span>
+<b class="k">const</b> copy = { ...user, age: 31 };    <span class="c">// object spread: 2018</span>
+<b class="k">import</b> { save } <b class="k">from</b> <span class="s">&#39;./api.js&#39;</span>;      <span class="c">// module</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">ES6 and ES2015 are the same thing. ES7 is ES2016: it added only includes for arrays and the ** operator.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>let and const, arrow functions</li><li>Classes, modules, promises</li><li>Template strings, destructuring, spread</li><li>A new version every year</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#var-let-const">Previous</a><a class="btn btn-main btn-next" href="#null-undefined">Next</a></div>
+</article>
+<article class="q" id="null-undefined">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between null and undefined?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/null" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="null-undefined"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>JavaScript gives undefined. You write null.</li><li>A missing field is undefined. &quot;No user&quot; is null.</li><li>f(undefined) uses the default. f(null) does not.</li><li>JSON.stringify leaves out fields that are undefined.</li><li>typeof null says &#39;object&#39;. This is an old mistake.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">undefined means that nobody gave a value: a new variable, a missing field or a missing argument. null means that a person set it to empty on purpose. A default value is used for undefined, but not for null.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">let</b> a;                  <span class="c">// undefined</span>
+<b class="k">const</b> user = null;      <span class="c">// empty on purpose</span>
+<b class="k">function</b> hi(name = <span class="s">&#39;guest&#39;</span>) { <b class="k">return</b> name; }
+hi(undefined);          <span class="c">// &#39;guest&#39;</span>
+hi(null);               <span class="c">// null</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>undefined: nobody gave a value</li><li>null: empty on purpose</li><li>Defaults work only for undefined</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#es6-features">Previous</a><a class="btn btn-main btn-next" href="#scope">Next</a></div>
+</article>
+<article class="q" id="scope">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is scope, and what is the scope chain?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Scope" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="scope"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Code in the block reads x. It looks here first.</li><li>x is not there. It looks one scope out.</li><li>Found: x is 1.</li><li>Inside sees outside. Outside never sees inside.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Scope is the area where a name can be used: global, function or block. When a name is not in the current scope, JavaScript looks in the scope outside it, then further out. It never looks inside. This is the scope chain.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> x = 1;
+<b class="k">function</b> f() {
+  <b class="k">const</b> y = 2;
+  { <b class="k">const</b> z = 3; console.log(x, y, z); } <span class="c">// 1 2 3</span>
+  console.log(z); <span class="c">// ReferenceError</span>
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Scope depends on where the function is written, not on where it is called. This is called lexical scope.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Where a name can be used</li><li>Global, function, block</li><li>Looks outward, never inward</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#null-undefined">Previous</a><a class="btn btn-main btn-next" href="#value-reference">Next</a></div>
+</article>
+<article class="q" id="value-reference">
+<h2 class="q-title" tabindex="-1" style="outline:0">What happens when you copy a number, and when you copy an object?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="value-reference"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The number is copied. Now there are two numbers.</li><li>Only b changes. a is still 1.</li><li>p does not hold the object. It points to it.</li><li>Only the pointer is copied. There is still one object.</li><li>One object, two names. p.n is now 2 too.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A primitive such as a number is copied by value, so you get two separate values. For an object, only the reference is copied. Both variables then point to the same object, and a change with one name is visible with the other.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Two objects that look the same are not equal. { n: 1 } === { n: 1 } is false, because these are two different objects.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Primitives are copied by value</li><li>Objects: only the reference is copied</li><li>A change is seen through both names</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#scope">Previous</a><a class="btn btn-main btn-next" href="#arrow-functions">Next</a></div>
+</article>
+<article class="q" id="arrow-functions">
+<h2 class="q-title" tabindex="-1" style="outline:0">How is an arrow function different from a normal function?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="arrow-functions"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>An arrow takes this from the code around it.</li><li>So an arrow is good for timers and callbacks.</li><li>As a method it is wrong: this is not the object.</li><li>An arrow cannot be a constructor.</li><li>Use (...args) in an arrow.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">An arrow function is shorter and has no this of its own. It uses this from the code around it. That is good for callbacks and bad for object methods. It also has no arguments object, and you cannot call it with new.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> timer = {
+  n: 0,
+  start() {
+    setInterval(() =&gt; <b class="k">this</b>.n++, 1000); <span class="c">// this = timer</span>
+  },
+};</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">To give back an object, put it in round brackets: () =&gt; ({ ok: true }). Without them, { is the start of the function body.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>No this of its own</li><li>Uses this from around it</li><li>Not with new</li><li>Good for callbacks, bad for methods</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#value-reference">Previous</a><a class="btn btn-main btn-next" href="#callback">Next</a></div>
+</article>
+<article class="q" id="callback">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a callback, and what is a higher-order function?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Callback_function" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="callback"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You write a small function. You do not call it.</li><li>You give it to map. map is the higher-order function.</li><li>map calls your function back for each item.</li><li>You write what to do. map does the loop.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A callback is a function that you give to another function, so it can be called later or many times. A higher-order function takes a function or gives one back. map, filter and addEventListener all take a callback.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Give the function, do not call it. Write onClick={save}, not onClick={save()}.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A function given to another function</li><li>It is called later</li><li>Higher-order: takes or gives back a function</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#arrow-functions">Previous</a><a class="btn btn-main btn-next" href="#map-filter-reduce">Next</a></div>
+</article>
+<article class="q" id="map-filter-reduce">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do map, filter and reduce do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="map-filter-reduce"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We start with four numbers.</li><li>map changes every item. Four in, four out.</li><li>filter keeps only the items that pass the test.</li><li>reduce makes one value from all items.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">map changes every item and gives a new array of the same length. filter keeps only the items that pass a test. reduce goes through all items and makes one value, such as a sum. None of them changes the original array.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> total = [1, 2, 3, 4]
+  .map(x =&gt; x * 2)
+  .filter(x =&gt; x &gt; 4)
+  .reduce((sum, x) =&gt; sum + x, 0); <span class="c">// 14</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Give reduce a start value. Without it, reduce on an empty array throws an error.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>map: change every item</li><li>filter: keep some</li><li>reduce: one value</li><li>The original stays the same</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#callback">Previous</a><a class="btn btn-main btn-next" href="#map-foreach">Next</a></div>
+</article>
+<article class="q" id="map-foreach">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between map and forEach?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="map-foreach"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Both go through all items.</li><li>map collects every result in a new array.</li><li>forEach throws the results away.</li><li>You need a new list: map. You only do something: forEach.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both call a function for every item. map puts the results in a new array and gives it back. forEach gives back undefined, so it is only for doing something, such as saving or printing. When I need a new list, for example in React, I use map.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You cannot leave forEach with break, and it does not wait for await. For both, use for...of.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>map gives a new array</li><li>forEach gives back undefined</li><li>forEach is for doing something</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#map-filter-reduce">Previous</a><a class="btn btn-main btn-next" href="#slice-splice">Next</a></div>
+</article>
+<article class="q" id="slice-splice">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between slice and splice?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 14 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="slice-splice"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Positions start at 0: a is 0, b is 1.</li><li>slice copies from 1 up to 3. The array stays.</li><li>splice cuts 2 items out. The array is changed.</li><li>slice copies. splice cuts and changes the array.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">slice copies a part and does not change the array. Its second number is the end position, which is not included. splice changes the array itself: it cuts items out and can put new ones in. Its second number is how many items to remove.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">For React state, do not use splice on the old array. Use slice, filter or toSpliced, which give a new array.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>slice copies, no change</li><li>splice changes the array</li><li>splice can also add</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#map-foreach">Previous</a><a class="btn btn-main btn-next" href="#for-in-for-of">Next</a></div>
+</article>
+<article class="q" id="for-in-for-of">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between for...in and for...of?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 15 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="for-in-for-of"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>in gives the keys. For an array, the positions as text.</li><li>of gives the values.</li><li>in is useful for the keys of an object.</li><li>Arrays: use of. Objects: use in.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">for...in gives the keys, for...of gives the values. I use for...of for arrays, text, Map and Set, because they are iterable. for...in is for the keys of an object. A plain object does not work with for...of.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">for...in also gives keys from the prototype. For objects, for (const [key, value] of Object.entries(user)) is safer and gives both.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>in gives keys</li><li>of gives values</li><li>of needs something iterable</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#slice-splice">Previous</a><a class="btn btn-main btn-next" href="#spread-rest">Next</a></div>
+</article>
+<article class="q" id="spread-rest">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between spread and rest? Both are three dots.</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 16 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="spread-rest"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We have an array with two items.</li><li>On the right side, the dots open the array: spread.</li><li>The parts are now in a new array.</li><li>On the left side, the dots collect: rest.</li><li>Spread opens. Rest collects.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Spread opens a list or an object and puts its parts somewhere, for example in a new array. Rest does the opposite. It collects the remaining parts into one array, in function parameters or on the left side of an assignment.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> a = [1, 2];
+<b class="k">const</b> b = [...a, 3];           <span class="c">// spread</span>
+<b class="k">const</b> user2 = { ...user, age: 31 }; <span class="c">// spread</span>
+<b class="k">const</b> [first, ...rest] = b;     <span class="c">// rest</span>
+<b class="k">function</b> sum(...numbers) {}     <span class="c">// rest</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Spread copies only the first level. Objects inside are still shared. And rest must always be the last one.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Spread opens or copies</li><li>Rest collects</li><li>Where each one is used</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#for-in-for-of">Previous</a><a class="btn btn-main btn-next" href="#destructuring">Next</a></div>
+</article>
+<article class="q" id="destructuring">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is destructuring? How do you rename a field and give a default?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 17 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="destructuring"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>An object with two fields.</li><li>Same name: the value goes into a variable.</li><li>A colon gives a new name.</li><li>user has no city, so the default is used.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Destructuring takes values out of an object or array and puts them in variables in one line. A colon gives a new name, and an equals sign gives a default. The default is used only when the value is undefined.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> Card({ title, size = <span class="s">&#39;md&#39;</span>, ...rest }) {}  <span class="c">// props</span>
+<b class="k">const</b> [first, , third] = [1, 2, 3];               <span class="c">// 1 and 3</span>
+[a, b] = [b, a];                                  <span class="c">// swap</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With age: years there is no variable called age, only years. And null does not start the default. Only undefined does.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Takes values out into variables</li><li>Colon: new name</li><li>Default only for undefined</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#spread-rest">Previous</a><a class="btn btn-main btn-next" href="#nullish">Next</a></div>
+</article>
+<article class="q" id="nullish">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between || and ??, and what does ?. do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 18 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="nullish"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Nothing there: both use 5. ?. stops without an error.</li><li>The same for undefined.</li><li>0 is a real value. Only ?? keeps it.</li><li>Empty text is also kept by ??.</li><li>There is an object, so ?. reads the field.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">|| gives the right side for every falsy value, also for 0 and empty text. ?? gives the right side only for null and undefined. ?. reads a field only when the object exists. Otherwise it stops and gives undefined, without an error.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> count = props.count ?? 10;       <span class="c">// 0 stays 0</span>
+<b class="k">const</b> city = user?.address?.city;      <span class="c">// undefined, no error</span>
+<b class="k">const</b> text = user?.address?.city ?? <span class="s">&#39;unknown&#39;</span>;
+onDone?.();                            <span class="c">// call it if it exists</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>|| reacts to every falsy value</li><li>?? only to null and undefined</li><li>?. stops without an error</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#destructuring">Previous</a><a class="btn btn-main btn-next" href="#timers">Next</a></div>
+</article>
+<article class="q" id="timers">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between setTimeout and setInterval?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 19 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/Window/setInterval" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="timers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Both wait for the delay.</li><li>Both run f for the first time.</li><li>setTimeout is finished. setInterval runs again and again.</li><li>Timeout: once. Interval: again and again, until you clear it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">setTimeout runs a function once, after a delay. setInterval runs it again and again, with the same delay between. Both give back an id. I stop them with clearTimeout or clearInterval, for example when the user leaves the page.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> id = setInterval(() =&gt; console.log(<span class="s">&#39;tick&#39;</span>), 1000);
+clearInterval(id); <span class="c">// stop</span>
+
+<b class="k">const</b> sleep = ms =&gt; <b class="k">new</b> Promise(done =&gt; setTimeout(done, ms));
+<b class="k">await</b> sleep(500);  <span class="c">// a pause in an async function</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The delay is a minimum, not an exact time. If other code is running, the function must wait longer.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>setTimeout: once</li><li>setInterval: again and again</li><li>Stop it with clear</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#nullish">Previous</a><a class="btn btn-main btn-next" href="#call-stack">Next</a></div>
+</article>
+<article class="q" id="call-stack">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the call stack?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 20 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Call_stack" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="call-stack"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We call a. It goes on the stack.</li><li>a calls b. b goes on top. a waits.</li><li>b calls c. Only the top one runs.</li><li>c ends first and leaves the stack.</li><li>Then b ends.</li><li>Last in, first out.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The call stack is the list of functions that are running now. A call puts a function on top. When the function ends, it is removed. The last one in is the first one out. Too many calls without an end give a stack overflow.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> again() { again(); }
+again(); <span class="c">// RangeError: Maximum call stack size exceeded</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">JavaScript has one call stack. While a slow function is on it, clicks and timers must wait.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Functions that run now</li><li>Last in, first out</li><li>Endless calls: stack overflow</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#timers">Previous</a><a class="btn btn-main btn-next" href="#query-selector">Next</a></div>
+</article>
+<article class="q" id="query-selector">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between querySelector and querySelectorAll?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 21 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="query-selector"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One element: the first that fits.</li><li>All: a list with every element that fits.</li><li>Nothing found: null, or an empty list.</li><li>First or null. All, or an empty list, fixed at that moment.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both find elements with a CSS selector. querySelector gives the first element that fits, or null when there is none. querySelectorAll gives a list of all elements that fit. The list can be empty, and it does not change when you add elements later.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>document.querySelector(<span class="s">&#39;.menu&#39;</span>)?.remove(); <span class="c">// null is possible</span>
+
+<b class="k">for</b> (<b class="k">const</b> li <b class="k">of</b> document.querySelectorAll(<span class="s">&#39;li&#39;</span>)) {
+  li.classList.add(<span class="s">&#39;done&#39;</span>);
+}
+<b class="k">const</b> names = [...document.querySelectorAll(<span class="s">&#39;li&#39;</span>)]
+  .map(li =&gt; li.textContent); <span class="c">// make an array first</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The list is a NodeList, not an array. It has forEach, but no map and no filter. Make an array with [...list] first.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>querySelector: the first one</li><li>Nothing found: null</li><li>querySelectorAll: a list of all</li><li>The list does not change later</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#call-stack">Previous</a><a class="btn btn-main btn-next" href="#prevent-stop">Next</a></div>
+</article>
+<article class="q" id="prevent-stop">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between preventDefault and stopPropagation?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 22 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="prevent-stop"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>preventDefault stops the action of the browser.</li><li>stopPropagation stops the way up to the parents.</li><li>Two different things. You can also use both.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">preventDefault stops the normal action of the browser, such as sending a form or opening a link. The event still goes up to the parents. stopPropagation does the opposite: the parents do not get the event, but the browser action still happens.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>form.addEventListener(<span class="s">&#39;submit&#39;</span>, event =&gt; {
+  event.preventDefault(); <span class="c">// the page does not reload</span>
+  save(<b class="k">new</b> FormData(form));
+});</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In React, return false does nothing. You must call event.preventDefault().</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>preventDefault: no browser action</li><li>stopPropagation: parents do not get it</li><li>An example: form or link</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#query-selector">Previous</a><a class="btn btn-main btn-next" href="#hoisting">Next</a></div>
+</article>
+<article class="q" id="hoisting">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is hoisting?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Hoisting" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="hoisting"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Before line 1 runs, all names are prepared.</li><li>The function is ready. The early call works.</li><li>var exists, but the value 1 is not there yet.</li><li>function: works. var: undefined. let and const: error.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Before the code runs, JavaScript prepares all names of the scope. A function declaration is ready with its body, so you can call it earlier. var exists with the value undefined. let and const are known, but reading them before their line gives an error.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A function in a variable is not ready early. const f = () =&gt; {} follows the rules of const, so f() before that line is an error.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Names are prepared before the run</li><li>Functions are ready</li><li>var is undefined</li><li>let and const give an error</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#prevent-stop">Previous</a><a class="btn btn-main btn-next" href="#execution-context">Next</a></div>
+</article>
+<article class="q" id="execution-context">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is an execution context?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="execution-context"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>First, JavaScript prepares the names. No line has run yet.</li><li>Then it runs the lines. tax gets its value.</li><li>The call makes a new context, on top of the stack.</li><li>Each call has its own box: variables, this, link outside.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is the box in which JavaScript runs a piece of code. It holds the variables, the value of this, and a link to the scope outside. There is one for the global code, and each function call makes a new one. When the function ends, its context leaves the call stack.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">It is not the same as scope. Scope says which names the code can see. The context is made new for each call, so two calls of one function have separate variables.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Where a piece of code runs</li><li>Holds variables, this and the outer link</li><li>One global, one new for each call</li><li>It is put on the call stack</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#hoisting">Previous</a><a class="btn btn-main btn-next" href="#dead-zone">Next</a></div>
+</article>
+<article class="q" id="dead-zone">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the temporal dead zone?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="dead-zone"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The block starts. All three names are known.</li><li>Reading b now is an error. This is the dead zone.</li><li>Now the line of the declaration runs.</li><li>From its line on, b is safe to use.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is the time from the start of a block until the line that declares a let or const variable. The name is already known, but if you read it in this time you get a ReferenceError. With var you would get undefined.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> x = 1;
+{
+  console.log(x); <span class="c">// ReferenceError, not 1</span>
+  <b class="k">const</b> x = 2;    <span class="c">// the dead zone of this x ends here</span>
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The outer x does not help. The block already knows its own x, so the outer one is hidden from the first line of the block.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>From block start to the declaration</li><li>For let and const</li><li>Reading gives a ReferenceError</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#execution-context">Previous</a><a class="btn btn-main btn-next" href="#closure">Next</a></div>
+</article>
+<article class="q" id="closure">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a closure? Give an example.</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="closure"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We call makeCounter.</li><li>It makes its own variable n.</li><li>It gives back a function that uses n.</li><li>makeCounter has ended, but n is still there.</li><li>next still finds n and changes it.</li><li>The function remembers n. That is a closure.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A closure is a function together with the variables around it. The function remembers these variables, even after the outer function has ended. A counter is an example: the number stays private, and only the inner function can change it.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A closure keeps the variable, not a copy of the value. It sees the newest value. Each call of makeCounter makes a new, separate n.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A function with its outer variables</li><li>It remembers after the outer function ended</li><li>An example: counter, private data</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#dead-zone">Previous</a><a class="btn btn-main btn-next" href="#loop-closure">Next</a></div>
+</article>
+<article class="q" id="loop-closure">
+<h2 class="q-title" tabindex="-1" style="outline:0">Why does a loop with var and setTimeout print 3 3 3? How do you fix it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 27 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="loop-closure"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>var makes only one i.</li><li>Each round starts a timer. No timer runs yet.</li><li>The loop ends first. Now i is 3.</li><li>All timers read the same i.</li><li>let makes a new i for each round.</li><li>var: one i, 3 3 3. let: three i, 0 1 2.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">var makes one i for the whole loop. The timers run after the loop has ended, and then i is 3, so all three print 3. With let, each round gets its own i, so it prints 0 1 2.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>var: one shared i</li><li>Timers run after the loop</li><li>let: a new i for each round</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#closure">Previous</a><a class="btn btn-main btn-next" href="#array-mutation">Next</a></div>
+</article>
+<article class="q" id="array-mutation">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which array methods change the original array, and which give a new one?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="array-mutation"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Adding and removing at the ends changes the array.</li><li>splice, sort and reverse change it too.</li><li>These leave the original alone.</li><li>For React state, use only the right side.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">push, pop, shift, unshift, splice, sort and reverse change the original array. map, filter, slice and concat give a new one. For the others there are new versions that copy: toSorted, toReversed, toSpliced and with.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> prices = [30, 5, 100];
+<b class="k">const</b> sorted = prices.toSorted((a, b) =&gt; a - b);
+<span class="c">// prices is still [30, 5, 100]</span>
+<span class="c">// older code: [...prices].sort((a, b) =&gt; a - b)</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">sort without a function compares as text, so 100 comes before 30. For numbers write sort((a, b) =&gt; a - b).</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Change it: push, splice, sort…</li><li>New array: map, filter, slice…</li><li>The copying versions: toSorted…</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#loop-closure">Previous</a><a class="btn btn-main btn-next" href="#shallow-deep-copy">Next</a></div>
+</article>
+<article class="q" id="shallow-deep-copy">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between a shallow copy and a deep copy?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Shallow_copy" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="shallow-deep-copy"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>An object with another object inside.</li><li>Three ways to &quot;copy&quot; it. They look the same.</li><li>We change the first level of a. b changes too.</li><li>Spread protects the first level. Only a deep copy protects all.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A shallow copy, such as spread, copies only the first level. Objects inside are still shared with the original. A deep copy copies every level, so nothing is shared. For a deep copy I use structuredClone.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> next = {                       <span class="c">// React: copy each level</span>
+  ...user,                           <span class="c">// that you change</span>
+  address: { ...user.address, city: <span class="s">&#39;Pokhara&#39;</span> },
+};</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">structuredClone gives an error for functions and DOM nodes. The old way, JSON.parse(JSON.stringify(x)), loses undefined and functions, and turns dates into text.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Shallow: only the first level</li><li>Inside objects are shared</li><li>Deep: every level</li><li>structuredClone|json\.parse|clonedeep|lodash</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#array-mutation">Previous</a><a class="btn btn-main btn-next" href="#this">Next</a></div>
+</article>
+<article class="q" id="this">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is this in JavaScript?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 30 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="this"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The object before the dot.</li><li>new makes an object. this is that object.</li><li>call, apply and bind set this by hand.</li><li>Nobody is before the dot. In strict mode: undefined.</li><li>Look at the call, not at the function.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">this depends on how you call the function, not on where you write it. With a dot, it is the object before the dot. With new, it is the new object. call and bind set it by hand. A plain call gives undefined in strict mode. An arrow function uses this from outside.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">const f = user.hi; f() loses this, because the dot is gone. Without strict mode, this is then the global object, window. Modules and classes are always strict.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It depends on the call</li><li>Dot: the object before it</li><li>call, apply, bind set it</li><li>Arrow: this from outside</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#shallow-deep-copy">Previous</a><a class="btn btn-main btn-next" href="#call-apply-bind">Next</a></div>
+</article>
+<article class="q" id="call-apply-bind">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between call, apply and bind?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 31 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="call-apply-bind"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>All three choose what this is.</li><li>bind waits. call and apply run now.</li><li>apply: a for array. call: c for comma.</li><li>You call the function from bind later.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">All three set this by hand. call runs the function at once, with arguments one by one. apply also runs it at once, but takes the arguments in an array. bind does not run it. It gives a new function that remembers this.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> hi(word, end) { <b class="k">return</b> word + <span class="s">&#39; &#39;</span> + <b class="k">this</b>.name + end; }
+<b class="k">const</b> user = { name: <span class="s">&#39;Asha&#39;</span> };
+hi.call(user, <span class="s">&#39;Hello&#39;</span>, <span class="s">&#39;!&#39;</span>);     <span class="c">// &#39;Hello Asha!&#39;</span>
+hi.apply(user, [<span class="s">&#39;Hello&#39;</span>, <span class="s">&#39;!&#39;</span>]);  <span class="c">// &#39;Hello Asha!&#39;</span>
+<b class="k">const</b> later = hi.bind(user);
+later(<span class="s">&#39;Hello&#39;</span>, <span class="s">&#39;!&#39;</span>);             <span class="c">// &#39;Hello Asha!&#39;</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You can bind only once. A second bind does not change this. And call or bind cannot change this of an arrow function.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>All set this</li><li>call: arguments one by one</li><li>apply: an array</li><li>bind: a new function, for later</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#this">Previous</a><a class="btn btn-main btn-next" href="#prototype">Next</a></div>
+</article>
+<article class="q" id="prototype">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the prototype chain?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 32 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="prototype"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>rex.toString(): first look in rex itself.</li><li>Not there. Look one step up.</li><li>Found. The search stops here.</li><li>A field that nobody has: the end is null, the result undefined.</li><li>The search goes up. All dogs share one bark.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Every object has a hidden link to another object, its prototype. When a field is not in the object, JavaScript looks in the prototype, then in the prototype of that one, until null. This way many objects share one method.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Dog { bark() { <b class="k">return</b> <span class="s">&#39;woof&#39;</span>; } }
+<b class="k">const</b> rex = <b class="k">new</b> Dog();
+Object.hasOwn(rex, <span class="s">&#39;bark&#39;</span>);                  <span class="c">// false</span>
+Object.getPrototypeOf(rex) === Dog.prototype; <span class="c">// true</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Dog.prototype is not the prototype of Dog. It is the prototype of the objects that new Dog() makes.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A hidden link to another object</li><li>The search goes up, until null</li><li>Methods are shared</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#call-apply-bind">Previous</a><a class="btn btn-main btn-next" href="#classes">Next</a></div>
+</article>
+<article class="q" id="classes">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do classes work in JavaScript? What are fields, private fields and static?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="classes"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A method is stored once, on the prototype.</li><li>static belongs to the class: Car.make().</li><li>new gives the object its own fields. # is private.</li><li>Fields: one for each. Methods: shared. static: on the class.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A class is a clean way to use prototypes. Fields are stored in each object. Methods are stored once, on the prototype, and shared. A name with # is private. static belongs to the class itself, not to the objects.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Taxi <b class="k">extends</b> Car {
+  constructor(number) {
+    <b class="k">super</b>();              <span class="c">// first run the parent constructor</span>
+    <b class="k">this</b>.number = number;
+  }
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In a class that extends another one, call super() before you use this. If not, you get a ReferenceError.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Built on prototypes</li><li>Fields in each object, methods shared</li><li># is private</li><li>static is on the class</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#prototype">Previous</a><a class="btn btn-main btn-next" href="#new-operator">Next</a></div>
+</article>
+<article class="q" id="new-operator">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does the new keyword do?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 34 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="new-operator"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>new Car(&#39;red&#39;) starts with an empty object.</li><li>The object is linked, so it can use the methods.</li><li>The constructor runs and fills this.</li><li>Make, link, run, give back.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">new does four things. It makes an empty object. It links the object to the prototype of the function. It runs the function with this set to the object. Then it gives the object back, unless the function returns another object.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> Car(color) { <b class="k">this</b>.color = color; }
+Car.prototype.drive = <b class="k">function</b> () { <b class="k">return</b> <span class="s">&#39;go&#39;</span>; };
+<b class="k">const</b> car = <b class="k">new</b> Car(<span class="s">&#39;red&#39;</span>);
+car.color;   <span class="c">// &#39;red&#39;</span>
+car.drive(); <span class="c">// &#39;go&#39;</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Makes an empty object</li><li>Links the prototype</li><li>Runs the function with this</li><li>Gives the object back</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#classes">Previous</a><a class="btn btn-main btn-next" href="#map-set">Next</a></div>
+</article>
+<article class="q" id="map-set">
+<h2 class="q-title" tabindex="-1" style="outline:0">When do you use a Map or a Set, and not a plain object or array?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 35 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="map-set"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Map is like an object. Set is like a list.</li><li>In a Map, even an object can be a key.</li><li>map.size and set.size are ready to use.</li><li>A Set never holds the same value twice.</li><li>For data to and from a server, use a plain object.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A Map holds keys and values. Any value can be a key, it knows its size, and it is good when you add and remove often. A Set holds each value only once, so it is good for unique lists and fast checks with has.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> unique = [...new Set([1, 1, 2])]; <span class="c">// [1, 2]</span>
+<b class="k">const</b> seen = <b class="k">new</b> Set(ids);
+seen.has(42);                           <span class="c">// fast check</span>
+<b class="k">const</b> count = <b class="k">new</b> Map();
+count.set(<span class="s">&#39;a&#39;</span>, (count.get(<span class="s">&#39;a&#39;</span>) ?? 0) + 1);</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">JSON.stringify(new Map([[&quot;a&quot;, 1]])) gives {}. Use Object.fromEntries(map) first. Two equal-looking objects are still two values in a Set.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Map: any value can be a key</li><li>Has a size, easy to add and remove</li><li>Set: each value once</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#new-operator">Previous</a><a class="btn btn-main btn-next" href="#event-loop">Next</a></div>
+</article>
+<article class="q" id="event-loop">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does the event loop work?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="event-loop"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The script runs, line by line.</li><li>A timer callback waits as a task.</li><li>A promise callback waits as a microtask.</li><li>The script continues. Waiting things must wait.</li><li>The stack is empty. Microtasks go first.</li><li>All microtasks run before the next task.</li><li>Script, then all microtasks, then one task: 1 4 3 2.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">JavaScript runs one thing at a time. When the call stack is empty, the event loop first runs all microtasks, such as promise callbacks. Then it takes one task, such as a timer or a click. Then it looks at the microtasks again.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">setTimeout 0 does not run at once. It waits for the stack and for all microtasks.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One thing at a time</li><li>Only when the stack is empty</li><li>All microtasks first (promises)</li><li>Then one task (timer, click)</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#map-set">Previous</a><a class="btn btn-main btn-next" href="#promise">Next</a></div>
+</article>
+<article class="q" id="promise">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a promise? Which states does it have?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 37 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="promise"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>It starts as pending. The result is not here yet.</li><li>It worked: fulfilled. then gets the value.</li><li>It failed: rejected. catch gets the error.</li><li>Only one of the two ways, and only once.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A promise is an object for a result that comes later. It starts as pending. Then it becomes fulfilled with a value, or rejected with an error. It changes only once. then gets the value, catch gets the error, and finally runs in both cases.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>fetch(<span class="s">&#39;/api/user&#39;</span>)
+  .then(res =&gt; res.json())
+  .then(user =&gt; show(user))
+  .catch(error =&gt; showError(error))
+  .finally(() =&gt; hideLoader());</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Return the value inside then. Without return, the next then gets undefined.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A result that comes later</li><li>pending, fulfilled, rejected</li><li>Changes only once</li><li>then and catch</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#event-loop">Previous</a><a class="btn btn-main btn-next" href="#async-await">Next</a></div>
+</article>
+<article class="q" id="async-await">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do async and await do? Does await block the page?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 38 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="async-await"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We call load.</li><li>It starts at once, like a normal function.</li><li>await: load leaves the stack and waits.</li><li>The code after load() continues. Nothing is blocked.</li><li>The data is here. load continues: A C B.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">An async function always gives back a promise. await pauses only this function until the promise is ready. The page is not blocked, other code continues. The rest of the function runs later as a microtask.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">An async function gives back a promise, not the value. const user = load() is a promise. You need await load().</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>async gives back a promise</li><li>await pauses only this function</li><li>The page is not blocked</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#promise">Previous</a><a class="btn btn-main btn-next" href="#async-errors">Next</a></div>
+</article>
+<article class="q" id="async-errors">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you handle errors with async and await? What happens with a 404?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="async-errors"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Without a network, fetch throws. That goes to catch.</li><li>A 404 looks like success. fetch does not throw.</li><li>So you check res.ok and throw it yourself.</li><li>catch gets both kinds of error.</li><li>finally runs always, after success and after an error.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I put await inside try and catch. fetch throws only when there is no answer, for example without a network. For a 404 or 500 it does not throw, so I check res.ok and throw an error myself. finally always runs.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">try</b> {
+  <b class="k">const</b> res = <b class="k">await</b> fetch(<span class="s">&#39;/api/user&#39;</span>);
+  <b class="k">if</b> (!res.ok) <b class="k">throw</b> <b class="k">new</b> Error(<span class="s">&#39;Status &#39;</span> + res.status);
+  show(<b class="k">await</b> res.json());
+} <b class="k">catch</b> (error) {
+  showError(error);
+} <b class="k">finally</b> {
+  hideLoader();
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">try and catch works only with await. If you write return fetch(...) without await inside try, the error is not caught there.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>try and catch around await</li><li>fetch does not throw for 404</li><li>Check res.ok</li><li>finally always runs</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#async-await">Previous</a><a class="btn btn-main btn-next" href="#fetch-axios">Next</a></div>
+</article>
+<article class="q" id="fetch-axios">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between fetch and axios?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 40 of 60</span><a class="src" href="https://github.com/axios/axios" rel="noopener noreferrer" target="_blank">github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fetch-axios"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>fetch costs nothing. axios is one more package.</li><li>With fetch, you must check res.ok.</li><li>With fetch: JSON.stringify before, res.json() after.</li><li>For example, add the login token to every request.</li><li>fetch is enough for small needs. axios saves repeated code.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">fetch is built into the browser. axios is a library that you install. axios reads and writes JSON for you, goes to catch for a 404 or 500, and has interceptors, which change every request in one place. With fetch, you write these parts yourself.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// fetch</span>
+<b class="k">const</b> res = <b class="k">await</b> fetch(<span class="s">&#39;/api/users&#39;</span>, {
+  method: <span class="s">&#39;POST&#39;</span>,
+  headers: { <span class="s">&#39;Content-Type&#39;</span>: <span class="s">&#39;application/json&#39;</span> },
+  body: JSON.stringify(user),
+});
+<b class="k">if</b> (!res.ok) <b class="k">throw</b> <b class="k">new</b> Error(<span class="s">&#39;Status &#39;</span> + res.status);
+<b class="k">const</b> a = <b class="k">await</b> res.json();
+
+<span class="c">// axios</span>
+<b class="k">const</b> { data } = <b class="k">await</b> axios.post(<span class="s">&#39;/api/users&#39;</span>, user);</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With fetch, body: user sends the text &quot;[object Object]&quot;. You must write JSON.stringify(user).</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>fetch is built in, axios is a library</li><li>axios does JSON for you</li><li>axios fails for 404 and 500</li><li>Interceptors</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#async-errors">Previous</a><a class="btn btn-main btn-next" href="#await-together">Next</a></div>
+</article>
+<article class="q" id="await-together">
+<h2 class="q-title" tabindex="-1" style="outline:0">You have three requests that do not need each other. How do you load them fast?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 41 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="await-together"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Above: one starts. Below: all three start.</li><li>Together: everything is here after 3 seconds.</li><li>One by one: it is still waiting.</li><li>One by one: 9 seconds. Together: 3 seconds.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I start all of them at the same time and wait with Promise.all. Then the total time is the time of the slowest one. With one await after another, the times are added together.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> [user, posts, likes] = <b class="k">await</b> Promise.all([
+  getUser(),   <span class="c">// all three start now</span>
+  getPosts(),
+  getLikes(),
+]);</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">await inside forEach does not wait. Use for...of for one by one, or Promise.all(list.map(...)) for together.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Start at the same time</li><li>Promise.all</li><li>Time of the slowest one</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fetch-axios">Previous</a><a class="btn btn-main btn-next" href="#promise-combinators">Next</a></div>
+</article>
+<article class="q" id="promise-combinators">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between Promise.all, allSettled, race and any?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 42 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="promise-combinators"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Three requests start together.</li><li>A fails first. all and race end now, with an error.</li><li>B is the first that works. any takes it.</li><li>All are finished. allSettled gives three results.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">all needs every promise to work and fails at the first error. allSettled waits for all and tells you the result of each one. race takes the first one that ends, good or bad. any takes the first one that works.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> results = <b class="k">await</b> Promise.allSettled([a(), b()]);
+<b class="k">for</b> (<b class="k">const</b> r <b class="k">of</b> results) {
+  <b class="k">if</b> (r.status === <span class="s">&#39;fulfilled&#39;</span>) use(r.value);
+  <b class="k">else</b> report(r.reason);
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Promise.all does not stop the other requests when one fails. They continue, only their results are ignored. If everything fails, any gives an AggregateError.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>all: fails at the first error</li><li>allSettled: result of each</li><li>race: first that ends</li><li>any: first that works</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#await-together">Previous</a><a class="btn btn-main btn-next" href="#api-data-dom">Next</a></div>
+</article>
+<article class="q" id="api-data-dom">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you show data from an API on a page without a framework?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 43 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Network_requests" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="api-data-dom"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The user sees at once that something happens.</li><li>Get the data, and check that it is good.</li><li>Make one element for each item. Not on the page yet.</li><li>Put all in at once. They replace the loading text.</li><li>Loading, then the list. Or a message when it fails.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I show a loading text. I get the data with fetch and check res.ok. For each item I make an element, and I put the text in with textContent, not innerHTML. Then I put all elements in the page at once. If something fails, I show a message.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not write list.innerHTML += user.name. A name can contain code from an attacker, and the browser reads the whole list again each time. Also think of the empty list: show &quot;No users yet&quot;.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Loading text first</li><li>fetch and check res.ok</li><li>Make elements, fill with textContent</li><li>Show a message for errors</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#promise-combinators">Previous</a><a class="btn btn-main btn-next" href="#event-bubbling">Next</a></div>
+</article>
+<article class="q" id="event-bubbling">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are event bubbling and capturing?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 44 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="event-bubbling"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You click the button. The event starts at the top.</li><li>Capturing: it goes down, from outside to inside.</li><li>It reaches the button. This is event.target.</li><li>Bubbling: it goes up. First li hears it, then ul.</li><li>One click: down to the button, then up through all parents.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">When you click a button, the event first goes down from the document to the button. This is capturing. Then it goes up again through all parents. This is bubbling. Normal listeners react on the way up.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// on the way up (normal)</span>
+ul.addEventListener(<span class="s">&#39;click&#39;</span>, onUp);
+<span class="c">// on the way down</span>
+ul.addEventListener(<span class="s">&#39;click&#39;</span>, onDown, { capture: true });</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">focus and blur do not bubble. Use focusin and focusout when a parent must hear it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Capturing: from top down</li><li>Bubbling: from the element up</li><li>Listeners react on the way up</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#api-data-dom">Previous</a><a class="btn btn-main btn-next" href="#event-delegation">Next</a></div>
+</article>
+<article class="q" id="event-delegation">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is event delegation, and why is it useful?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 45 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="event-delegation"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Only the parent has a listener.</li><li>You click li 2. It has no listener.</li><li>The click bubbles up. ul knows the target.</li><li>One listener for all items, also for new ones.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">You put one listener on the parent, not one on each child. A click on a child bubbles up to the parent, and event.target tells which child it was. It needs less memory, and it also works for items that you add later.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>ul.addEventListener(<span class="s">&#39;click&#39;</span>, event =&gt; {
+  <b class="k">const</b> item = event.target.closest(<span class="s">&#39;li&#39;</span>);
+  <b class="k">if</b> (!item) <b class="k">return</b>;
+  select(item.dataset.id);
+});</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">event.target can be an icon inside the li. closest(&quot;li&quot;) finds the right element.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One listener on the parent</li><li>It works because of bubbling</li><li>event.target tells which child</li><li>Works for new items</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#event-bubbling">Previous</a><a class="btn btn-main btn-next" href="#modules">Next</a></div>
+</article>
+<article class="q" id="modules">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between ES modules and CommonJS?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 46 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="modules"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two systems with different words.</li><li>ES modules are the standard everywhere.</li><li>import lines are read first, before any code runs.</li><li>So the bundler knows what is used: tree shaking.</li><li>Use ES modules in new code.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">ES modules use import and export. They are the standard, for browsers and Node. Imports are known before the code runs, so a bundler can remove unused code. CommonJS uses require and module.exports, comes from Node, and loads when the line runs.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">export</b> <b class="k">const</b> sum = (a, b) =&gt; a + b;   <span class="c">// named export</span>
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> App() {}      <span class="c">// one default</span>
+<b class="k">import</b> App, { sum } <b class="k">from</b> <span class="s">&#39;./app.js&#39;</span>;
+<b class="k">const</b> { chart } = <b class="k">await</b> <b class="k">import</b>(<span class="s">&#39;./chart.js&#39;</span>); <span class="c">// load later</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A module runs only once, also when ten files import it. All of them get the same values.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>import and export, the standard</li><li>require and module.exports, from Node</li><li>Known before the run: tree shaking</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#event-delegation">Previous</a><a class="btn btn-main btn-next" href="#bundler-minifier">Next</a></div>
+</article>
+<article class="q" id="bundler-minifier">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do a bundler and a minifier do?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 47 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Minification" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="bundler-minifier"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two files. One function is never used.</li><li>The bundler joins the files and leaves out unused code.</li><li>Bundler: join and leave out. Minifier: make it short.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A bundler joins many files and packages into one or a few files, and leaves out code that nobody uses. A minifier makes the result small: it removes spaces and comments and shortens names. So the browser loads less and the page starts faster. Vite and webpack do both.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// app.js</span>
+<b class="k">import</b> { total } <b class="k">from</b> <span class="s">&#39;./math.js&#39;</span>;
+<span class="c">// show the price</span>
+<b class="k">const</b> price = total(100, 2);
+console.log(price);
+
+<span class="c">// the result, after both</span>
+(()=&gt;{<b class="k">function</b> o(t,r){<b class="k">return</b> t*r}<b class="k">var</b> n=o(100,2);
+console.log(n);})();</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">One very big file is slow too. Load big parts later with import(), then the bundler makes a separate file for them. This is code splitting. And short names do not hide secrets.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Bundler: joins files</li><li>Leaves out unused code</li><li>Minifier: spaces, comments, names</li><li>The page loads faster</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#modules">Previous</a><a class="btn btn-main btn-next" href="#debounce-throttle">Next</a></div>
+</article>
+<article class="q" id="debounce-throttle">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between debounce and throttle?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 48 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Debounce" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="debounce-throttle"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The first event: throttle runs, debounce waits.</li><li>Throttle runs again after a fixed time.</li><li>Each new event makes debounce wait again.</li><li>7 events. Debounce: 1 run, at the end. Throttle: 3 runs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both make a function run less often. Debounce waits until the events stop, then runs once. It is good for a search box. Throttle runs at most once in a fixed time, while the events continue. It is good for scrolling.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In React, do not create the debounced function in each render. Then each render has its own timer and nothing is saved.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Debounce: after the events stop</li><li>Throttle: at most once in a time</li><li>Examples: search and scroll</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#bundler-minifier">Previous</a><a class="btn btn-main btn-next" href="#debounce-search">Next</a></div>
+</article>
+<article class="q" id="debounce-search">
+<h2 class="q-title" tabindex="-1" style="outline:0">A search box sends a request for every letter. How do you fix it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 49 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Debounce" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="debounce-search"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li style="list-style:none">Turn on JavaScript to play with this picture.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I use debounce. Each letter clears the old timer and starts a new one, for example 300 milliseconds. Only when the user stops typing, the timer ends and one request is sent. I also cancel the old request, so an old answer cannot replace a new one.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> debounce(fn, ms) {
+  <b class="k">let</b> timer;
+  <b class="k">return</b> (...args) =&gt; {
+    clearTimeout(timer);
+    timer = setTimeout(() =&gt; fn(...args), ms);
+  };
+}
+input.oninput = debounce(e =&gt; search(e.target.value), 300);</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Debounce alone is not enough on a slow network. Two requests can still come back in the wrong order.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Debounce</li><li>Each letter clears the timer</li><li>One request when typing stops</li><li>Cancel the old request</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#debounce-throttle">Previous</a><a class="btn btn-main btn-next" href="#cors">Next</a></div>
+</article>
+<article class="q" id="cors">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is CORS, and why do you see a CORS error?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 50 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="cors"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A page of shop.com asks another origin.</li><li>The browser sends the request and says who asks.</li><li>No permission in the answer. The browser blocks it.</li><li>The fix: the server adds a header.</li><li>The browser checks. The server gives permission.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A page may not read answers from another origin, unless that server allows it. CORS is the set of headers for this. The browser checks Access-Control-Allow-Origin in the answer. If it is missing, the browser blocks the answer. So the fix is on the server.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>// answer of the server
+Access-Control-Allow-Origin: https://shop.com
+Access-Control-Allow-Methods: GET, PUT
+Access-Control-Allow-Headers: Content-Type</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">For requests such as PUT or JSON, the browser first sends an OPTIONS request to ask. This is the preflight. CORS does not protect the server: tools like curl ignore it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Another origin</li><li>The browser checks and blocks</li><li>The header Access-Control-Allow-Origin</li><li>The fix is on the server</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#debounce-search">Previous</a><a class="btn btn-main btn-next" href="#xss">Next</a></div>
+</article>
+<article class="q" id="xss">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is XSS, and how do you stop it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 51 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="xss"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>An attacker writes code as a comment. The server saves it.</li><li>Another user opens the page. The text becomes HTML.</li><li>Now the code of the attacker runs in the page.</li><li>Show user text as text. Then nothing runs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">XSS means that text from an attacker runs as code in your page. For example, a comment contains a script and you put it in innerHTML. I show user text as text, with textContent or React. If I need HTML, I clean it with a library. A Content Security Policy is a second wall.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>box.innerHTML = comment;    <span class="c">// dangerous</span>
+box.textContent = comment;  <span class="c">// safe</span>
+&lt;p&gt;{comment}&lt;/p&gt;            <span class="c">// React: safe</span>
+&lt;div dangerouslySetInnerHTML={{ __html: clean(comment) }} /&gt;</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">React does not protect everything. dangerouslySetInnerHTML is the same as innerHTML. Clean the HTML first, for example with DOMPurify.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Attacker text runs as code</li><li>Show it as text</li><li>Clean HTML with a library</li><li>CSP as a second wall</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#cors">Previous</a><a class="btn btn-main btn-next" href="#generators">Next</a></div>
+</article>
+<article class="q" id="generators">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a generator? Where would you use it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 52 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="generators"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The call does not run the body.</li><li>next runs to the first yield, then it pauses.</li><li>It continues from where it was.</li><li>One next, one value. Between them it is paused.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A generator is a function that can pause. It is written with function* and yield. Each call of next runs it to the next yield and gives one value. It is useful for long or endless lists, because each value is made only when you ask for it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b>* pages() {
+  <b class="k">for</b> (<b class="k">let</b> n = 1; ; n++) <b class="k">yield</b> n; <span class="c">// endless, but safe</span>
+}
+<b class="k">for</b> (<b class="k">const</b> n <b class="k">of</b> pages()) {
+  <b class="k">if</b> (n &gt; 3) <b class="k">break</b>;
+  console.log(n); <span class="c">// 1 2 3</span>
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A generator can be used only once. After the end, for...of gives nothing more. Call the function again for a new one.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A function that can pause</li><li>yield and next</li><li>Values only when you ask</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#xss">Previous</a><a class="btn btn-main btn-next" href="#garbage-collection">Next</a></div>
+</article>
+<article class="q" id="garbage-collection">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does JavaScript free memory?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 53 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="garbage-collection"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The collector starts at the root.</li><li>It follows every reference and marks what it reaches.</li><li>We write user = null. The way to user is gone.</li><li>Reachable stays. Not reachable is removed.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The garbage collector does it for you. It starts from the roots, such as the global object, and follows all references. What it can reach stays. What it cannot reach is removed. This is called mark and sweep. Two objects that point to each other are also removed.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You cannot start it from your code, and you do not know when it runs. You can only drop the references.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Automatic: garbage collector</li><li>Starts from the roots</li><li>Not reachable: removed</li><li>The name: mark and sweep</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#generators">Previous</a><a class="btn btn-main btn-next" href="#weakmap">Next</a></div>
+</article>
+<article class="q" id="weakmap">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a WeakMap, and when do you use it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 54 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="weakmap"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two objects in memory.</li><li>One is a key in a Map, one in a WeakMap.</li><li>No variable points to them now.</li><li>Map keeps the object alive. WeakMap lets it go.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A WeakMap holds data for objects, but it does not keep these objects alive. When nothing else uses the key object, it can be removed from memory, together with its data. I use it for extra data or a cache for objects. You cannot loop over it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> cache = <b class="k">new</b> WeakMap();
+<b class="k">function</b> size(element) {
+  <b class="k">if</b> (!cache.has(element)) cache.set(element, measure(element));
+  <b class="k">return</b> cache.get(element);
+} <span class="c">// the element leaves the page: its entry can go too</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Text and numbers cannot be keys of a WeakMap. It has no size and no loop, because an entry can go away at any time. WeakSet is the same idea for a Set.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Does not keep the key alive</li><li>Use: extra data or cache for objects</li><li>No loop, no size</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#garbage-collection">Previous</a><a class="btn btn-main btn-next" href="#memory-leaks">Next</a></div>
+</article>
+<article class="q" id="memory-leaks">
+<h2 class="q-title" tabindex="-1" style="outline:0">What causes memory leaks in a web page, and how do you find them?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 55 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="memory-leaks"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The timer keeps its function and all its data.</li><li>The page part is gone, but window still holds the listener.</li><li>A cache without a limit keeps everything.</li><li>Something still points to it. The fix cuts that link.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A leak is memory that you do not need, but something still points to it. Common causes are timers that never stop, listeners that are not removed, a cache that only grows, and old DOM elements in variables. I compare two heap snapshots in the browser tools.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>useEffect(() =&gt; {
+  <b class="k">const</b> id = setInterval(tick, 1000);
+  window.addEventListener(<span class="s">&#39;resize&#39;</span>, onResize);
+  <b class="k">return</b> () =&gt; {             <span class="c">// React: clean up here</span>
+    clearInterval(id);
+    window.removeEventListener(<span class="s">&#39;resize&#39;</span>, onResize);
+  };
+}, []);</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">removeEventListener needs the same function. A new arrow function with the same text is a different function, so nothing is removed.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Not needed, but still referenced</li><li>Timers and listeners</li><li>Growing cache or old DOM</li><li>Find it with heap snapshots</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#weakmap">Previous</a><a class="btn btn-main btn-next" href="#currying">Next</a></div>
+</article>
+<article class="q" id="currying">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is currying? Why is it useful?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 56 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="currying"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The function needs three values.</li><li>We give one. We get a function that needs two.</li><li>One more. Still a function.</li><li>The last value is here: now it calculates.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Currying changes a function with many arguments into functions that take one argument each. add(1, 2, 3) becomes add(1)(2)(3). Each step remembers its argument in a closure. It is useful to fill in some arguments now and the rest later.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> withTax = rate =&gt; price =&gt; price + price * rate;
+<b class="k">const</b> nepal = withTax(0.13);
+nepal(100); <span class="c">// 113</span>
+<b class="k">const</b> onChange = field =&gt; e =&gt; setForm(field, e.target.value);
+<span class="c">// &lt;input onChange={onChange(&#39;email&#39;)} /&gt;</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One argument at a time</li><li>A closure remembers them</li><li>Some arguments now, the rest later</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#memory-leaks">Previous</a><a class="btn btn-main btn-next" href="#abort-controller">Next</a></div>
+</article>
+<article class="q" id="abort-controller">
+<h2 class="q-title" tabindex="-1" style="outline:0">The user types fast and an old answer arrives after the new one. How do you fix it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 57 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/AbortController" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="abort-controller"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The user types &#39;re&#39;. A request starts.</li><li>Now the text is &#39;react&#39;. Below, we abort the old request.</li><li>The new answer is here. The list is right.</li><li>Without abort the old answer comes last. With abort it never comes.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">This is a race condition. I use an AbortController. Before each new request I call abort on the old one, so its answer can never arrive. The cancelled fetch gives an AbortError, and I ignore that error.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">let</b> controller;
+<b class="k">async</b> <b class="k">function</b> search(text) {
+  controller?.abort();
+  controller = <b class="k">new</b> AbortController();
+  <b class="k">const</b> { signal } = controller;
+  <b class="k">try</b> {
+    <b class="k">const</b> res = <b class="k">await</b> fetch(<span class="s">&#39;/s?q=&#39;</span> + text, { signal });
+    show(<b class="k">await</b> res.json());
+  } <b class="k">catch</b> (e) {
+    <b class="k">if</b> (e.name !== <span class="s">&#39;AbortError&#39;</span>) showError(e);
+  }
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">One controller works once. After abort you need a new one for the next request. For a time limit there is AbortSignal.timeout(5000).</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The name: race condition</li><li>AbortController cancels the old one</li><li>Ignore the AbortError</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#currying">Previous</a><a class="btn btn-main btn-next" href="#web-worker">Next</a></div>
+</article>
+<article class="q" id="web-worker">
+<h2 class="q-title" tabindex="-1" style="outline:0">When do you use a web worker?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 58 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="web-worker"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Heavy work starts. Above on the page, below in a worker.</li><li>Without a worker, no click works now.</li><li>The worker sends the result to the page.</li><li>The worker does the work. The page stays free.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I use a worker for heavy calculations that would freeze the page. It runs in another thread, so the main thread stays free for clicks. They talk with postMessage, and the data is copied. A worker cannot use the DOM.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> worker = <b class="k">new</b> Worker(<span class="s">&#39;sum.js&#39;</span>);
+worker.postMessage(numbers);
+worker.onmessage = event =&gt; show(event.data);
+
+<span class="c">// sum.js</span>
+onmessage = event =&gt; {
+  postMessage(event.data.reduce((a, b) =&gt; a + b, 0));
+};</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">async and await do not help here. Heavy code after an await still runs on the main thread and freezes the page.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Heavy work, no freeze</li><li>Another thread</li><li>postMessage</li><li>No DOM</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#abort-controller">Previous</a><a class="btn btn-main btn-next" href="#long-task">Next</a></div>
+</article>
+<article class="q" id="long-task">
+<h2 class="q-title" tabindex="-1" style="outline:0">A big loop makes the page freeze. What can you do without a worker?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 59 of 60</span><a class="src" href="https://web.dev/articles/optimize-long-tasks" rel="noopener noreferrer" target="_blank">web.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="long-task"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Work is running, and you click a button.</li><li>Small parts: the click runs in the first break.</li><li>One big loop: the click is still waiting.</li><li>Breaks between parts keep the page fast for the user.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I cut the work into small parts and give the main thread a break between them. In each break the browser can handle clicks and draw. I do it with await scheduler.yield(), or with setTimeout in browsers that do not have it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> pause = () =&gt; globalThis.scheduler?.yield
+  ? scheduler.yield()
+  : <b class="k">new</b> Promise(done =&gt; setTimeout(done));
+
+<b class="k">let</b> last = performance.now();
+<b class="k">for</b> (<b class="k">const</b> item <b class="k">of</b> items) {
+  work(item);
+  <b class="k">if</b> (performance.now() - last &gt; 50) {
+    <b class="k">await</b> pause();
+    last = performance.now();
+  }
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">await Promise.resolve() is not a break. It is a microtask, and all microtasks run before the browser can handle a click.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Cut the work into parts</li><li>Give the main thread a break</li><li>scheduler.yield or setTimeout</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#web-worker">Previous</a><a class="btn btn-main btn-next" href="#csrf">Next</a></div>
+</article>
+<article class="q" id="csrf">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is CSRF, and how is it different from XSS?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 60 of 60</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="csrf"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You are logged in at the bank.</li><li>You open a bad site. It has a hidden form.</li><li>The browser sends the form and adds your cookie.</li><li>Without a check, the bank does it.</li><li>A cookie comes by itself. A secret token does not.</li><li>CSRF comes from another site. With XSS, the bad code is inside the page.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With CSRF, another site makes your browser send a request to a site where you are logged in. The browser adds your cookie, so the server thinks it is you. The defence is a secret CSRF token, and SameSite cookies as extra help. XSS is different: there the bad code runs inside your own page.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>Set-Cookie: session=abc; HttpOnly; Secure; SameSite=Lax
+
+<b class="k">&lt;form</b> method=<span class="s">&quot;post&quot;</span> action=<span class="s">&quot;/send&quot;</span><b class="k">&gt;</b>
+  <b class="k">&lt;input</b> type=<span class="s">&quot;hidden&quot;</span> name=<span class="s">&quot;csrf&quot;</span> value=<span class="s">&quot;secret-from-server&quot;</span><b class="k">&gt;</b>
+<b class="k">&lt;/form</b><b class="k">&gt;</b></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">CORS does not stop CSRF. A simple form can be sent to any site. CORS only stops the other page from reading the answer.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Another site sends a request as you</li><li>The browser adds the cookie</li><li>Defence: token, SameSite</li><li>XSS runs inside the page</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#long-task">Previous</a></div>
+</article>
+</div>
+</div>
+</main>
+<footer class="foot"><p id="save-note">Your progress stays in this browser. Nothing is sent anywhere.</p><p class="maker"><span>Made by Nitesh Karki</span> <a href="https://nitesh-karki.com.np/" rel="noopener noreferrer" target="_blank">nitesh-karki.com.np<span class="sr"> (my website, opens a new tab)</span></a> <a href="https://github.com/Nitesh511" rel="noopener noreferrer" target="_blank">GitHub<span class="sr"> (opens a new tab)</span></a></p></footer>
+<script>window.SITE={"topic":"javascript","name":"JavaScript","pics":{"data-types":{"kind":"lanes","lanes":["Value","Primitive","Object"],"steps":[{"put":[["string 'hi'","number 42","{ } object","[1, 2] array","( ) => { } function"],[],[]],"say":"Every value is one of two kinds."},{"put":[["boolean true","{ } object","[1, 2] array","( ) => { } function"],["string 'hi'","number 42"],[]],"say":"Text and numbers are primitives: simple values."},{"put":[["{ } object","[1, 2] array","( ) => { } function"],["string 'hi'","number 42","boolean true","null, undefined","bigint, symbol"],[]],"say":"Seven types are primitive."},{"put":[[],["string 'hi'","number 42","boolean true","null, undefined","bigint, symbol"],["{ } object","[1, 2] array","( ) => { } function"]],"say":"Seven types are primitive. Everything else is an object."}]},"equality":{"kind":"compare","heads":["==","==="],"rows":[["1 and '1'","yes","no"],["0 and false","yes","no"],["null and undefined","yes","no"],["NaN and NaN","no","no"],["{ } and another { }","no","no"]],"say":["== changes '1' to a number. === sees two types.","== changes false to 0.","== treats null and undefined as equal.","NaN is never equal to anything, also not to itself.","Two objects are equal only when they are the same object."]},"coercion":{"kind":"lanes","lanes":["JavaScript makes","Result"],"code":"'5' + 1\n'5' - 1\n'5' * '2'\ntrue + 1\n'abc' - 1","steps":[{"line":1,"put":[["'5' + '1'"],["'51' text"]],"say":"One side is text, so + joins text."},{"line":2,"put":[["'5' + '1'","5 - 1"],["'51' text","4 number"]],"say":"Minus needs numbers, so text becomes a number."},{"line":3,"put":[["'5' + '1'","5 - 1","5 * 2"],["'51' text","4 number","10 number"]],"say":"Times also needs numbers."},{"line":4,"put":[["'5' + '1'","5 - 1","5 * 2","1 + 1"],["'51' text","4 number","10 number","2 number"]],"say":"No text here, so true becomes 1."},{"line":5,"put":[["'5' + '1'","5 - 1","5 * 2","1 + 1","NaN - 1"],["!'51' text","+4 number","+10 number","+2 number","!NaN"]],"say":"Only + joins text. All other signs make numbers."}],"lines":["\u003cspan class=\"s\">&#39;5&#39;\u003c/span> + 1","\u003cspan class=\"s\">&#39;5&#39;\u003c/span> - 1","\u003cspan class=\"s\">&#39;5&#39;\u003c/span> * \u003cspan class=\"s\">&#39;2&#39;\u003c/span>","true + 1","\u003cspan class=\"s\">&#39;abc&#39;\u003c/span> - 1"]},"falsy":{"kind":"lanes","lanes":["Value","Falsy","Truthy"],"steps":[{"put":[["0, -0, 0n","empty text","[ ] empty array","'0' text","null, undefined"],[],[]],"say":"if (value) asks: does it act like true or false?"},{"put":[["[ ] empty array","'0' text","{ } empty object","NaN","null, undefined"],["!false","!0, -0, 0n","!empty text"],[]],"say":"Zero and empty text act like false."},{"put":[["[ ] empty array","'0' text","{ } empty object"],["!false","!0, -0, 0n","!empty text","!null, undefined","!NaN"],[]],"say":"null, undefined and NaN too. The list is complete."},{"put":[[],["!false","!0, -0, 0n","!empty text","!null, undefined","!NaN"],["+[ ] empty array","+{ } empty object","+'0' text","+'false' text","+-1 and all others"]],"say":"Everything else is truthy, even empty arrays and objects."}]},"var-let-const":{"kind":"compare","heads":["var","let","const"],"rows":[["Lives in","function","block","block"],["New value later","yes","yes","no"],["Read before its line","undefined","error","error"],["Same name twice","yes","no","no"],["Needs a value at once","no","no","yes"]],"say":["var ignores the block. let and const stay inside it.","const cannot get a new value.","var gives undefined. let and const give an error.","let and const stop you when you repeat a name.","const must get its value on the same line."]},"es6-features":{"kind":"lanes","lanes":["The old way","ES6: 2015","Later"],"steps":[{"put":[["var","function (x) { }","'Hi ' + name","user.name, user.age","callbacks"],[],[]],"say":"Before 2015, code looked like this."},{"put":[["var","function (x) { }","'Hi ' + name","user.name, user.age","callbacks"],["+let, const","+x => x * 2"],[]],"say":"ES6: names for one block, and short functions."},{"put":[["var","function (x) { }","'Hi ' + name","user.name, user.age","callbacks"],["+let, const","+x => x * 2","+Hi ${name}","+{ name, age } = user","+Promise"],[]],"say":"Template strings, destructuring and promises. Also classes and modules."},{"put":[["var","function (x) { }","'Hi ' + name","user.name, user.age","callbacks"],["+let, const","+x => x * 2","+Hi ${name}","+{ name, age } = user","+Promise"],["2016: includes, **","2017: async, await","2020: ?. and ??","2023: toSorted","2024: Object.groupBy"]],"say":"ES6 was the big step. Now a small version comes every year."}]},"null-undefined":{"kind":"compare","heads":["undefined","null"],"rows":[["Who sets it","JavaScript","you"],["Meaning","no value yet","empty on purpose"],["Default value is used","yes","no"],["Stays in JSON","no","yes"],["typeof","'undefined'","'object'"]],"say":["JavaScript gives undefined. You write null.","A missing field is undefined. \"No user\" is null.","f(undefined) uses the default. f(null) does not.","JSON.stringify leaves out fields that are undefined.","typeof null says 'object'. This is an old mistake."]},"scope":{"kind":"nest","tree":"global: x = 1(function: y = 2(block: z = 3))","steps":[{"now":["block: z = 3"],"tag":{"block: z = 3":"reads x"},"say":"Code in the block reads x. It looks here first."},{"now":["function: y = 2"],"wait":["block: z = 3"],"tag":{"block: z = 3":"reads x","function: y = 2":"no x here"},"say":"x is not there. It looks one scope out."},{"good":["global: x = 1"],"wait":["block: z = 3","function: y = 2"],"tag":{"block: z = 3":"reads x","function: y = 2":"no x here","global: x = 1":"found"},"say":"Found: x is 1."},{"good":["block: z = 3","function: y = 2","global: x = 1"],"tag":{"block: z = 3":"sees x, y, z","function: y = 2":"sees x, y","global: x = 1":"sees only x"},"say":"Inside sees outside. Outside never sees inside."}]},"value-reference":{"kind":"lanes","lanes":["Variables","Objects in memory"],"code":"let a = 1;\nlet b = a;\nb = 2;\n\nconst p = { n: 1 };\nconst q = p;\nq.n = 2;","steps":[{"line":2,"put":[["a = 1","b = 1"],[]],"say":"The number is copied. Now there are two numbers."},{"line":3,"put":[["+a = 1","+b = 2"],[]],"say":"Only b changes. a is still 1."},{"line":5,"put":[["+a = 1","+b = 2","p → object A"],["object A: n = 1"]],"say":"p does not hold the object. It points to it."},{"line":6,"put":[["+a = 1","+b = 2","p → object A","q → object A"],["object A: n = 1"]],"say":"Only the pointer is copied. There is still one object."},{"line":7,"put":[["+a = 1","+b = 2","p → object A","q → object A"],["object A: n = 2"]],"say":"One object, two names. p.n is now 2 too."}],"lines":["\u003cb class=\"k\">let\u003c/b> a = 1;","\u003cb class=\"k\">let\u003c/b> b = a;","b = 2;","","\u003cb class=\"k\">const\u003c/b> p = { n: 1 };","\u003cb class=\"k\">const\u003c/b> q = p;","q.n = 2;"]},"arrow-functions":{"kind":"compare","heads":["function","Arrow =>"],"rows":[["Has its own this","yes","no"],["this in a callback","is lost","is kept"],["Good as object method","yes","no"],["Works with new","yes","no"],["Has arguments","yes","no"]],"say":["An arrow takes this from the code around it.","So an arrow is good for timers and callbacks.","As a method it is wrong: this is not the object.","An arrow cannot be a constructor.","Use (...args) in an arrow."]},"callback":{"kind":"flow","boxes":[["x => x * 2","the callback: you write it"],["[1, 2, 3].map( )","higher-order: it takes a function"],["map calls it","once for 1, for 2 and for 3"],["[2, 4, 6]","the result"]],"steps":[{"at":0,"say":"You write a small function. You do not call it."},{"at":1,"say":"You give it to map. map is the higher-order function."},{"at":2,"say":"map calls your function back for each item."},{"at":3,"tone":"good","say":"You write what to do. map does the loop."}]},"map-filter-reduce":{"kind":"flow","boxes":[["[1, 2, 3, 4]","start"],["map: x * 2","[2, 4, 6, 8]  same length"],["filter: x > 4","[6, 8]  fewer items"],["reduce: sum","14  one value"]],"steps":[{"at":0,"say":"We start with four numbers."},{"at":1,"say":"map changes every item. Four in, four out."},{"at":2,"say":"filter keeps only the items that pass the test."},{"at":3,"tone":"good","say":"reduce makes one value from all items."}]},"map-foreach":{"kind":"lanes","lanes":["map","forEach"],"code":"const list = [1, 2, 3];\nconst a = list.map(x => x * 2);\nconst b = list.forEach(x => log(x));","steps":[{"line":1,"put":[["calls f: 1, 2, 3"],["calls f for 1, 2, 3"]],"say":"Both go through all items."},{"line":2,"put":[["calls f: 1, 2, 3","+gives [2, 4, 6]"],["calls f for 1, 2, 3"]],"say":"map collects every result in a new array."},{"line":3,"put":[["calls f: 1, 2, 3","+gives [2, 4, 6]"],["calls f for 1, 2, 3","!gives undefined"]],"say":"forEach throws the results away."},{"put":[["calls f: 1, 2, 3","+gives [2, 4, 6]","+for a new list"],["calls f for 1, 2, 3","!gives undefined","only to do something"]],"say":"You need a new list: map. You only do something: forEach."}],"lines":["\u003cb class=\"k\">const\u003c/b> list = [1, 2, 3];","\u003cb class=\"k\">const\u003c/b> a = list.map(x =&gt; x * 2);","\u003cb class=\"k\">const\u003c/b> b = list.forEach(x =&gt; log(x));"]},"slice-splice":{"kind":"lanes","lanes":["The array is now","You get"],"code":"const list = ['a', 'b', 'c', 'd'];\nlist.slice(1, 3);\nlist.splice(1, 2);\nlist.splice(1, 0, 'x');","steps":[{"line":1,"put":[["start:  a b c d"],[]],"say":"Positions start at 0: a is 0, b is 1."},{"line":2,"put":[["start:  a b c d","+slice:  a b c d"],["+slice:  copy of b c"]],"say":"slice copies from 1 up to 3. The array stays."},{"line":3,"put":[["start:  a b c d","+slice:  a b c d","!splice:  a d"],["+slice:  copy of b c","!splice:  b c, cut out"]],"say":"splice cuts 2 items out. The array is changed."},{"line":4,"put":[["start:  a b c d","+slice:  a b c d","!splice:  a d","!splice adds:  a x d"],["+slice:  copy of b c","!splice:  b c, cut out","nothing cut:  [ ]"]],"say":"slice copies. splice cuts and changes the array."}],"lines":["\u003cb class=\"k\">const\u003c/b> list = [\u003cspan class=\"s\">&#39;a&#39;\u003c/span>, \u003cspan class=\"s\">&#39;b&#39;\u003c/span>, \u003cspan class=\"s\">&#39;c&#39;\u003c/span>, \u003cspan class=\"s\">&#39;d&#39;\u003c/span>];","list.slice(1, 3);","list.splice(1, 2);","list.splice(1, 0, \u003cspan class=\"s\">&#39;x&#39;\u003c/span>);"]},"for-in-for-of":{"kind":"lanes","lanes":["for...in: keys","for...of: values"],"code":"const list = ['a', 'b'];\nfor (const x in list) log(x);\nfor (const x of list) log(x);\n\nconst user = { name: 'Asha' };\nfor (const x in user) log(x);\nfor (const x of user) log(x);","steps":[{"line":2,"put":[["list: '0', '1'"],[]],"say":"in gives the keys. For an array, the positions as text."},{"line":3,"put":[["list: '0', '1'"],["+list: 'a', 'b'"]],"say":"of gives the values."},{"line":6,"put":[["list: '0', '1'","+user: 'name'"],["+list: 'a', 'b'"]],"say":"in is useful for the keys of an object."},{"line":7,"put":[["!list: '0', '1'","+user: 'name'"],["+list: 'a', 'b'","!user: TypeError"]],"say":"Arrays: use of. Objects: use in."}],"lines":["\u003cb class=\"k\">const\u003c/b> list = [\u003cspan class=\"s\">&#39;a&#39;\u003c/span>, \u003cspan class=\"s\">&#39;b&#39;\u003c/span>];","\u003cb class=\"k\">for\u003c/b> (\u003cb class=\"k\">const\u003c/b> x \u003cb class=\"k\">in\u003c/b> list) log(x);","\u003cb class=\"k\">for\u003c/b> (\u003cb class=\"k\">const\u003c/b> x \u003cb class=\"k\">of\u003c/b> list) log(x);","","\u003cb class=\"k\">const\u003c/b> user = { name: \u003cspan class=\"s\">&#39;Asha&#39;\u003c/span> };","\u003cb class=\"k\">for\u003c/b> (\u003cb class=\"k\">const\u003c/b> x \u003cb class=\"k\">in\u003c/b> user) log(x);","\u003cb class=\"k\">for\u003c/b> (\u003cb class=\"k\">const\u003c/b> x \u003cb class=\"k\">of\u003c/b> user) log(x);"]},"spread-rest":{"kind":"flow","boxes":[["a = [1, 2]","one array"],["[...a, 3]","spread: opens it"],["[1, 2, 3]","a new array"],["[first, ...rest]","rest: collects"],["1 and [2, 3]","first and rest"]],"steps":[{"at":0,"say":"We have an array with two items."},{"at":1,"say":"On the right side, the dots open the array: spread."},{"at":2,"tone":"good","say":"The parts are now in a new array."},{"at":3,"say":"On the left side, the dots collect: rest."},{"at":4,"tone":"good","say":"Spread opens. Rest collects."}]},"destructuring":{"kind":"lanes","lanes":["user","New variables"],"code":"const user = { name: 'Asha', age: 30 };\n\nconst {\n  name,\n  age: years,\n  city = 'Pokhara',\n} = user;","steps":[{"line":1,"put":[["name: 'Asha'","age: 30"],[]],"say":"An object with two fields."},{"line":4,"put":[["name: 'Asha'","age: 30"],["name = 'Asha'"]],"say":"Same name: the value goes into a variable."},{"line":5,"put":[["name: 'Asha'","age: 30"],["name = 'Asha'","years = 30"]],"say":"A colon gives a new name."},{"line":6,"put":[["name: 'Asha'","age: 30","!no city"],["+name = 'Asha'","+years = 30","+city = 'Pokhara'"]],"say":"user has no city, so the default is used."}],"lines":["\u003cb class=\"k\">const\u003c/b> user = { name: \u003cspan class=\"s\">&#39;Asha&#39;\u003c/span>, age: 30 };","","\u003cb class=\"k\">const\u003c/b> {","  name,","  age: years,","  city = \u003cspan class=\"s\">&#39;Pokhara&#39;\u003c/span>,","} = user;"]},"nullish":{"kind":"compare","heads":["a || 5","a ?? 5","a?.b"],"rows":[["a is null","5","5","undefined, no error"],["a is undefined","5","5","undefined, no error"],["a is 0","5 (wrong)","0","undefined"],["a is empty text","5 (wrong)","empty text","undefined"],["a is { b: 7 }","the object","the object","7"]],"say":["Nothing there: both use 5. ?. stops without an error.","The same for undefined.","0 is a real value. Only ?? keeps it.","Empty text is also kept by ??.","There is an object, so ?. reads the field."]},"timers":{"kind":"time","end":10,"rows":[{"name":"setTimeout","bars":[[0,2,"waits","wait"],[2,3,"f","good"]]},{"name":"setInterval","bars":[[0,2,"waits","wait"],[2,3,"f","good"],[4,5,"f","good"],[6,7,"f","good"],[8,9,"f","good"]]}],"marks":[[9.5,"clearInterval","bad"]],"steps":[{"at":1,"say":"Both wait for the delay."},{"at":3,"say":"Both run f for the first time."},{"at":7,"say":"setTimeout is finished. setInterval runs again and again."},{"at":10,"say":"Timeout: once. Interval: again and again, until you clear it."}]},"call-stack":{"kind":"lanes","lanes":["Started","Call stack","Ended"],"code":"function a() { b(); }\nfunction b() { c(); }\nfunction c() { return 1; }\na();","steps":[{"line":4,"put":[["1st: a"],["a( )"],[]],"say":"We call a. It goes on the stack."},{"line":1,"put":[["1st: a","2nd: b"],["b( )","a( )"],[]],"say":"a calls b. b goes on top. a waits."},{"line":2,"put":[["1st: a","2nd: b","3rd: c"],["c( )","b( )","a( )"],[]],"say":"b calls c. Only the top one runs."},{"line":3,"put":[["1st: a","2nd: b","3rd: c"],["b( )","a( )"],["+c( )"]],"say":"c ends first and leaves the stack."},{"line":2,"put":[["1st: a","2nd: b","3rd: c"],["a( )"],["+c( )","+b( )"]],"say":"Then b ends."},{"line":4,"put":[["1st: a","2nd: b","3rd: c"],[],["+c( )","+b( )","+a( )"]],"say":"Last in, first out."}],"lines":["\u003cb class=\"k\">function\u003c/b> a() { b(); }","\u003cb class=\"k\">function\u003c/b> b() { c(); }","\u003cb class=\"k\">function\u003c/b> c() { \u003cb class=\"k\">return\u003c/b> 1; }","a();"]},"query-selector":{"kind":"lanes","lanes":["The page","querySelector","querySelectorAll"],"code":"const first = document.querySelector('li');\nconst all = document.querySelectorAll('li');\ndocument.querySelector('p');\ndocument.querySelectorAll('p');\nul.append(document.createElement('li'));","steps":[{"line":1,"put":[["li A","li B","li C"],["+finds only A"],[]],"say":"One element: the first that fits."},{"line":2,"put":[["li A","li B","li C"],["+finds only A"],["+finds A, B, C"]],"say":"All: a list with every element that fits."},{"line":[3,4],"put":[["li A","li B","li C","no p"],["+finds only A","!p: null"],["+finds A, B, C","+p: empty list"]],"say":"Nothing found: null, or an empty list."},{"line":5,"put":[["li A","li B","li C","no p","li D, added later"],["+finds only A","!p: null"],["+finds A, B, C","+p: empty list","!D is not in the list"]],"say":"First or null. All, or an empty list, fixed at that moment."}],"lines":["\u003cb class=\"k\">const\u003c/b> first = document.querySelector(\u003cspan class=\"s\">&#39;li&#39;\u003c/span>);","\u003cb class=\"k\">const\u003c/b> all = document.querySelectorAll(\u003cspan class=\"s\">&#39;li&#39;\u003c/span>);","document.querySelector(\u003cspan class=\"s\">&#39;p&#39;\u003c/span>);","document.querySelectorAll(\u003cspan class=\"s\">&#39;p&#39;\u003c/span>);","ul.append(document.createElement(\u003cspan class=\"s\">&#39;li&#39;\u003c/span>));"]},"prevent-stop":{"kind":"compare","heads":["preventDefault","stopPropagation"],"rows":[["Form is sent, link opens","no","yes"],["Parents get the event","yes","no"],["Use it for","a form, a link","a nested button"]],"say":["preventDefault stops the action of the browser.","stopPropagation stops the way up to the parents.","Two different things. You can also use both."]},"hoisting":{"kind":"lanes","lanes":["Memory","Console"],"code":"sayHi();\nconsole.log(a);\nconsole.log(b);\n\nfunction sayHi() { console.log('hi'); }\nvar a = 1;\nlet b = 2;","steps":[{"put":[["sayHi: whole function","a: undefined","b: no value"],[]],"say":"Before line 1 runs, all names are prepared."},{"line":1,"put":[["+sayHi: whole function","a: undefined","b: no value"],["+hi"]],"say":"The function is ready. The early call works."},{"line":2,"put":[["+sayHi: whole function","a: undefined","b: no value"],["+hi","undefined"]],"say":"var exists, but the value 1 is not there yet."},{"line":3,"put":[["+sayHi: whole function","a: undefined","!b: no value"],["+hi","undefined","!ReferenceError"]],"say":"function: works. var: undefined. let and const: error."}],"lines":["sayHi();","console.log(a);","console.log(b);","","\u003cb class=\"k\">function\u003c/b> sayHi() { console.log(\u003cspan class=\"s\">&#39;hi&#39;\u003c/span>); }","\u003cb class=\"k\">var\u003c/b> a = 1;","\u003cb class=\"k\">let\u003c/b> b = 2;"]},"execution-context":{"kind":"lanes","lanes":["Call stack","Global context","Context of price( )"],"code":"const tax = 2;\nfunction price(n) {\n  const sum = n + tax;\n  return sum;\n}\nprice(10);","steps":[{"put":[["global"],["tax: no value yet","price: function"],[]],"say":"First, JavaScript prepares the names. No line has run yet."},{"line":1,"put":[["global"],["tax = 2","price: function"],[]],"say":"Then it runs the lines. tax gets its value."},{"line":6,"put":[["price( )","global"],["tax = 2","price: function"],["n = 10","sum: no value yet","this","link to global"]],"say":"The call makes a new context, on top of the stack."},{"line":3,"put":[["price( )","global"],["+tax = 2","price: function"],["+n = 10","+sum = 12","+this","+link to global"]],"say":"Each call has its own box: variables, this, link outside."}],"lines":["\u003cb class=\"k\">const\u003c/b> tax = 2;","\u003cb class=\"k\">function\u003c/b> price(n) {","  \u003cb class=\"k\">const\u003c/b> sum = n + tax;","  \u003cb class=\"k\">return\u003c/b> sum;","}","price(10);"]},"dead-zone":{"kind":"time","end":10,"rows":[{"name":"function f","bars":[[0,10,"ready","good"]]},{"name":"var a","bars":[[0,6,"undefined","wait"],[6,10,"a = 1","good"]]},{"name":"let b","bars":[[0,6,"dead zone: error","bad"],[6,10,"b = 2","good"]]}],"marks":[[6,"Its line runs","now"]],"steps":[{"at":1,"say":"The block starts. All three names are known."},{"at":5,"say":"Reading b now is an error. This is the dead zone."},{"at":6,"say":"Now the line of the declaration runs."},{"at":10,"say":"From its line on, b is safe to use."}]},"closure":{"kind":"lanes","lanes":["Call stack","Kept in memory","Result"],"code":"function makeCounter() {\n  let n = 0;\n  return () => ++n;\n}\n\nconst next = makeCounter();\nnext();\nnext();","steps":[{"line":6,"put":[["makeCounter( )"],[],[]],"say":"We call makeCounter."},{"line":2,"put":[["makeCounter( )"],["n = 0"],[]],"say":"It makes its own variable n."},{"line":3,"put":[["makeCounter( )"],["n = 0","inner function"],[]],"say":"It gives back a function that uses n."},{"line":6,"put":[[],["+n = 0","+inner function"],[]],"say":"makeCounter has ended, but n is still there."},{"line":7,"put":[["next( )"],["+n = 1","+inner function"],["1"]],"say":"next still finds n and changes it."},{"line":8,"put":[["next( )"],["+n = 2","+inner function"],["1","2"]],"say":"The function remembers n. That is a closure."}],"lines":["\u003cb class=\"k\">function\u003c/b> makeCounter() {","  \u003cb class=\"k\">let\u003c/b> n = 0;","  \u003cb class=\"k\">return\u003c/b> () =&gt; ++n;","}","","\u003cb class=\"k\">const\u003c/b> next = makeCounter();","next();","next();"]},"loop-closure":{"kind":"lanes","lanes":["Variable i","Timers wait","Console"],"code":"for (var i = 0; i \u003c 3; i++) {\n  setTimeout(() => log(i));\n}\n\nfor (let i = 0; i \u003c 3; i++) {\n  setTimeout(() => log(i));\n}","steps":[{"line":1,"put":[["var: one i = 0"],[],[]],"say":"var makes only one i."},{"line":2,"put":[["var: one i = 1"],["timer 1","timer 2"],[]],"say":"Each round starts a timer. No timer runs yet."},{"line":3,"put":[["!var: one i = 3"],["timer 1","timer 2","timer 3"],[]],"say":"The loop ends first. Now i is 3."},{"put":[["!var: one i = 3"],[],["!3 3 3"]],"say":"All timers read the same i."},{"line":5,"put":[["!var: one i = 3","+let: i = 0","+let: i = 1","+let: i = 2"],[],["!3 3 3"]],"say":"let makes a new i for each round."},{"line":6,"put":[["!var: one i = 3","+let: i = 0","+let: i = 1","+let: i = 2"],[],["!3 3 3","+0 1 2"]],"say":"var: one i, 3 3 3. let: three i, 0 1 2."}],"lines":["\u003cb class=\"k\">for\u003c/b> (\u003cb class=\"k\">var\u003c/b> i = 0; i &lt; 3; i++) {","  setTimeout(() =&gt; log(i));","}","","\u003cb class=\"k\">for\u003c/b> (\u003cb class=\"k\">let\u003c/b> i = 0; i &lt; 3; i++) {","  setTimeout(() =&gt; log(i));","}"]},"array-mutation":{"kind":"lanes","lanes":["Changes the array","Gives a new array"],"steps":[{"put":[["push, pop","shift, unshift"],[]],"say":"Adding and removing at the ends changes the array."},{"put":[["push, pop","shift, unshift","splice","sort","reverse"],[]],"say":"splice, sort and reverse change it too."},{"put":[["push, pop","shift, unshift","splice","sort","reverse"],["+map, filter","+slice, concat"]],"say":"These leave the original alone."},{"put":[["!push, pop","!shift, unshift","!splice","!sort","!reverse"],["+map, filter","+slice, concat","+toSpliced, with","+toSorted","+toReversed"]],"say":"For React state, use only the right side."}]},"shallow-deep-copy":{"kind":"lanes","lanes":["a","b = a","c = spread","d = deep copy"],"code":"const a = { n: 1, box: { x: 1 } };\nconst b = a;\nconst c = { ...a };\nconst d = structuredClone(a);\n\na.n = 5;\na.box.x = 9;","steps":[{"line":1,"put":[["a.n = 1","a.box.x = 1"],[],[],[]],"say":"An object with another object inside."},{"line":[2,3,4],"put":[["a.n = 1","a.box.x = 1"],["b.n = 1","b.box.x = 1"],["c.n = 1","c.box.x = 1"],["d.n = 1","d.box.x = 1"]],"say":"Three ways to \"copy\" it. They look the same."},{"line":6,"put":[["a.n = 5","a.box.x = 1"],["!b.n = 5","b.box.x = 1"],["+c.n = 1","c.box.x = 1"],["+d.n = 1","d.box.x = 1"]],"say":"We change the first level of a. b changes too."},{"line":7,"put":[["a.n = 5","a.box.x = 9"],["!b.n = 5","!b.box.x = 9"],["+c.n = 1","!c.box.x = 9"],["+d.n = 1","+d.box.x = 1"]],"say":"Spread protects the first level. Only a deep copy protects all."}],"lines":["\u003cb class=\"k\">const\u003c/b> a = { n: 1, box: { x: 1 } };","\u003cb class=\"k\">const\u003c/b> b = a;","\u003cb class=\"k\">const\u003c/b> c = { ...a };","\u003cb class=\"k\">const\u003c/b> d = structuredClone(a);","","a.n = 5;","a.box.x = 9;"]},"this":{"kind":"lanes","lanes":["How it is called","this is"],"code":"user.hi();\nnew User();\nhi.call(bob);\nhi();\nconst f = () => this;","steps":[{"line":1,"put":[["with a dot"],["+user"]],"say":"The object before the dot."},{"line":2,"put":[["with a dot","with new"],["+user","+the new object"]],"say":"new makes an object. this is that object."},{"line":3,"put":[["with a dot","with new","with call or bind"],["+user","+the new object","+bob: you choose"]],"say":"call, apply and bind set this by hand."},{"line":4,"put":[["with a dot","with new","with call or bind","alone"],["+user","+the new object","+bob: you choose","!undefined"]],"say":"Nobody is before the dot. In strict mode: undefined."},{"line":5,"put":[["with a dot","with new","with call or bind","alone","arrow function"],["+user","+the new object","+bob: you choose","!undefined","this from outside"]],"say":"Look at the call, not at the function."}],"lines":["user.hi();","\u003cb class=\"k\">new\u003c/b> User();","hi.call(bob);","hi();","\u003cb class=\"k\">const\u003c/b> f = () =&gt; \u003cb class=\"k\">this\u003c/b>;"]},"call-apply-bind":{"kind":"compare","heads":["call","apply","bind"],"rows":[["Sets this","yes","yes","yes"],["Runs at once","yes","yes","no"],["Arguments","one by one","in an array","one by one"],["Gives back","the result","the result","a new function"]],"say":["All three choose what this is.","bind waits. call and apply run now.","apply: a for array. call: c for comma.","You call the function from bind later."]},"prototype":{"kind":"tree","tree":"null(Object.prototype(Dog.prototype(rex,max)))","steps":[{"now":["rex"],"tag":{"rex":"name: 'Rex'","Dog.prototype":"bark","Object.prototype":"toString"},"say":"rex.toString(): first look in rex itself."},{"now":["Dog.prototype"],"wait":["rex"],"tag":{"rex":"name: 'Rex'","Dog.prototype":"bark","Object.prototype":"toString"},"say":"Not there. Look one step up."},{"good":["Object.prototype"],"wait":["rex","Dog.prototype"],"tag":{"rex":"name: 'Rex'","Dog.prototype":"bark","Object.prototype":"toString: found"},"say":"Found. The search stops here."},{"bad":["null"],"wait":["rex","Dog.prototype","Object.prototype"],"tag":{"null":"end: undefined"},"say":"A field that nobody has: the end is null, the result undefined."},{"good":["rex","max","Dog.prototype","Object.prototype"],"off":["null"],"tag":{"rex":"name: 'Rex'","max":"name: 'Max'","Dog.prototype":"bark: one for all","Object.prototype":"toString"},"say":"The search goes up. All dogs share one bark."}]},"classes":{"kind":"lanes","lanes":["In each object","Car.prototype","Car itself"],"code":"class Car {\n  wheels = 4;\n  #speed = 0;\n  drive() { this.#speed = 50; }\n  static make() { return new Car(); }\n}\nconst a = new Car();\nconst b = new Car();","steps":[{"line":4,"put":[[],["drive( )"],[]],"say":"A method is stored once, on the prototype."},{"line":5,"put":[[],["drive( )"],["make( )"]],"say":"static belongs to the class: Car.make()."},{"line":7,"put":[["a.wheels = 4","a.#speed = 0"],["drive( )"],["make( )"]],"say":"new gives the object its own fields. # is private."},{"line":8,"put":[["+a.wheels = 4","+a.#speed = 0","+b.wheels = 4","+b.#speed = 0"],["+drive( )","shared by a and b"],["+make( )","Car.make( )"]],"say":"Fields: one for each. Methods: shared. static: on the class."}],"lines":["\u003cb class=\"k\">class\u003c/b> Car {","  wheels = 4;","  #speed = 0;","  drive() { \u003cb class=\"k\">this\u003c/b>.#speed = 50; }","  \u003cb class=\"k\">static\u003c/b> make() { \u003cb class=\"k\">return\u003c/b> \u003cb class=\"k\">new\u003c/b> Car(); }","}","\u003cb class=\"k\">const\u003c/b> a = \u003cb class=\"k\">new\u003c/b> Car();","\u003cb class=\"k\">const\u003c/b> b = \u003cb class=\"k\">new\u003c/b> Car();"]},"new-operator":{"kind":"flow","boxes":[["1. Empty object","{ }"],["2. Link","{ } gets Car.prototype"],["3. Run Car","this is the new object"],["4. Give it back","{ color: 'red' }"]],"steps":[{"at":0,"say":"new Car('red') starts with an empty object."},{"at":1,"say":"The object is linked, so it can use the methods."},{"at":2,"say":"The constructor runs and fills this."},{"at":3,"tone":"good","say":"Make, link, run, give back."}]},"map-set":{"kind":"compare","heads":["Object","Map","Set"],"rows":[["Holds","key and value","key and value","only values"],["A key can be","text, symbol","anything","no keys"],["Knows its size","no","yes","yes"],["Same one twice","replaces","replaces","keeps one"],["Works with JSON","yes","no","no"]],"say":["Map is like an object. Set is like a list.","In a Map, even an object can be a key.","map.size and set.size are ready to use.","A Set never holds the same value twice.","For data to and from a server, use a plain object."]},"event-loop":{"kind":"lanes","lanes":["Call stack","Microtasks","Tasks","Console"],"code":"log('1');\nsetTimeout(() => log('2'), 0);\nPromise.resolve().then(() => log('3'));\nlog('4');","steps":[{"line":1,"put":[["script"],[],[],["1"]],"say":"The script runs, line by line."},{"line":2,"put":[["script"],[],["log('2')"],["1"]],"say":"A timer callback waits as a task."},{"line":3,"put":[["script"],["log('3')"],["log('2')"],["1"]],"say":"A promise callback waits as a microtask."},{"line":4,"put":[["script"],["log('3')"],["log('2')"],["1","4"]],"say":"The script continues. Waiting things must wait."},{"put":[[],["log('3')"],["log('2')"],["1","4"]],"say":"The stack is empty. Microtasks go first."},{"line":3,"put":[["log('3')"],[],["log('2')"],["1","4","+3"]],"say":"All microtasks run before the next task."},{"line":2,"put":[["log('2')"],[],[],["1","4","+3","2"]],"say":"Script, then all microtasks, then one task: 1 4 3 2."}],"lines":["log(\u003cspan class=\"s\">&#39;1&#39;\u003c/span>);","setTimeout(() =&gt; log(\u003cspan class=\"s\">&#39;2&#39;\u003c/span>), 0);","Promise.resolve().then(() =&gt; log(\u003cspan class=\"s\">&#39;3&#39;\u003c/span>));","log(\u003cspan class=\"s\">&#39;4&#39;\u003c/span>);"]},"promise":{"kind":"tree","tree":"pending(fulfilled(then: value),rejected(catch: error))","steps":[{"now":["pending"],"tag":{"pending":"waiting"},"say":"It starts as pending. The result is not here yet."},{"good":["fulfilled","then: value"],"off":["rejected","catch: error"],"say":"It worked: fulfilled. then gets the value."},{"bad":["rejected","catch: error"],"off":["fulfilled","then: value"],"say":"It failed: rejected. catch gets the error."},{"now":["pending"],"good":["fulfilled","then: value"],"bad":["rejected","catch: error"],"tag":{"pending":"changes once"},"say":"Only one of the two ways, and only once."}]},"async-await":{"kind":"lanes","lanes":["Call stack","Paused, waiting","Console"],"code":"async function load() {\n  log('A');\n  await fetchUser();\n  log('B');\n}\nload();\nlog('C');","steps":[{"line":6,"put":[["load( )","script"],[],[]],"say":"We call load."},{"line":2,"put":[["load( )","script"],[],["A before await"]],"say":"It starts at once, like a normal function."},{"line":3,"put":[["script"],["load( )"],["A before await"]],"say":"await: load leaves the stack and waits."},{"line":7,"put":[["script"],["load( )"],["A before await","+C other code"]],"say":"The code after load() continues. Nothing is blocked."},{"line":4,"put":[["load( )"],[],["A before await","+C other code","B after await"]],"say":"The data is here. load continues: A C B."}],"lines":["\u003cb class=\"k\">async\u003c/b> \u003cb class=\"k\">function\u003c/b> load() {","  log(\u003cspan class=\"s\">&#39;A&#39;\u003c/span>);","  \u003cb class=\"k\">await\u003c/b> fetchUser();","  log(\u003cspan class=\"s\">&#39;B&#39;\u003c/span>);","}","load();","log(\u003cspan class=\"s\">&#39;C&#39;\u003c/span>);"]},"async-errors":{"kind":"flow","boxes":[["await fetch","no network: throws"],["Check res.ok","404 and 500 do not throw"],["throw Error","you must write this"],["catch","show a message"],["finally","hide the loader"]],"steps":[{"at":0,"say":"Without a network, fetch throws. That goes to catch."},{"at":1,"tone":"bad","say":"A 404 looks like success. fetch does not throw."},{"at":2,"tone":"wait","say":"So you check res.ok and throw it yourself."},{"at":3,"say":"catch gets both kinds of error."},{"at":4,"tone":"good","say":"finally runs always, after success and after an error."}]},"fetch-axios":{"kind":"compare","heads":["fetch","axios"],"rows":[["Built into the browser","yes","no"],["404 and 500 go to catch","no","yes"],["JSON without extra code","no","yes"],["One place for all requests","you write it","interceptors"],["Stop after 5 seconds","AbortSignal.timeout","timeout: 5000"]],"say":["fetch costs nothing. axios is one more package.","With fetch, you must check res.ok.","With fetch: JSON.stringify before, res.json() after.","For example, add the login token to every request.","fetch is enough for small needs. axios saves repeated code."]},"await-together":{"kind":"time","end":9,"rows":[{"name":"One by one","bars":[[0,3,"user","now"],[3,6,"posts","now"],[6,9,"likes","now"]]},{"name":"Together: 1","bars":[[0,3,"user","good"]]},{"name":"Together: 2","bars":[[0,3,"posts","good"]]},{"name":"Together: 3","bars":[[0,3,"likes","good"]]}],"marks":[[3,"All done","good"],[9,"Done","bad"]],"steps":[{"at":1,"say":"Above: one starts. Below: all three start."},{"at":3,"say":"Together: everything is here after 3 seconds."},{"at":6,"say":"One by one: it is still waiting."},{"at":9,"say":"One by one: 9 seconds. Together: 3 seconds."}]},"promise-combinators":{"kind":"time","end":10,"rows":[{"name":"A","bars":[[0,3,"fails","bad"]]},{"name":"B","bars":[[0,6,"works","good"]]},{"name":"C","bars":[[0,10,"works","good"]]}],"marks":[[3,"all, race: error","bad"],[6,"any: B","good"],[10,"allSettled","good"]],"steps":[{"at":1,"say":"Three requests start together."},{"at":3,"say":"A fails first. all and race end now, with an error."},{"at":6,"say":"B is the first that works. any takes it."},{"at":10,"say":"All are finished. allSettled gives three results."}]},"api-data-dom":{"kind":"lanes","lanes":["From the API","In memory","On the page"],"code":"list.textContent = 'Loading…';\ntry {\n  const res = await fetch('/api/users');\n  if (!res.ok) throw new Error('Status ' + res.status);\n  const users = await res.json();\n  list.replaceChildren(...users.map(user => {\n    const li = document.createElement('li');\n    li.textContent = user.name;\n    return li;\n  }));\n} catch { list.textContent = 'Please try again'; }","steps":[{"line":1,"put":[[],[],["Loading…"]],"say":"The user sees at once that something happens."},{"line":[3,4,5],"put":[["{ name: 'Asha' }","{ name: 'Ravi' }"],[],["Loading…"]],"say":"Get the data, and check that it is good."},{"line":[7,8],"put":[["{ name: 'Asha' }","{ name: 'Ravi' }"],["li: Asha","li: Ravi"],["Loading…"]],"say":"Make one element for each item. Not on the page yet."},{"line":6,"put":[["{ name: 'Asha' }","{ name: 'Ravi' }"],[],["+li: Asha","+li: Ravi"]],"say":"Put all in at once. They replace the loading text."},{"line":11,"put":[["{ name: 'Asha' }","{ name: 'Ravi' }"],["made with textContent"],["+li: Asha","+li: Ravi","!or: Please try again"]],"say":"Loading, then the list. Or a message when it fails."}],"lines":["list.textContent = \u003cspan class=\"s\">&#39;Loading…&#39;\u003c/span>;","\u003cb class=\"k\">try\u003c/b> {","  \u003cb class=\"k\">const\u003c/b> res = \u003cb class=\"k\">await\u003c/b> fetch(\u003cspan class=\"s\">&#39;/api/users&#39;\u003c/span>);","  \u003cb class=\"k\">if\u003c/b> (!res.ok) \u003cb class=\"k\">throw\u003c/b> \u003cb class=\"k\">new\u003c/b> Error(\u003cspan class=\"s\">&#39;Status &#39;\u003c/span> + res.status);","  \u003cb class=\"k\">const\u003c/b> users = \u003cb class=\"k\">await\u003c/b> res.json();","  list.replaceChildren(...users.map(user =&gt; {","    \u003cb class=\"k\">const\u003c/b> li = document.createElement(\u003cspan class=\"s\">&#39;li&#39;\u003c/span>);","    li.textContent = user.name;","    \u003cb class=\"k\">return\u003c/b> li;","  }));","} \u003cb class=\"k\">catch\u003c/b> { list.textContent = \u003cspan class=\"s\">&#39;Please try again&#39;\u003c/span>; }"]},"event-bubbling":{"kind":"nest","tree":"document(ul(li(button)))","steps":[{"now":["document"],"tag":{"document":"1 down"},"say":"You click the button. The event starts at the top."},{"now":["ul","li"],"wait":["document"],"tag":{"document":"1 down","ul":"2 down","li":"3 down"},"say":"Capturing: it goes down, from outside to inside."},{"good":["button"],"wait":["document","ul","li"],"tag":{"document":"1 down","ul":"2 down","li":"3 down","button":"4 target"},"say":"It reaches the button. This is event.target."},{"good":["button","li","ul"],"tag":{"document":"1 down","ul":"2 down, 6 up","li":"3 down, 5 up","button":"4 target"},"say":"Bubbling: it goes up. First li hears it, then ul."},{"good":["button","li","ul","document"],"tag":{"document":"1 down, 7 up","ul":"2 down, 6 up","li":"3 down, 5 up","button":"4 target"},"say":"One click: down to the button, then up through all parents."}]},"event-delegation":{"kind":"tree","tree":"ul(li 1,li 2,li 3,li 4 new)","steps":[{"now":["ul"],"off":["li 4 new"],"tag":{"ul":"1 listener"},"say":"Only the parent has a listener."},{"now":["li 2"],"off":["li 4 new"],"tag":{"ul":"1 listener","li 2":"click"},"say":"You click li 2. It has no listener."},{"good":["ul","li 2"],"off":["li 4 new"],"tag":{"ul":"target: li 2","li 2":"click"},"say":"The click bubbles up. ul knows the target."},{"good":["ul","li 4 new"],"tag":{"ul":"1 listener for all","li 4 new":"works too"},"say":"One listener for all items, also for new ones."}]},"modules":{"kind":"compare","heads":["ES modules","CommonJS"],"rows":[["Words","import, export","require, module.exports"],["Works in the browser","yes","no"],["Files are loaded","before the code","at that line"],["Unused code is removed","yes","difficult"],["await at the top","yes","no"]],"say":["Two systems with different words.","ES modules are the standard everywhere.","import lines are read first, before any code runs.","So the bundler knows what is used: tree shaking.","Use ES modules in new code."]},"bundler-minifier":{"kind":"lanes","lanes":["Your files","After the bundler","After the minifier"],"steps":[{"put":[["app.js, math.js","oldTotal: not used","224 letters"],[],[]],"say":"Two files. One function is never used."},{"put":[["app.js, math.js","oldTotal: not used","224 letters"],["one file","+oldTotal is gone","165 letters"],[]],"say":"The bundler joins the files and leaves out unused code."},{"put":[["app.js, math.js","!oldTotal: not used","!224 letters"],["+one file","+oldTotal is gone","165 letters"],["+one line","+total( ) is now o( )","+69 letters"]],"say":"Bundler: join and leave out. Minifier: make it short."}]},"debounce-throttle":{"kind":"time","end":10,"rows":[{"name":"Events","bars":[[0,0.7,"1","now"],[1,1.7,"2","now"],[2,2.7,"3","now"],[3,3.7,"4","now"],[4,4.7,"5","now"],[5,5.7,"6","now"],[6,6.7,"7","now"]]},{"name":"Debounce","bars":[[0,9,"waits","wait"],[9,10,"run","good"]]},{"name":"Throttle","bars":[[0,1,"run","good"],[3,4,"run","good"],[6,7,"run","good"]]}],"steps":[{"at":1,"say":"The first event: throttle runs, debounce waits."},{"at":4,"say":"Throttle runs again after a fixed time."},{"at":7,"say":"Each new event makes debounce wait again."},{"at":10,"say":"7 events. Debounce: 1 run, at the end. Throttle: 3 runs."}]},"debounce-search":{"kind":"widget","name":"debounce"},"cors":{"kind":"lanes","lanes":["Page: shop.com","Browser","Server: api.com"],"steps":[{"put":[["fetch from api.com"],[],[]],"say":"A page of shop.com asks another origin."},{"put":[[],[],["Origin: shop.com"]],"say":"The browser sends the request and says who asks."},{"put":[[],["!no header: blocked"],["answer, no header"]],"say":"No permission in the answer. The browser blocks it."},{"put":[[],["!no header: blocked"],["Allow-Origin: shop.com"]],"say":"The fix: the server adds a header."},{"put":[["+gets the data"],["!no header: blocked","+header: allowed"],["Allow-Origin: shop.com"]],"say":"The browser checks. The server gives permission."}]},"xss":{"kind":"lanes","lanes":["Saved comment","With innerHTML","With textContent"],"steps":[{"put":[["\u003cimg src=x onerror=…>"],[],[]],"say":"An attacker writes code as a comment. The server saves it."},{"put":[["\u003cimg src=x onerror=…>"],["!becomes real HTML"],[]],"say":"Another user opens the page. The text becomes HTML."},{"put":[["\u003cimg src=x onerror=…>"],["!becomes real HTML","!the onerror code runs","!as the logged-in user"],[]],"say":"Now the code of the attacker runs in the page."},{"put":[["\u003cimg src=x onerror=…>"],["!becomes real HTML","!the onerror code runs","!as the logged-in user"],["+stays plain text","+nothing runs"]],"say":"Show user text as text. Then nothing runs."}]},"generators":{"kind":"lanes","lanes":["You ask","Generator","You get"],"code":"function* ids() {\n  yield 1;\n  yield 2;\n}\nconst g = ids();\ng.next();\ng.next();\ng.next();","steps":[{"line":5,"put":[[],["has not started"],[]],"say":"The call does not run the body."},{"line":[2,6],"put":[["next( ) no. 1"],["pauses at yield 1"],["+value 1"]],"say":"next runs to the first yield, then it pauses."},{"line":[3,7],"put":[["next( ) no. 1","next( ) no. 2"],["pauses at yield 1","pauses at yield 2"],["+value 1","+value 2"]],"say":"It continues from where it was."},{"line":[4,8],"put":[["next( ) no. 1","next( ) no. 2","next( ) no. 3"],["pauses at yield 1","pauses at yield 2","finished"],["+value 1","+value 2","done: true"]],"say":"One next, one value. Between them it is paused."}],"lines":["\u003cb class=\"k\">function\u003c/b>* ids() {","  \u003cb class=\"k\">yield\u003c/b> 1;","  \u003cb class=\"k\">yield\u003c/b> 2;","}","\u003cb class=\"k\">const\u003c/b> g = ids();","g.next();","g.next();","g.next();"]},"garbage-collection":{"kind":"tree","tree":"global object(user(address),cart(item))","steps":[{"now":["global object"],"say":"The collector starts at the root."},{"good":["global object","user","address","cart","item"],"say":"It follows every reference and marks what it reaches."},{"good":["global object","cart","item"],"bad":["user","address"],"tag":{"user":"user = null"},"say":"We write user = null. The way to user is gone."},{"good":["global object","cart","item"],"off":["user","address"],"tag":{"user":"removed","address":"removed"},"say":"Reachable stays. Not reachable is removed."}]},"weakmap":{"kind":"lanes","lanes":["Variables","Map","WeakMap","Memory"],"code":"let a = { id: 1 }, b = { id: 2 };\nconst map = new Map([[a, 10]]);\nconst weak = new WeakMap([[b, 20]]);\na = null;\nb = null;","steps":[{"line":1,"put":[["a","b"],[],[],["object 1","object 2"]],"say":"Two objects in memory."},{"line":[2,3],"put":[["a","b"],["key: object 1"],["key: object 2"],["object 1","object 2"]],"say":"One is a key in a Map, one in a WeakMap."},{"line":[4,5],"put":[["a = null","b = null"],["key: object 1"],["key: object 2"],["object 1","object 2"]],"say":"No variable points to them now."},{"put":[["a = null","b = null"],["!key: object 1"],["+empty"],["!object 1 stays","+object 2 is removed"]],"say":"Map keeps the object alive. WeakMap lets it go."}],"lines":["\u003cb class=\"k\">let\u003c/b> a = { id: 1 }, b = { id: 2 };","\u003cb class=\"k\">const\u003c/b> map = \u003cb class=\"k\">new\u003c/b> Map([[a, 10]]);","\u003cb class=\"k\">const\u003c/b> weak = \u003cb class=\"k\">new\u003c/b> WeakMap([[b, 20]]);","a = null;","b = null;"]},"memory-leaks":{"kind":"lanes","lanes":["The leak","The fix"],"steps":[{"put":[["!timer never stops"],["+clearInterval"]],"say":"The timer keeps its function and all its data."},{"put":[["!timer never stops","!listener on window"],["+clearInterval","+remove the listener"]],"say":"The page part is gone, but window still holds the listener."},{"put":[["!timer never stops","!listener on window","!cache only grows"],["+clearInterval","+remove the listener","+a limit, or WeakMap"]],"say":"A cache without a limit keeps everything."},{"put":[["!timer never stops","!listener on window","!cache only grows","!old DOM in a variable"],["+clearInterval","+remove the listener","+a limit, or WeakMap","+set it to null"]],"say":"Something still points to it. The fix cuts that link."}]},"currying":{"kind":"lanes","lanes":["Remembered","Still needed","Result"],"code":"const add = a => b => c => a + b + c;\n\nconst add1 = add(1);\nconst add3 = add1(2);\nadd3(3);","steps":[{"line":1,"put":[[],["a","b","c"],[]],"say":"The function needs three values."},{"line":3,"put":[["a = 1"],["b","c"],["a function"]],"say":"We give one. We get a function that needs two."},{"line":4,"put":[["a = 1","b = 2"],["c"],["a function"]],"say":"One more. Still a function."},{"line":5,"put":[["+a = 1","+b = 2","+c = 3"],[],["+6"]],"say":"The last value is here: now it calculates."}],"lines":["\u003cb class=\"k\">const\u003c/b> add = a =&gt; b =&gt; c =&gt; a + b + c;","","\u003cb class=\"k\">const\u003c/b> add1 = add(1);","\u003cb class=\"k\">const\u003c/b> add3 = add1(2);","add3(3);"]},"abort-controller":{"kind":"time","end":10,"rows":[{"name":"No abort: 're'","bars":[[0,9,"late, replaces the new list","bad"]]},{"name":"No abort: 'react'","bars":[[2,6,"new answer","now"]]},{"name":"Abort: 're'","bars":[[0,2,"stopped","off"]]},{"name":"Abort: 'react'","bars":[[2,6,"new answer","good"]]}],"marks":[[2,"abort( )","now"],[6,"Right list","good"],[9,"Wrong list","bad"]],"steps":[{"at":1,"say":"The user types 're'. A request starts."},{"at":2,"say":"Now the text is 'react'. Below, we abort the old request."},{"at":6,"say":"The new answer is here. The list is right."},{"at":10,"say":"Without abort the old answer comes last. With abort it never comes."}]},"web-worker":{"kind":"time","end":10,"rows":[{"name":"Page, no worker","bars":[[0,8,"frozen: heavy work","bad"],[8,10,"clicks","good"]]},{"name":"Page + worker","bars":[[0,10,"clicks work all the time","good"]]},{"name":"The worker","bars":[[0.5,8.5,"heavy work","now"]]}],"marks":[[8.5,"postMessage","now"]],"steps":[{"at":0.5,"say":"Heavy work starts. Above on the page, below in a worker."},{"at":5,"say":"Without a worker, no click works now."},{"at":8.5,"say":"The worker sends the result to the page."},{"at":10,"say":"The worker does the work. The page stays free."}]},"long-task":{"kind":"time","end":10,"rows":[{"name":"One big loop","bars":[[0,9,"heavy loop","bad"]]},{"name":"Its click","bars":[[1,9,"waits","wait"],[9,10,"runs","bad"]]},{"name":"Small parts","bars":[[0,2,"part 1","now"],[3,5,"part 2","now"],[5.2,7.2,"part 3","now"],[7.4,9.4,"part 4","now"]]},{"name":"Their click","bars":[[1,2,"waits","wait"],[2,3,"runs","good"]]}],"marks":[[1,"You click","now"]],"steps":[{"at":1,"say":"Work is running, and you click a button."},{"at":3,"say":"Small parts: the click runs in the first break."},{"at":6,"say":"One big loop: the click is still waiting."},{"at":10,"say":"Breaks between parts keep the page fast for the user."}]},"csrf":{"kind":"lanes","lanes":["Bad site","Your browser","Bank server"],"steps":[{"put":[[],["cookie of the bank"],[]],"say":"You are logged in at the bank."},{"put":[["hidden form"],["cookie of the bank"],[]],"say":"You open a bad site. It has a hidden form."},{"put":[[],["cookie of the bank"],["hidden form","!cookie: looks like you"]],"say":"The browser sends the form and adds your cookie."},{"put":[[],["cookie of the bank"],["hidden form","!no check: money gone"]],"say":"Without a check, the bank does it."},{"put":[["has no secret token"],["cookie of the bank"],["hidden form","!no check: money gone","+no token: refused"]],"say":"A cookie comes by itself. A secret token does not."},{"put":[["CSRF: sends a form"],["cookie of the bank","!XSS: bad code in page"],["+CSRF: no token, refused"]],"say":"CSRF comes from another site. With XSS, the bad code is inside the page."}]}}}</script>
+<script src="assets/board.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

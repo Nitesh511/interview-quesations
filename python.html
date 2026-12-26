@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>57 Python interview questions with pictures | Interview Board</title>
+<meta name="description" content="Python interview questions from basic to hard: Data types, functions, classes, async. Every answer is a picture that plays step by step.">
+<meta name="author" content="Nitesh Karki">
+<meta property="og:title" content="57 Python interview questions with pictures | Interview Board">
+<meta property="og:description" content="Python interview questions from basic to hard: Data types, functions, classes, async. Every answer is a picture that plays step by step.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('interview-board-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="topic">
+<a class="skip" href="#main">Go to the content</a>
+<header class="top">
+<a class="brand" href="index.html">Interview Board</a>
+<nav class="top-nav" id="top-nav" aria-label="Main">
+<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: Python</button><noscript><a href="index.html#topics">Topics</a></noscript>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html" aria-current="page">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+</nav>
+<button class="theme" type="button" aria-label="Change to dark"></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
+</header>
+<main id="main" tabindex="-1" style="outline:0">
+<div class="learn">
+<div class="learn-head"><h1>Python</h1><p data-known>57 questions</p><span class="known-line" style="--done:0"></span><button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All questions</button></div>
+<nav class="q-list" id="q-list" aria-label="Python questions">
+<div class="q-find"><label class="find"><span class="sr">Search the questions</span><input class="field" type="search" placeholder="Search 57 questions" autocomplete="off"></label><fieldset class="seg"><legend class="sr">Level</legend><label><input type="radio" name="level" value="" checked><span>All</span></label><label><input type="radio" name="level" value="1"><span>Basic</span></label><label><input type="radio" name="level" value="2"><span>Medium</span></label><label><input type="radio" name="level" value="3"><span>Hard</span></label></fieldset></div>
+<div class="q-scroll"><h3 class="q-group">Basic <span>19</span></h3>
+<ol><li><a class="q-link" href="#py-how-it-runs"><span class="q-num">1</span><span>How does Python run your code? Is it compiled or interpreted?</span></a></li>
+<li><a class="q-link" href="#py-types"><span class="q-num">2</span><span>Which built-in types do you know, and which of them can change?</span></a></li>
+<li><a class="q-link" href="#py-mutable"><span class="q-num">3</span><span>What happens in memory when you change a string, and when you change a list?</span></a></li>
+<li><a class="q-link" href="#py-is-vs-equals"><span class="q-num">4</span><span>What is the difference between &quot;is&quot; and &quot;==&quot;?</span></a></li>
+<li><a class="q-link" href="#py-collections"><span class="q-num">5</span><span>What is the difference between a list, a tuple, a set and a dict?</span></a></li>
+<li><a class="q-link" href="#py-methods"><span class="q-num">6</span><span>Which list and dict methods do you use every day?</span></a></li>
+<li><a class="q-link" href="#py-slicing"><span class="q-num">7</span><span>How does slicing work? How do you reverse a string?</span></a></li>
+<li><a class="q-link" href="#py-args-kwargs"><span class="q-num">8</span><span>What are *args and **kwargs?</span></a></li>
+<li><a class="q-link" href="#py-comprehension"><span class="q-num">9</span><span>What is a list comprehension?</span></a></li>
+<li><a class="q-link" href="#py-lambda"><span class="q-num">10</span><span>What is a lambda? What do map(), filter(), enumerate() and zip() do?</span></a></li>
+<li><a class="q-link" href="#py-exceptions"><span class="q-num">11</span><span>When do try, except, else and finally run?</span></a></li>
+<li><a class="q-link" href="#py-file-count"><span class="q-num">12</span><span>How do you read a file, count something with a dictionary and write the result?</span></a></li>
+<li><a class="q-link" href="#py-main"><span class="q-num">13</span><span>What does if __name__ == &quot;__main__&quot; do?</span></a></li>
+<li><a class="q-link" href="#py-class-object"><span class="q-num">14</span><span>What is a class, what is an object, and what is self?</span></a></li>
+<li><a class="q-link" href="#py-inheritance"><span class="q-num">15</span><span>How does inheritance work, and what does super() do?</span></a></li>
+<li><a class="q-link" href="#py-private"><span class="q-num">16</span><span>Does Python have private attributes? What do _name and __name mean?</span></a></li>
+<li><a class="q-link" href="#py-sort"><span class="q-num">17</span><span>What is the difference between sort() and sorted()? How do you sort by a field?</span></a></li>
+<li><a class="q-link" href="#py-venv"><span class="q-num">18</span><span>What is a virtual environment, and why do you need it?</span></a></li>
+<li><a class="q-link" href="#py-type-hints"><span class="q-num">19</span><span>Does Python check type hints when the program runs?</span></a></li></ol>
+<h3 class="q-group">Medium <span>26</span></h3>
+<ol><li><a class="q-link" href="#py-pass-by"><span class="q-num">20</span><span>Does Python pass arguments by value or by reference?</span></a></li>
+<li><a class="q-link" href="#py-copy"><span class="q-num">21</span><span>What is the difference between assignment, a shallow copy and a deep copy?</span></a></li>
+<li><a class="q-link" href="#py-default-argument"><span class="q-num">22</span><span>Why is a list as a default argument dangerous?</span></a></li>
+<li><a class="q-link" href="#py-scope"><span class="q-num">23</span><span>How does Python find a variable? What is the LEGB rule?</span></a></li>
+<li><a class="q-link" href="#py-closure"><span class="q-num">24</span><span>What is a closure?</span></a></li>
+<li><a class="q-link" href="#py-decorator"><span class="q-num">25</span><span>What is a decorator, and how does it work?</span></a></li>
+<li><a class="q-link" href="#py-iterator"><span class="q-num">26</span><span>What is the difference between an iterable, an iterator and a generator?</span></a></li>
+<li><a class="q-link" href="#py-generator"><span class="q-num">27</span><span>What is a generator, and when do you use one?</span></a></li>
+<li><a class="q-link" href="#py-big-file"><span class="q-num">28</span><span>How do you read a 10 GB file without filling the memory?</span></a></li>
+<li><a class="q-link" href="#py-with"><span class="q-num">29</span><span>What is a context manager? What does the with statement do?</span></a></li>
+<li><a class="q-link" href="#py-method-types"><span class="q-num">30</span><span>What is the difference between an instance method, a class method and a static method?</span></a></li>
+<li><a class="q-link" href="#py-dunder"><span class="q-num">31</span><span>What are dunder (magic) methods? What is operator overloading?</span></a></li>
+<li><a class="q-link" href="#py-property"><span class="q-num">32</span><span>What does @property do, and why use it?</span></a></li>
+<li><a class="q-link" href="#py-dataclass"><span class="q-num">33</span><span>What is a dataclass, and when do you use it?</span></a></li>
+<li><a class="q-link" href="#py-exception-tree"><span class="q-num">34</span><span>Which exceptions does &quot;except Exception&quot; catch? Why is a bare except bad?</span></a></li>
+<li><a class="q-link" href="#py-import"><span class="q-num">35</span><span>What happens when you import a module? What happens the second time?</span></a></li>
+<li><a class="q-link" href="#py-hashable"><span class="q-num">36</span><span>Why is finding a key in a dict so fast? Why can a list not be a key?</span></a></li>
+<li><a class="q-link" href="#py-big-o"><span class="q-num">37</span><span>How fast are the usual operations of list, dict, set and deque?</span></a></li>
+<li><a class="q-link" href="#py-array"><span class="q-num">38</span><span>Does Python have arrays? How are they different from lists?</span></a></li>
+<li><a class="q-link" href="#py-gil"><span class="q-num">39</span><span>What is the GIL?</span></a></li>
+<li><a class="q-link" href="#py-threads-processes-async"><span class="q-num">40</span><span>When do you use threads, processes or asyncio?</span></a></li>
+<li><a class="q-link" href="#py-asyncio"><span class="q-num">41</span><span>How does asyncio run many things in one thread?</span></a></li>
+<li><a class="q-link" href="#py-async-together"><span class="q-num">42</span><span>You have two async calls. How do you run them at the same time?</span></a></li>
+<li><a class="q-link" href="#py-pytest"><span class="q-num">43</span><span>How do you test with pytest? What is a fixture?</span></a></li>
+<li><a class="q-link" href="#py-security"><span class="q-num">44</span><span>Which security mistakes are common in Python code?</span></a></li>
+<li><a class="q-link" href="#py-whats-new"><span class="q-num">45</span><span>What is new in the last Python versions?</span></a></li></ol>
+<h3 class="q-group">Hard <span>12</span></h3>
+<ol><li><a class="q-link" href="#py-mro"><span class="q-num">46</span><span>A class has two parents with the same method. Which one is used?</span></a></li>
+<li><a class="q-link" href="#py-decorator-arguments"><span class="q-num">47</span><span>How do you write a decorator that takes arguments, such as @retry(3)?</span></a></li>
+<li><a class="q-link" href="#py-garbage-collection"><span class="q-num">48</span><span>How does Python free memory? What about objects that point to each other?</span></a></li>
+<li><a class="q-link" href="#py-free-threaded"><span class="q-num">49</span><span>Can Python run without the GIL today?</span></a></li>
+<li><a class="q-link" href="#py-race"><span class="q-num">50</span><span>What is a race condition? How do you prevent it?</span></a></li>
+<li><a class="q-link" href="#py-async-error"><span class="q-num">51</span><span>Three async tasks run together and one fails. What happens to the others?</span></a></li>
+<li><a class="q-link" href="#py-new"><span class="q-num">52</span><span>What is the difference between __new__ and __init__? How do you write a singleton?</span></a></li>
+<li><a class="q-link" href="#py-metaclass"><span class="q-num">53</span><span>What is a metaclass?</span></a></li>
+<li><a class="q-link" href="#py-slots"><span class="q-num">54</span><span>What does __slots__ do?</span></a></li>
+<li><a class="q-link" href="#py-protocol"><span class="q-num">55</span><span>What is duck typing? What is the difference between an ABC and a Protocol?</span></a></li>
+<li><a class="q-link" href="#py-mock"><span class="q-num">56</span><span>You mock a function, but the test still calls the real one. Why?</span></a></li>
+<li><a class="q-link" href="#py-slow-program"><span class="q-num">57</span><span>A Python program is too slow. What do you do?</span></a></li></ol><p class="empty" hidden style="padding-inline:10px"><b>Nothing fits.</b> Try a shorter word or another level.</p></div>
+</nav>
+<div class="q-view">
+<article class="q" id="py-how-it-runs">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does Python run your code? Is it compiled or interpreted?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-bytecode" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-how-it-runs"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You write normal text in a .py file.</li><li>Python compiles it to bytecode. This happens by itself.</li><li>The interpreter runs the bytecode.</li><li>So: first compiled to bytecode, then interpreted.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both. Python first compiles the file to bytecode, which is a list of small instructions. Then the interpreter runs the bytecode one instruction at a time. For imported files, Python saves the bytecode in the __pycache__ folder, so the next start is faster.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> dis
+
+<b class="k">def</b> add(a, b):
+    <b class="k">return</b> a + b
+
+dis.dis(add)   <span class="c"># shows the bytecode of the function</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Python compiles the file, but it does not check types. A wrong type is an error only when that line runs.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It is compiled to bytecode</li><li>The interpreter runs the bytecode</li><li>Bytecode of imports is saved</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-main btn-next push" href="#py-types">Next</a></div>
+</article>
+<article class="q" id="py-types">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which built-in types do you know, and which of them can change?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#objects-values-and-types" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-types"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Every value in Python has a type.</li><li>Numbers, text and tuples are immutable: they cannot change.</li><li>Lists and dicts are mutable. Sets too.</li><li>Green can change in place. Red cannot.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Numbers, strings, tuples, booleans and None are immutable: they cannot change after they are made. Lists, dicts and sets are mutable: you can add, remove and replace things inside the same object.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>nums = [1, 2]
+nums[0] = 9        <span class="c"># works: a list can change</span>
+print(nums)        <span class="c"># [9, 2]</span>
+
+word = <span class="s">&quot;cat&quot;</span>
+<b class="k">try</b>:
+    word[0] = <span class="s">&quot;b&quot;</span>
+<b class="k">except</b> TypeError:
+    print(<span class="s">&quot;a string cannot change&quot;</span>)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A tuple cannot change, but a list inside the tuple still can.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Strings, numbers and tuples are immutable</li><li>Lists, dicts and sets are mutable</li><li>Mutable means the same object changes</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-how-it-runs">Previous</a><a class="btn btn-main btn-next" href="#py-mutable">Next</a></div>
+</article>
+<article class="q" id="py-mutable">
+<h2 class="q-title" tabindex="-1" style="outline:0">What happens in memory when you change a string, and when you change a list?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-did-changing-list-y-also-change-list-x" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-mutable"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A name points to an object. It is not a box.</li><li>Two names, one string.</li><li>A string cannot change, so Python makes a new one for b.</li><li>Now two names for one list.</li><li>Text: a new object. List: the same object, so x changes too.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A string is immutable, so Python makes a new string and the name points to the new one. A list is mutable, so the same list changes. Every other name that points to this list sees the change too.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>a = <span class="s">&quot;hi&quot;</span>
+b = a
+b += <span class="s">&quot;!&quot;</span>
+print(a, b)     <span class="c"># hi hi!</span>
+
+x = [1]
+y = x
+y.append(2)
+print(x, y)     <span class="c"># [1, 2] [1, 2]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">y = x never copies a list. It only gives the same list a second name.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A string gives a new object</li><li>A list changes in place</li><li>All names see the change</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-types">Previous</a><a class="btn btn-main btn-next" href="#py-is-vs-equals">Next</a></div>
+</article>
+<article class="q" id="py-is-vs-equals">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between &quot;is&quot; and &quot;==&quot;?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 57</span><a class="src" href="https://docs.python.org/3/reference/expressions.html#is-not" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-is-vs-equals"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two lists with equal values, at two places in memory.</li><li>c is a second name for list 1.</li><li>== compares the values. They are equal.</li><li>&quot;is&quot; compares the place. List 1 is not list 2.</li><li>== means equal value. &quot;is&quot; means the same object.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">== asks: do the two objects have the same value? &quot;is&quot; asks: are they the very same object in memory? I use == for values, and &quot;is&quot; only for None, True and False or special single objects, for example &quot;if x is None&quot;.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>a = [1, 2]
+b = [1, 2]
+c = a
+
+print(a == b)     <span class="c"># True</span>
+print(a <b class="k">is</b> b)     <span class="c"># False</span>
+print(a <b class="k">is</b> c)     <span class="c"># True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">&quot;is&quot; can look right with small numbers and short strings, because Python reuses them. Never use it to compare numbers or text.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>== compares the value</li><li>&quot;is&quot; compares the object itself</li><li>Use &quot;is&quot; with None</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-mutable">Previous</a><a class="btn btn-main btn-next" href="#py-collections">Next</a></div>
+</article>
+<article class="q" id="py-collections">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between a list, a tuple, a set and a dict?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-collections"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The brackets show which one it is.</li><li>Only a set has no order.</li><li>Only a tuple cannot change.</li><li>A set removes copies. A dict has each key once.</li><li>Need fast search? Use a set or a dict.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A list keeps the order and can change. A tuple keeps the order and cannot change. A set has no order and keeps each value only once. A dict maps a key to a value and keeps the order in which you added the keys.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>cart = [<span class="s">&quot;pen&quot;</span>, <span class="s">&quot;book&quot;</span>, <span class="s">&quot;pen&quot;</span>]     <span class="c"># order, copies allowed</span>
+point = (27.7, 85.3)              <span class="c"># fixed group</span>
+tags = {<span class="s">&quot;new&quot;</span>, <span class="s">&quot;sale&quot;</span>, <span class="s">&quot;new&quot;</span>}     <span class="c"># each value once</span>
+prices = {<span class="s">&quot;pen&quot;</span>: 5, <span class="s">&quot;book&quot;</span>: 90}   <span class="c"># key and value</span>
+
+print(len(cart), len(tags))       <span class="c"># 3 2</span>
+print(prices[<span class="s">&quot;book&quot;</span>])             <span class="c"># 90</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">{} is an empty dict, not an empty set. An empty set is set().</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A list keeps order and can change</li><li>A tuple cannot change</li><li>A set keeps each value once</li><li>A dict maps keys to values</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-is-vs-equals">Previous</a><a class="btn btn-main btn-next" href="#py-methods">Next</a></div>
+</article>
+<article class="q" id="py-methods">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which list and dict methods do you use every day?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html#more-on-lists" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-methods"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>append adds one item at the end.</li><li>extend adds each item of another list.</li><li>pop takes the last item out and gives it to you.</li><li>get reads a key. If it is missing, you get your default.</li><li>List: append, extend, pop. Dict: get is safe, d[&quot;y&quot;] is not.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">For a list: append adds one item, extend adds many, pop takes one out and gives it to me, and remove deletes a value. For a dict: get reads a key without an error, items gives keys and values for a loop, and update adds many keys. With d[key] a missing key is a KeyError.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>cart = [<span class="s">&quot;pen&quot;</span>]
+cart.append(<span class="s">&quot;book&quot;</span>)
+cart.extend([<span class="s">&quot;bag&quot;</span>, <span class="s">&quot;cup&quot;</span>])
+cart.remove(<span class="s">&quot;pen&quot;</span>)
+last = cart.pop()
+print(cart, last)             <span class="c"># [&#39;book&#39;, &#39;bag&#39;] cup</span>
+
+price = {<span class="s">&quot;book&quot;</span>: 5}
+price.update(bag=20)
+print(price.get(<span class="s">&quot;cup&quot;</span>, 0))    <span class="c"># 0</span>
+print(list(price.items()))    <span class="c"># [(&#39;book&#39;, 5), (&#39;bag&#39;, 20)]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">append and extend change the list and return None, so a = a.append(3) loses your list. And append([4, 5]) adds one item: the whole list.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>append adds one, extend adds many</li><li>pop takes an item out</li><li>get reads without an error</li><li>items for a loop</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-collections">Previous</a><a class="btn btn-main btn-next" href="#py-slicing">Next</a></div>
+</article>
+<article class="q" id="py-slicing">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does slicing work? How do you reverse a string?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 57</span><a class="src" href="https://docs.python.org/3/builtins/stdtypes.html#common-sequence-operations" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-slicing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Counting starts at 0.</li><li>The stop place is not included.</li><li>A negative number counts from the end.</li><li>Start, stop (not included), step. Step -1 goes backwards.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A slice is s[start:stop:step]. It begins at start and ends before stop, so the stop position is not included. A negative number counts from the end. To reverse a string, use step minus one: s[::-1].</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>s = <span class="s">&quot;python&quot;</span>
+print(s[1:4])      <span class="c"># yth</span>
+print(s[-2:])      <span class="c"># on</span>
+print(s[::-1])     <span class="c"># nohtyp</span>
+
+nums = [1, 2, 3, 4, 5, 6]
+print(nums[::2])   <span class="c"># [1, 3, 5]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">s[10] is an IndexError, but s[2:10] is fine. A slice that is too long just stops at the end.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>start, stop and step</li><li>The stop is not included</li><li>[::-1] reverses</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-methods">Previous</a><a class="btn btn-main btn-next" href="#py-args-kwargs">Next</a></div>
+</article>
+<article class="q" id="py-args-kwargs">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are *args and **kwargs?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-args-kwargs"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You call the function with four arguments.</li><li>The first one goes to the normal parameter a.</li><li>More values without a name go into args.</li><li>Values with a name go into kwargs.</li><li>args is a tuple. kwargs is a dict.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">They let a function take any number of arguments. *args collects the extra arguments without a name into a tuple. **kwargs collects the extra arguments with a name into a dict. The names args and kwargs are only a habit; the stars do the work.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> order(first, *args, **kwargs):
+    print(first, args, kwargs)
+
+order(1, 2, 3, tip=5)     <span class="c"># 1 (2, 3) {&#39;tip&#39;: 5}</span>
+
+nums = [1, 2, 3]
+opts = {<span class="s">&quot;tip&quot;</span>: 5}
+order(*nums, **opts)      <span class="c"># 1 (2, 3) {&#39;tip&#39;: 5}</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In a call the stars do the opposite: *nums unpacks a list, and **opts unpacks a dict.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>*args is a tuple of extra values</li><li>**kwargs is a dict of named values</li><li>Any number of arguments</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-slicing">Previous</a><a class="btn btn-main btn-next" href="#py-comprehension">Next</a></div>
+</article>
+<article class="q" id="py-comprehension">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a list comprehension?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-comprehension"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The loop takes one number after the other.</li><li>1 is odd. It is left out.</li><li>2 is even. Its square goes into the new list.</li><li>3 is left out.</li><li>Loop, test, make. The result is [4, 16].</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is a short way to build a new list from another one, in a single line. It has three parts: what to make, the loop, and an optional condition. For example, the squares of the even numbers. There are also dict and set comprehensions.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>nums = [1, 2, 3, 4]
+
+squares = [n * n <b class="k">for</b> n <b class="k">in</b> nums <b class="k">if</b> n % 2 == 0]
+print(squares)                       <span class="c"># [4, 16]</span>
+
+print({n: n * n <b class="k">for</b> n <b class="k">in</b> nums[:2]})  <span class="c"># {1: 1, 2: 4}</span>
+print({n % 2 <b class="k">for</b> n <b class="k">in</b> nums} == {0, 1})  <span class="c"># True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With two loops and two conditions in one line it becomes hard to read. Then use a normal for loop.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Builds a new list</li><li>Has a loop</li><li>Can have a condition</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-args-kwargs">Previous</a><a class="btn btn-main btn-next" href="#py-lambda">Next</a></div>
+</article>
+<article class="q" id="py-lambda">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a lambda? What do map(), filter(), enumerate() and zip() do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-lambda"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A lambda is a small function in one line.</li><li>map: do the same with every item.</li><li>filter: keep only what passes the test.</li><li>enumerate: the position and the item.</li><li>map changes, filter keeps, enumerate counts, zip makes pairs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A lambda is a small function without a name, with one expression. map() calls a function for every item, and filter() keeps the items that pass a test. enumerate() adds the position to each item. zip() puts the items of two lists together in pairs.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>users = [{<span class="s">&quot;name&quot;</span>: <span class="s">&quot;Sita&quot;</span>, <span class="s">&quot;age&quot;</span>: 31},
+         {<span class="s">&quot;name&quot;</span>: <span class="s">&quot;Ram&quot;</span>, <span class="s">&quot;age&quot;</span>: 25}]
+
+users.sort(key=<b class="k">lambda</b> u: u[<span class="s">&quot;age&quot;</span>])
+print(users[0][<span class="s">&quot;name&quot;</span>])                    <span class="c"># Ram</span>
+
+<b class="k">for</b> i, u <b class="k">in</b> enumerate(users, start=1):
+    print(i, u[<span class="s">&quot;name&quot;</span>])                    <span class="c"># 1 Ram, 2 Sita</span>
+
+print(list(map(str.upper, [<span class="s">&quot;a&quot;</span>, <span class="s">&quot;b&quot;</span>])))    <span class="c"># [&#39;A&#39;, &#39;B&#39;]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">map() and filter() work only when you read them: they give an iterator, not a list. A comprehension is often easier to read.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A lambda has no name and one expression</li><li>map calls a function for every item</li><li>filter keeps items</li><li>enumerate adds the position</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-comprehension">Previous</a><a class="btn btn-main btn-next" href="#py-exceptions">Next</a></div>
+</article>
+<article class="q" id="py-exceptions">
+<h2 class="q-title" tabindex="-1" style="outline:0">When do try, except, else and finally run?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/errors.html#defining-clean-up-actions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-exceptions"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Put as little code as possible in try.</li><li>except runs only for an error of its type.</li><li>else runs only when nothing went wrong.</li><li>finally runs every time.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">try runs first. If there is an error, Python jumps to the matching except. else runs only when there was no error. finally always runs, with or without an error, so I use it to clean up.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> read_age(text):
+    <b class="k">try</b>:
+        age = int(text)
+    <b class="k">except</b> ValueError:
+        <b class="k">return</b> <span class="s">&quot;not a number&quot;</span>
+    <b class="k">else</b>:
+        <b class="k">return</b> age
+    <b class="k">finally</b>:
+        print(<span class="s">&quot;done&quot;</span>)
+
+print(read_age(<span class="s">&quot;30&quot;</span>))    <span class="c"># done, then 30</span>
+print(read_age(<span class="s">&quot;abc&quot;</span>))   <span class="c"># done, then not a number</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A return inside finally hides the error and replaces the other return. Since Python 3.14 you get a warning for it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>except runs on an error</li><li>else runs without an error</li><li>finally always runs</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-lambda">Previous</a><a class="btn btn-main btn-next" href="#py-file-count">Next</a></div>
+</article>
+<article class="q" id="py-file-count">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you read a file, count something with a dictionary and write the result?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-file-count"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Open the file. with closes it at the end.</li><li>Line 1: ram is new. get gives 0, plus 1 is 1.</li><li>Line 2: sita is new too.</li><li>Line 3: ram again. get gives 1, plus 1 is 2.</li><li>Read line by line, count in the dict, write the result.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I open the file using with, so it is always closed, and I give the encoding. I read line by line and count in a dictionary: the name is the key, the number is the value. Counter does this for me. Then I open the second file with mode &quot;w&quot; and write the lines. For small files pathlib is shorter.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> collections <b class="k">import</b> Counter
+<b class="k">from</b> pathlib <b class="k">import</b> Path
+
+names = Path(<span class="s">&quot;names.txt&quot;</span>)              <span class="c"># a small test file</span>
+names.write_text(<span class="s">&quot;ram\nsita\nram\n&quot;</span>, encoding=<span class="s">&quot;utf-8&quot;</span>)
+
+<b class="k">with</b> names.open(encoding=<span class="s">&quot;utf-8&quot;</span>) <b class="k">as</b> f:
+    count = Counter(line.strip() <b class="k">for</b> line <b class="k">in</b> f)
+
+lines = [<span class="s">f&quot;{name} {n}&quot;</span> <b class="k">for</b> name, n <b class="k">in</b> count.most_common()]
+Path(<span class="s">&quot;out.txt&quot;</span>).write_text(<span class="s">&quot;\n&quot;</span>.join(lines), encoding=<span class="s">&quot;utf-8&quot;</span>)
+print(lines)                           <span class="c"># [&#39;ram 2&#39;, &#39;sita 1&#39;]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Mode &quot;w&quot; deletes the old content at once; &quot;a&quot; adds at the end. Always write the encoding: before Python 3.15 the default depends on the computer.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>with closes the file</li><li>Count in a dict or with Counter</li><li>Mode &quot;w&quot; to write</li><li>Give the encoding</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-exceptions">Previous</a><a class="btn btn-main btn-next" href="#py-main">Next</a></div>
+</article>
+<article class="q" id="py-main">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does if __name__ == &quot;__main__&quot; do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 57</span><a class="src" href="https://docs.python.org/3/library/__main__.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-main"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The value depends on how the file is started.</li><li>The file runs from top to bottom both times.</li><li>The block runs only when you start the file yourself.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python gives every file a variable called __name__. When you run the file directly, it is &quot;__main__&quot;. When another file imports it, it is the name of the module. So code under this line runs only when the file is started directly, not on import.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># shop.py</span>
+<b class="k">def</b> total(prices):
+    <b class="k">return</b> sum(prices)
+
+<b class="k">if</b> __name__ == <span class="s">&quot;__main__&quot;</span>:
+    print(total([5, 7]))   <span class="c"># 12</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Without this line, a test that imports your file also starts your program.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Run directly: &quot;__main__|directly|\bscript\b&quot;</li><li>Imported: the module name</li><li>The block runs only when started directly</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-file-count">Previous</a><a class="btn btn-main btn-next" href="#py-class-object">Next</a></div>
+</article>
+<article class="q" id="py-class-object">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a class, what is an object, and what is self?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 14 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#class-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-class-object"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The class is the plan. There is no dog yet.</li><li>Dog(&quot;Rex&quot;) makes an object. __init__ stores the name.</li><li>Each object has its own values.</li><li>Methods and class values live once, in the class.</li><li>In rex.bark(), self is rex.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A class is a plan. An object, also called an instance, is one real thing made from this plan. __init__ runs when the object is made and stores its values. self is the object on which the method was called.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Dog:
+    legs = 4                  <span class="c"># one for all dogs</span>
+
+    <b class="k">def</b> __init__(self, name):
+        self.name = name      <span class="c"># one for each dog</span>
+
+    <b class="k">def</b> bark(self):
+        <b class="k">return</b> <span class="s">f&quot;{self.name}: woof&quot;</span>
+
+rex = Dog(<span class="s">&quot;Rex&quot;</span>)
+print(rex.bark(), rex.legs)   <span class="c"># Rex: woof 4</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A list written directly in the class is shared by all objects. Create it in __init__ instead.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A class is a plan</li><li>An object is made from it</li><li>__init__ stores the values</li><li>self is the current object</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-main">Previous</a><a class="btn btn-main btn-next" href="#py-inheritance">Next</a></div>
+</article>
+<article class="q" id="py-inheritance">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does inheritance work, and what does super() do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 15 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#inheritance" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-inheritance"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The parent has two methods.</li><li>Children get both. Dog writes its own speak().</li><li>puppy.speak(): Python looks in Puppy first. Not there.</li><li>Then one level up. Dog has it, so the search stops.</li><li>Python goes up and uses the nearest method.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A child class gets all methods of its parent class. If the child writes a method with the same name, its own version is used. This is called overriding. super() calls the parent version from inside the child.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Animal:
+    <b class="k">def</b> __init__(self, name):
+        self.name = name
+
+<b class="k">class</b> Dog(Animal):
+    <b class="k">def</b> __init__(self, name, breed):
+        super().__init__(name)      <span class="c"># the parent part</span>
+        self.breed = breed
+
+d = Dog(<span class="s">&quot;Rex&quot;</span>, <span class="s">&quot;Husky&quot;</span>)
+print(d.name, d.breed)              <span class="c"># Rex Husky</span>
+print(isinstance(d, Animal))        <span class="c"># True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If the child has its own __init__ and forgets super().__init__(), the values of the parent are missing.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The child gets the methods of the parent</li><li>The child can override</li><li>super() calls the parent version</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-class-object">Previous</a><a class="btn btn-main btn-next" href="#py-private">Next</a></div>
+</article>
+<article class="q" id="py-private">
+<h2 class="q-title" tabindex="-1" style="outline:0">Does Python have private attributes? What do _name and __name mean?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 16 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#private-variables" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-private"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>No underscore: public.</li><li>One underscore: a polite sign. Nothing is blocked.</li><li>Two underscores: Python changes the name.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Not really. One underscore is only a sign between programmers: please do not use this from outside. Two underscores make Python rename the attribute, for example to _Account__pin. This is called name mangling. It avoids clashes in child classes, but it is not security.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Account:
+    <b class="k">def</b> __init__(self):
+        self._tries = 0
+        self.__pin = <span class="s">&quot;1234&quot;</span>
+
+acc = Account()
+print(acc._tries)             <span class="c"># 0</span>
+print(hasattr(acc, <span class="s">&quot;__pin&quot;</span>))  <span class="c"># False</span>
+print(acc._Account__pin)      <span class="c"># 1234</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Names such as __init__, with two underscores at both ends, are not private. They are special methods of Python.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One underscore is only a sign</li><li>Two underscores rename it</li><li>It is not real protection</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-inheritance">Previous</a><a class="btn btn-main btn-next" href="#py-sort">Next</a></div>
+</article>
+<article class="q" id="py-sort">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between sort() and sorted()? How do you sort by a field?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 17 of 57</span><a class="src" href="https://docs.python.org/3/howto/sorting.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-sort"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One list, not sorted.</li><li>sorted() makes a new list. The old one stays the same.</li><li>sort() changes list 1 itself and gives back None.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">list.sort() changes the list itself and returns None. sorted() leaves the original alone and returns a new list, and it works with anything you can loop over. To sort by a field, pass a key function, often a lambda: a small function without a name.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>users = [(<span class="s">&quot;Sita&quot;</span>, 31), (<span class="s">&quot;Ram&quot;</span>, 25), (<span class="s">&quot;Hari&quot;</span>, 31)]
+
+by_age = sorted(users, key=<b class="k">lambda</b> u: u[1])
+print(by_age[0])        <span class="c"># (&#39;Ram&#39;, 25)</span>
+
+<span class="c"># oldest first, then by name</span>
+users.sort(key=<b class="k">lambda</b> u: (-u[1], u[0]))
+print(users[0])         <span class="c"># (&#39;Hari&#39;, 31)</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">nums = nums.sort() destroys your list: nums is now None. Sorting is stable, so equal items keep their order.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>sort() changes the list, returns None</li><li>sorted() gives a new list</li><li>key tells what to sort by</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-private">Previous</a><a class="btn btn-main btn-next" href="#py-venv">Next</a></div>
+</article>
+<article class="q" id="py-venv">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a virtual environment, and why do you need it?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 18 of 57</span><a class="src" href="https://docs.python.org/3/library/venv.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-venv"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One computer, two projects.</li><li>They need different versions of the same package.</li><li>So each project gets its own .venv folder.</li><li>Each project has its own packages. No conflict.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is a folder with its own Python and its own packages for one project. Two projects can then use different versions of the same package without a conflict. I make it with python -m venv or with uv, and I write the packages in pyproject.toml or requirements.txt.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># with the tools of Python</span>
+python3 -m venv .venv
+source .venv/bin/activate
+pip install fastapi
+
+<span class="c"># with uv: makes .venv, pyproject.toml and a lock file</span>
+uv init shop
+cd shop
+uv add fastapi</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not put .venv in git. Commit pyproject.toml and the lock file. Everyone can build the same environment from them.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Own packages for each project</li><li>Different versions without conflict</li><li>A file lists the packages</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-sort">Previous</a><a class="btn btn-main btn-next" href="#py-type-hints">Next</a></div>
+</article>
+<article class="q" id="py-type-hints">
+<h2 class="q-title" tabindex="-1" style="outline:0">Does Python check type hints when the program runs?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 19 of 57</span><a class="src" href="https://docs.python.org/3/library/typing.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-type-hints"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The hint says: n is a whole number.</li><li>But you pass text.</li><li>The type checker finds it before you run the code.</li><li>Python itself does not check. It just runs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">No. Python stores the type hints but does not check them. A type checker such as mypy or Pyright, or your editor, finds the mistakes before you run the code. Some libraries, such as Pydantic and FastAPI, read the hints and check data at run time.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> find(name: str, limit: int | None = None) -&gt; list[str]:
+    <b class="k">return</b> [name] * (limit <b class="k">or</b> 1)
+
+print(find(<span class="s">&quot;pen&quot;</span>, 2))    <span class="c"># [&#39;pen&#39;, &#39;pen&#39;]</span>
+print(find(5))           <span class="c"># [5]  no error at run time</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Write list[str] and int | None. Older code uses List[str] and Optional[int] from typing. It means the same.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Python does not check them</li><li>A type checker or editor does</li><li>Pydantic and FastAPI use them</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-venv">Previous</a><a class="btn btn-main btn-next" href="#py-pass-by">Next</a></div>
+</article>
+<article class="q" id="py-pass-by">
+<h2 class="q-title" tabindex="-1" style="outline:0">Does Python pass arguments by value or by reference?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#how-do-i-write-a-function-with-output-parameters-call-by-reference" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-pass-by"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>nums points to a list.</li><li>In the call, x becomes a second name for the same list.</li><li>append changes the list. Outside sees it.</li><li>x = [9] only moves the name x.</li><li>Change the object: outside sees it. Move the name: outside does not.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Neither word fits exactly. Python passes the object itself: the parameter becomes a new name for the same object. If the function changes a mutable object, the caller sees it. If the function gives the name a new value, the caller does not see it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> f(x):
+    x.append(3)    <span class="c"># changes the object</span>
+    x = [9]        <span class="c"># only moves the name x</span>
+
+nums = [1, 2]
+f(nums)
+print(nums)        <span class="c"># [1, 2, 3]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The official name in the Python docs is &quot;pass by assignment&quot;.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The parameter is a name for the same object</li><li>Changing it is visible outside</li><li>A new value for the name is not visible</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-type-hints">Previous</a><a class="btn btn-main btn-next" href="#py-copy">Next</a></div>
+</article>
+<article class="q" id="py-copy">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between assignment, a shallow copy and a deep copy?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 57</span><a class="src" href="https://docs.python.org/3/library/copy.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-copy"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>List A has another list, x, inside.</li><li>b = a: no copy, only a second name.</li><li>Shallow copy: a new outer list B, but the same x inside.</li><li>Deep copy: the inner list is new too.</li><li>b and c see the change in a. Only the deep copy is safe.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Assignment only makes a new name for the same object. A shallow copy makes a new outer object, but the objects inside are still shared. A deep copy also copies everything inside, so nothing is shared.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> copy
+
+a = [1, [2]]
+b = a                    <span class="c"># same list</span>
+c = a.copy()             <span class="c"># shallow: also a[:] or list(a)</span>
+d = copy.deepcopy(a)     <span class="c"># deep</span>
+a[1].append(3)
+
+print(b)     <span class="c"># [1, [2, 3]]</span>
+print(c)     <span class="c"># [1, [2, 3]]</span>
+print(d)     <span class="c"># [1, [2]]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A deep copy is slow for big data. If the list holds only numbers or text, a shallow copy is enough.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Assignment copies nothing</li><li>Shallow: the inner objects are shared</li><li>Deep: everything is copied</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-pass-by">Previous</a><a class="btn btn-main btn-next" href="#py-default-argument">Next</a></div>
+</article>
+<article class="q" id="py-default-argument">
+<h2 class="q-title" tabindex="-1" style="outline:0">Why is a list as a default argument dangerous?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-are-default-values-shared-between-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-default-argument"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The def line runs once. It makes one list.</li><li>The first call looks right.</li><li>The second call uses the same list. &quot;a&quot; is still there.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python makes the default value only one time, when it reads the def line. All calls share this same list, so old items stay in it. The fix is to use None as the default and make a new list inside the function.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> add(x, items=None):
+    <b class="k">if</b> items <b class="k">is</b> None:
+        items = []          <span class="c"># a new list for each call</span>
+    items.append(x)
+    <b class="k">return</b> items
+
+print(add(<span class="s">&quot;a&quot;</span>))     <span class="c"># [&#39;a&#39;]</span>
+print(add(<span class="s">&quot;b&quot;</span>))     <span class="c"># [&#39;b&#39;]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The same happens with {} and with datetime.now(): a default is worked out once, not for each call.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The default is made only once</li><li>All calls share it</li><li>Fix: None and a new list inside</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-copy">Previous</a><a class="btn btn-main btn-next" href="#py-scope">Next</a></div>
+</article>
+<article class="q" id="py-scope">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does Python find a variable? What is the LEGB rule?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-scope"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>L: first in the function that is running.</li><li>E: then in the function around it.</li><li>G: then at the top level of the file.</li><li>B: last, names of Python such as len and print.</li><li>From the inside out: L, E, G, B. The first match wins.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python looks in four places, from the inside out: Local, Enclosing, Global, Built-in. It takes the first match. If you assign to a name in a function, it is local there. To change an outer one, you need global or nonlocal.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>count = 0                <span class="c"># global</span>
+
+<b class="k">def</b> outer():
+    step = 2             <span class="c"># enclosing</span>
+    <b class="k">def</b> inner():
+        <b class="k">global</b> count
+        count += step    <span class="c"># step is found outside</span>
+        <b class="k">return</b> len(<span class="s">&quot;ab&quot;</span>) <span class="c"># len is built in</span>
+    <b class="k">return</b> inner()
+
+print(outer(), count)    <span class="c"># 2 2</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">if and for do not make a new scope in Python. A variable made inside them is still there afterwards.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Local, enclosing, global, built-in</li><li>From the inside out, first match</li><li>global or nonlocal to change it</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-default-argument">Previous</a><a class="btn btn-main btn-next" href="#py-closure">Next</a></div>
+</article>
+<article class="q" id="py-closure">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a closure?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-closure"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>counter() starts and makes n.</li><li>counter() is finished, but add still needs n. So n stays.</li><li>The call changes the kept n.</li><li>The function remembers n between calls. That is a closure.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A closure is a function that remembers variables from the function around it, even after that outer function has finished. Each call of the outer function makes its own separate variables. I use it for counters, settings and decorators.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> counter():
+    n = 0
+    <b class="k">def</b> add():
+        <b class="k">nonlocal</b> n
+        n += 1
+        <b class="k">return</b> n
+    <b class="k">return</b> add
+
+c = counter()
+c()
+print(c())           <span class="c"># 2</span>
+print(counter()())   <span class="c"># 1: a new counter has its own n</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A closure keeps the variable, not its value at that time. Functions made in a loop all see the last value.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A function that remembers outer variables</li><li>Even after the outer function has finished</li><li>Each call has its own variables</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-scope">Previous</a><a class="btn btn-main btn-next" href="#py-decorator">Next</a></div>
+</article>
+<article class="q" id="py-decorator">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a decorator, and how does it work?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-decorator" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-decorator"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>First Python makes the normal function.</li><li>@log puts a wrapper around it. The name now points to the wrapper.</li><li>hello() starts the wrapper.</li><li>The wrapper calls the original.</li><li>The original did not change. The wrapper works around it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A decorator is a function that takes a function and returns a new one, usually a wrapper that does something before or after the original. @log above a function means the same as hello = log(hello). I use it for logging, caching, login checks and retries.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> functools <b class="k">import</b> wraps
+
+<b class="k">def</b> log(fn):
+    @wraps(fn)                    <span class="c"># keeps name and docs</span>
+    <b class="k">def</b> wrapper(*args, **kwargs):
+        print(<span class="s">&quot;call&quot;</span>, fn.__name__)
+        <b class="k">return</b> fn(*args, **kwargs)
+    <b class="k">return</b> wrapper
+
+@log
+<b class="k">def</b> add(a, b):
+    <b class="k">return</b> a + b
+
+print(add(2, 3))     <span class="c"># call add, then 5</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Two usual mistakes: the wrapper forgets to return the result, and @wraps is missing, so add.__name__ becomes &quot;wrapper&quot;.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Takes a function, returns a function</li><li>A wrapper adds work before or after</li><li>@log means hello = log(hello)</li><li>Uses: logging, caching, login check</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-closure">Previous</a><a class="btn btn-main btn-next" href="#py-iterator">Next</a></div>
+</article>
+<article class="q" id="py-iterator">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between an iterable, an iterator and a generator?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-iterator" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-iterator"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A list is iterable: you can loop over it.</li><li>iter() makes an iterator. It remembers the place.</li><li>next() gives one item and moves forward.</li><li>Again next().</li><li>The iterator is used up. The list can give a new one.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">An iterable is something you can loop over, such as a list. iter() gives you an iterator from it. The iterator remembers the position, and next() gives the next item. At the end it raises StopIteration. A generator is the easiest way to write an iterator: a function with yield.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Countdown:
+    <b class="k">def</b> __init__(self, n):
+        self.n = n
+    <b class="k">def</b> __iter__(self):
+        <b class="k">return</b> self
+    <b class="k">def</b> __next__(self):
+        <b class="k">if</b> self.n == 0:
+            <b class="k">raise</b> StopIteration
+        self.n -= 1
+        <b class="k">return</b> self.n + 1
+
+print(list(Countdown(3)))    <span class="c"># [3, 2, 1]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You can loop over an iterator only once. The second loop gets nothing, and there is no error.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>An iterable can be looped over</li><li>An iterator remembers the position</li><li>next() and StopIteration</li><li>A generator is a simple way to write one</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-decorator">Previous</a><a class="btn btn-main btn-next" href="#py-generator">Next</a></div>
+</article>
+<article class="q" id="py-generator">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a generator, and when do you use one?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 27 of 57</span><a class="src" href="https://docs.python.org/3/howto/functional.html#generators" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-generator"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The call runs no code yet. It only gives a generator.</li><li>next() runs the code to yield. Then it pauses.</li><li>It continues from the same place and pauses again.</li><li>One value at a time, so almost no memory. A list keeps all.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A generator is a function with yield. It gives one value, pauses, and continues from the same place when you ask for the next one. It makes values only when needed, so it uses very little memory. I use it for big files and long streams of data.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> big_orders(lines):
+    <b class="k">for</b> line <b class="k">in</b> lines:           <span class="c"># one line in memory</span>
+        name, amount = line.split(<span class="s">&quot;,&quot;</span>)
+        <b class="k">if</b> int(amount) &gt; 100:
+            <b class="k">yield</b> name
+
+lines = [<span class="s">&quot;Ram,50&quot;</span>, <span class="s">&quot;Sita,300&quot;</span>, <span class="s">&quot;Hari,120&quot;</span>]
+print(list(big_orders(lines)))   <span class="c"># [&#39;Sita&#39;, &#39;Hari&#39;]</span>
+
+print(sum(n * n <b class="k">for</b> n <b class="k">in</b> range(4)))   <span class="c"># 14</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A generator has no length and no index, and you can use it only once. If you need the data twice, make a list.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A function with yield</li><li>It pauses and continues</li><li>It uses little memory</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-iterator">Previous</a><a class="btn btn-main btn-next" href="#py-big-file">Next</a></div>
+</article>
+<article class="q" id="py-big-file">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you read a 10 GB file without filling the memory?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-big-file"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>read() takes the whole file at once.</li><li>A for loop takes one line.</li><li>The next line replaces it. The first line is gone.</li><li>Only one line is in memory. The size of the file does not matter.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I do not use read() or readlines(), because they load the whole file. A file object is an iterator, so &quot;for line in file&quot; keeps only one line in memory. I work on this line, keep only the small result, and go to the next one.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">with</b> open(<span class="s">&quot;app.log&quot;</span>, <span class="s">&quot;w&quot;</span>, encoding=<span class="s">&quot;utf-8&quot;</span>) <b class="k">as</b> f:
+    f.write(<span class="s">&quot;ok\nERROR disk\nok\nERROR net\n&quot;</span>)   <span class="c"># a test file</span>
+
+errors = 0
+<b class="k">with</b> open(<span class="s">&quot;app.log&quot;</span>, encoding=<span class="s">&quot;utf-8&quot;</span>) <b class="k">as</b> f:
+    <b class="k">for</b> line <b class="k">in</b> f:                 <span class="c"># one line at a time</span>
+        <b class="k">if</b> <span class="s">&quot;ERROR&quot;</span> <b class="k">in</b> line:
+            errors += 1
+
+print(errors)                      <span class="c"># 2</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A file without line breaks is one huge line. Then read pieces of a fixed size: while chunk := f.read(65536).</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Not read() or readlines()</li><li>Loop over the file, one line at a time</li><li>Keep only the small result</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-generator">Previous</a><a class="btn btn-main btn-next" href="#py-with">Next</a></div>
+</article>
+<article class="q" id="py-with">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a context manager? What does the with statement do?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#context-managers" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-with"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>__enter__ opens the file.</li><li>Your code in the block runs.</li><li>Something goes wrong in the block.</li><li>with always closes the file. Without it, the file stays open.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A context manager opens something and always closes it again. with calls __enter__ at the start and __exit__ at the end, also when there is an error. I use it for files, database connections and locks. A short way to write one is @contextmanager with yield.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> contextlib <b class="k">import</b> contextmanager
+
+@contextmanager
+<b class="k">def</b> opened(name):
+    print(<span class="s">&quot;open&quot;</span>, name)        <span class="c"># like __enter__</span>
+    <b class="k">try</b>:
+        <b class="k">yield</b> name.upper()
+    <b class="k">finally</b>:
+        print(<span class="s">&quot;close&quot;</span>, name)   <span class="c"># like __exit__</span>
+
+<b class="k">with</b> opened(<span class="s">&quot;a.txt&quot;</span>) <b class="k">as</b> f:
+    print(<span class="s">&quot;use&quot;</span>, f)
+<span class="c"># open a.txt, use A.TXT, close a.txt</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With @contextmanager you need try and finally around yield. Without them, an error skips the closing part.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Always closes, also after an error</li><li>__enter__ and __exit__</li><li>Files, connections, locks</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-big-file">Previous</a><a class="btn btn-main btn-next" href="#py-method-types">Next</a></div>
+</article>
+<article class="q" id="py-method-types">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between an instance method, a class method and a static method?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 30 of 57</span><a class="src" href="https://docs.python.org/3/builtins/functions.html#classmethod" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-method-types"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The first argument is the whole difference.</li><li>Only an instance method knows the object.</li><li>A static method knows nothing about the class.</li><li>Most methods are instance methods.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">An instance method gets self, so it works with one object. A class method gets cls, the class itself; I use it for other ways to create an object, such as User.from_json. A static method gets neither. It is a normal function that lives in the class.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> User:
+    <b class="k">def</b> __init__(self, name):
+        self.name = name
+    <b class="k">def</b> hello(self):
+        <b class="k">return</b> <span class="s">f&quot;Hi {self.name}&quot;</span>
+    @classmethod
+    <b class="k">def</b> from_email(cls, email):
+        <b class="k">return</b> cls(email.split(<span class="s">&quot;@&quot;</span>)[0])
+    @staticmethod
+    <b class="k">def</b> is_email(text):
+        <b class="k">return</b> <span class="s">&quot;@&quot;</span> <b class="k">in</b> text
+
+print(User.from_email(<span class="s">&quot;ram@x.com&quot;</span>).hello())   <span class="c"># Hi ram</span>
+print(User.is_email(<span class="s">&quot;ram&quot;</span>))                   <span class="c"># False</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In a class method write cls(...), not User(...). Then it also makes the right object in a child class.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>An instance method gets self</li><li>A class method gets cls</li><li>A static method gets neither</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-with">Previous</a><a class="btn btn-main btn-next" href="#py-dunder">Next</a></div>
+</article>
+<article class="q" id="py-dunder">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are dunder (magic) methods? What is operator overloading?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 31 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#special-method-names" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-dunder"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>print needs text, so Python calls __str__.</li><li>len() calls __len__.</li><li>Square brackets call __getitem__.</li><li>Plus calls __add__.</li><li>Normal syntax on the left calls a dunder method on the right.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">They are special methods with two underscores on both sides. Python calls them for you when you use normal syntax: len(x) calls __len__, and x + y calls __add__. So my own class works like a built-in type. Giving + or == a meaning for my class is called operator overloading.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Cart:
+    <b class="k">def</b> __init__(self, items):
+        self.items = items
+    <b class="k">def</b> __len__(self):
+        <b class="k">return</b> len(self.items)
+    <b class="k">def</b> __add__(self, other):
+        <b class="k">return</b> Cart(self.items + other.items)
+    <b class="k">def</b> __repr__(self):
+        <b class="k">return</b> <span class="s">f&quot;Cart({self.items})&quot;</span>
+
+c = Cart([<span class="s">&quot;pen&quot;</span>]) + Cart([<span class="s">&quot;book&quot;</span>])
+print(len(c), c)     <span class="c"># 2 Cart([&#39;pen&#39;, &#39;book&#39;])</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">__str__ is text for users, __repr__ is text for developers. If you write only one, write __repr__: print uses it too.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Two underscores on both sides</li><li>Python calls them for you</li><li>Your class works like a built-in type</li><li>Operator overloading: + or == for your class</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-method-types">Previous</a><a class="btn btn-main btn-next" href="#py-property">Next</a></div>
+</article>
+<article class="q" id="py-property">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does @property do, and why use it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 32 of 57</span><a class="src" href="https://docs.python.org/3/builtins/functions.html#property" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-property"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The object stores only c.</li><li>t.f has no brackets, but it runs the method.</li><li>Now c changes.</li><li>Reads like a value, runs like a method. Always up to date.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It turns a method into something you read like a normal attribute, without brackets. So I can work out a value when it is read, or check a value when it is set, and the code that uses my class does not have to change.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Account:
+    <b class="k">def</b> __init__(self):
+        self._balance = 0
+    @property
+    <b class="k">def</b> balance(self):
+        <b class="k">return</b> self._balance
+    @balance.setter
+    <b class="k">def</b> balance(self, value):
+        <b class="k">if</b> value &lt; 0:
+            <b class="k">raise</b> ValueError(<span class="s">&quot;below zero&quot;</span>)
+        self._balance = value
+
+a = Account(); a.balance = 50
+print(a.balance)     <span class="c"># 50</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not hide slow work, such as a database query, in a property. It looks like a cheap read.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A method read like an attribute</li><li>Can work out or check a value</li><li>Other code does not change</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-dunder">Previous</a><a class="btn btn-main btn-next" href="#py-dataclass">Next</a></div>
+</article>
+<article class="q" id="py-dataclass">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a dataclass, and when do you use it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 57</span><a class="src" href="https://docs.python.org/3/library/dataclasses.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-dataclass"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You write only the fields.</li><li>@dataclass writes __init__ for you.</li><li>And __repr__, so print shows the values.</li><li>And __eq__. But it does not check the types.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A dataclass is a class for storing data. You write only the fields with types, and @dataclass writes __init__, __repr__ and __eq__ for you. With frozen=True it cannot change. It does not check types; for data from outside I use Pydantic.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> dataclasses <b class="k">import</b> dataclass, field
+
+@dataclass(frozen=True, slots=True)
+<b class="k">class</b> User:
+    name: str
+    age: int = 0
+    tags: list[str] = field(default_factory=list)
+
+print(User(<span class="s">&quot;Ram&quot;</span>, 25))
+<span class="c"># User(name=&#39;Ram&#39;, age=25, tags=[])</span>
+print(User(<span class="s">&quot;Ram&quot;</span>) == User(<span class="s">&quot;Ram&quot;</span>))   <span class="c"># True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">tags: list = [] is an error in a dataclass. Use field(default_factory=list), so each object gets its own list.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>For storing data</li><li>Writes __init__, __repr__, __eq__</li><li>Does not check types</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-property">Previous</a><a class="btn btn-main btn-next" href="#py-exception-tree">Next</a></div>
+</article>
+<article class="q" id="py-exception-tree">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which exceptions does &quot;except Exception&quot; catch? Why is a bare except bad?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 34 of 57</span><a class="src" href="https://docs.python.org/3/builtins/exceptions.html#exception-hierarchy" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-exception-tree"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>All exceptions are in one family tree.</li><li>except KeyError catches only this one. Best when you know the error.</li><li>A parent catches all of its children.</li><li>except Exception catches every normal error.</li><li>A bare except takes the red part too: Ctrl+C stops working.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It catches all normal errors, such as ValueError and KeyError, and your own ones, because they are all children of Exception. A bare except also catches KeyboardInterrupt and SystemExit, so you cannot stop the program. It is best to catch only the error you expect.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> OutOfStock(Exception):
+    <span class="s">&quot;&quot;&quot;Our own error.&quot;&quot;&quot;</span>
+
+<b class="k">def</b> buy(stock, name):
+    <b class="k">try</b>:
+        <b class="k">return</b> stock[name]
+    <b class="k">except</b> KeyError <b class="k">as</b> e:
+        <b class="k">raise</b> OutOfStock(name) <b class="k">from</b> e   <span class="c"># keeps the cause</span>
+
+<b class="k">try</b>:
+    buy({}, <span class="s">&quot;pen&quot;</span>)
+<b class="k">except</b> OutOfStock <b class="k">as</b> e:
+    print(<span class="s">&quot;sold out:&quot;</span>, e)    <span class="c"># sold out: pen</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">except Exception: pass hides real bugs. At least write the error to the log, or raise it again.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Exception covers all normal errors</li><li>A bare except also stops Ctrl+C</li><li>Catch only what you expect</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-dataclass">Previous</a><a class="btn btn-main btn-next" href="#py-import">Next</a></div>
+</article>
+<article class="q" id="py-import">
+<h2 class="q-title" tabindex="-1" style="outline:0">What happens when you import a module? What happens the second time?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 35 of 57</span><a class="src" href="https://docs.python.org/3/reference/import.html#the-module-cache" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-import"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You import a module.</li><li>First import: it is not loaded yet.</li><li>Python finds the file and runs all of it, one time.</li><li>The module is saved and the name is ready.</li><li>Second import: already loaded. The file does not run again.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python first looks in sys.modules, the list of modules that are already loaded. If it is not there, Python finds the file through sys.path, runs it once from top to bottom, and saves it. The second import only takes the saved module.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> sys
+<b class="k">import</b> json
+
+print(<span class="s">&quot;json&quot;</span> <b class="k">in</b> sys.modules)          <span class="c"># True</span>
+
+<b class="k">import</b> json <b class="k">as</b> again                  <span class="c"># not loaded again</span>
+print(again <b class="k">is</b> json)                  <span class="c"># True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If a.py imports b.py and b.py imports a.py, one of them is only half ready. This is a circular import. Move the shared code to a third file.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Looks in sys.modules first</li><li>Runs the file once</li><li>The second import takes the saved one</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-exception-tree">Previous</a><a class="btn btn-main btn-next" href="#py-hashable">Next</a></div>
+</article>
+<article class="q" id="py-hashable">
+<h2 class="q-title" tabindex="-1" style="outline:0">Why is finding a key in a dict so fast? Why can a list not be a key?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-hashable" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-hashable"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You save a value under the key &quot;ram&quot;.</li><li>The hash number says: place 3.</li><li>Reading: same hash, same place. No search.</li><li>Straight to the right place. A list can change, so no hash.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A dict uses a hash table. hash(key) gives a number, and the number says where the value is stored, so Python does not search through all items. The hash must never change. A list can change, so it has no hash. Strings, numbers and tuples of those work.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>places = {(27.7, 85.3): <span class="s">&quot;Kathmandu&quot;</span>}    <span class="c"># a tuple works</span>
+print(places[(27.7, 85.3)])            <span class="c"># Kathmandu</span>
+
+<b class="k">try</b>:
+    places[[1, 2]] = <span class="s">&quot;x&quot;</span>
+<b class="k">except</b> TypeError:
+    print(<span class="s">&quot;a list cannot be a key&quot;</span>)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If your class has its own __eq__, Python removes its hash. Write __hash__ too, or use @dataclass(frozen=True).</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It uses a hash table</li><li>It goes straight to the place</li><li>A list can change, so it has no hash</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-import">Previous</a><a class="btn btn-main btn-next" href="#py-big-o">Next</a></div>
+</article>
+<article class="q" id="py-big-o">
+<h2 class="q-title" tabindex="-1" style="outline:0">How fast are the usual operations of list, dict, set and deque?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 37 of 57</span><a class="src" href="https://docs.python.org/3/library/collections.html#collections.deque" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-big-o"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Search a lot? Use a set or a dict.</li><li>The end is fast everywhere.</li><li>A queue? Use a deque.</li><li>Read by number? Use a list.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A list is fast by position and at the end: O(1). But searching it, or adding at the start, is O(n), because Python goes through all items. A dict or a set finds a key in O(1) on average. A deque is fast at both ends.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> collections <b class="k">import</b> deque
+
+wanted = [3, 5, 9]
+allowed = set(range(100_000))        <span class="c"># not a list</span>
+print([n <b class="k">for</b> n <b class="k">in</b> wanted <b class="k">if</b> n <b class="k">in</b> allowed])   <span class="c"># [3, 5, 9]</span>
+
+queue = deque([<span class="s">&quot;a&quot;</span>, <span class="s">&quot;b&quot;</span>])
+queue.append(<span class="s">&quot;c&quot;</span>)
+print(queue.popleft())               <span class="c"># a</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">&quot;x in list&quot; inside a loop is O(n * n). Turn the list into a set before the loop. sorted() is O(n log n).</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Searching a list is O(n)</li><li>A dict or set finds in O(1)</li><li>A deque is fast at both ends</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-hashable">Previous</a><a class="btn btn-main btn-next" href="#py-array">Next</a></div>
+</article>
+<article class="q" id="py-array">
+<h2 class="q-title" tabindex="-1" style="outline:0">Does Python have arrays? How are they different from lists?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 38 of 57</span><a class="src" href="https://docs.python.org/3/library/array.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-array"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A list takes anything.</li><li>NumPy is a package that you install.</li><li>One fixed type needs less memory.</li><li>Only NumPy calculates with every value.</li><li>Start with a list. Need fast maths? NumPy.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Normally we use a list, which can hold values of any type. The array module has a real array: all values have one number type, so it needs less memory. For calculations with many numbers people use NumPy arrays, which work on all values at once and are much faster.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> array <b class="k">import</b> array
+<b class="k">import</b> sys
+
+nums = array(<span class="s">&quot;i&quot;</span>, [1, 2, 3])     <span class="c"># &quot;i&quot; means whole numbers</span>
+nums.append(4)
+print(nums[0], len(nums))        <span class="c"># 1 4</span>
+
+<b class="k">try</b>:
+    nums.append(<span class="s">&quot;x&quot;</span>)
+<b class="k">except</b> TypeError:
+    print(<span class="s">&quot;numbers only&quot;</span>)        <span class="c"># numbers only</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">When an interviewer in a Python interview says &quot;array&quot;, they usually mean a list. Say this first, then name array and NumPy.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A list holds any type</li><li>An array has one type and needs less memory</li><li>NumPy for calculations</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-big-o">Previous</a><a class="btn btn-main btn-next" href="#py-gil">Next</a></div>
+</article>
+<article class="q" id="py-gil">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the GIL?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-global-interpreter-lock" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-gil"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>With the GIL, one thread runs and the other one waits.</li><li>They take turns with the lock.</li><li>Two jobs take as long as one after the other.</li><li>With the GIL, calculation in threads is not faster.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The GIL, global interpreter lock, is a lock in the normal Python build. Only the thread that holds it can run Python code. So threads do not make heavy calculation faster. They do help with waiting, because a thread gives the lock back while it waits for the network or a file.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> sys, threading, time
+
+print(sys._is_gil_enabled())      <span class="c"># True</span>
+
+<b class="k">def</b> wait():
+    time.sleep(0.2)               <span class="c"># gives the GIL back</span>
+
+start = time.perf_counter()
+ts = [threading.Thread(target=wait) <b class="k">for</b> _ <b class="k">in</b> range(5)]
+[t.start() <b class="k">for</b> t <b class="k">in</b> ts]; [t.join() <b class="k">for</b> t <b class="k">in</b> ts]
+print(time.perf_counter() - start &lt; 0.5)    <span class="c"># True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The GIL does not make your code thread-safe. A thread can lose the lock in the middle of your work, so shared data still needs a Lock.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Only one thread runs Python code at a time</li><li>No help for heavy calculation</li><li>It is given back while waiting</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-array">Previous</a><a class="btn btn-main btn-next" href="#py-threads-processes-async">Next</a></div>
+</article>
+<article class="q" id="py-threads-processes-async">
+<h2 class="q-title" tabindex="-1" style="outline:0">When do you use threads, processes or asyncio?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 40 of 57</span><a class="src" href="https://docs.python.org/3/library/concurrent.futures.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-threads-processes-async"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Four jobs that wait: asyncio and threads finish together.</li><li>One by one is slow. So is calculating in threads.</li><li>Waiting: asyncio or threads. Calculating: processes.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It depends on what the program waits for. For network and files I use asyncio when the libraries support it, because it handles thousands of connections in one thread. With blocking libraries I use threads. For heavy calculation I use processes, because each one has its own GIL and its own CPU core.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> concurrent.futures <b class="k">import</b> ProcessPoolExecutor
+<b class="k">from</b> concurrent.futures <b class="k">import</b> ThreadPoolExecutor
+<b class="k">import</b> time
+
+<b class="k">def</b> wait(n):
+    time.sleep(0.2)
+    <b class="k">return</b> n * 2
+
+<b class="k">with</b> ThreadPoolExecutor(4) <b class="k">as</b> pool:      <span class="c"># waiting</span>
+    print(list(pool.map(wait, [1, 2])))  <span class="c"># [2, 4]</span>
+
+<span class="c"># calculating: the same code with ProcessPoolExecutor(4),</span>
+<span class="c"># under if __name__ == &quot;__main__&quot;:</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Processes do not share memory. Data is copied between them, so many small jobs can be slower than no processes at all.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>asyncio for network and files</li><li>Threads for blocking libraries</li><li>Processes for heavy calculation</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-gil">Previous</a><a class="btn btn-main btn-next" href="#py-asyncio">Next</a></div>
+</article>
+<article class="q" id="py-asyncio">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does asyncio run many things in one thread?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 41 of 57</span><a class="src" href="https://docs.python.org/3/library/asyncio-task.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-asyncio"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>main makes two tasks. They have not started yet.</li><li>main waits, so the loop starts A.</li><li>A reaches await. The loop starts B at once.</li><li>Both wait. The thread is free for other work.</li><li>B is ready first and finishes first.</li><li>One runs, the others wait. 2 seconds in total, not 3.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It has an event loop in one thread. When a task reaches await and has to wait, it gives control back to the loop, and the loop runs another task. When the wait is over, the task continues. So the tasks take turns; they never run at the same moment.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> asyncio
+
+<b class="k">async</b> <b class="k">def</b> job(name, s):
+    <b class="k">await</b> asyncio.sleep(s)
+    print(name)
+
+<b class="k">async</b> <b class="k">def</b> main():
+    <b class="k">async</b> <b class="k">with</b> asyncio.TaskGroup() <b class="k">as</b> tg:
+        tg.create_task(job(<span class="s">&quot;A&quot;</span>, 0.2))
+        tg.create_task(job(<span class="s">&quot;B&quot;</span>, 0.1))
+
+asyncio.run(main())     <span class="c"># B, then A</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">time.sleep() or a heavy loop without await blocks every task. Use asyncio.sleep(), or asyncio.to_thread() for blocking code.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>An event loop in one thread</li><li>await gives control back</li><li>Another task runs meanwhile</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-threads-processes-async">Previous</a><a class="btn btn-main btn-next" href="#py-async-together">Next</a></div>
+</article>
+<article class="q" id="py-async-together">
+<h2 class="q-title" tabindex="-1" style="outline:0">You have two async calls. How do you run them at the same time?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 42 of 57</span><a class="src" href="https://docs.python.org/3/library/asyncio-task.html#task-groups" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-async-together"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Above, orders has not even started.</li><li>Together: finished after the slowest call.</li><li>One by one: 3 + 4 = 7. Together: only 4.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Two awaits, one below the other, run one after the other. To run them together, I start both as tasks in an asyncio.TaskGroup, or use asyncio.gather. Then the total time is the time of the slowest call, not the sum.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> asyncio
+
+<b class="k">async</b> <b class="k">def</b> get(what, s):
+    <b class="k">await</b> asyncio.sleep(s)
+    <b class="k">return</b> what
+
+<b class="k">async</b> <b class="k">def</b> main():
+    <b class="k">async</b> <b class="k">with</b> asyncio.TaskGroup() <b class="k">as</b> tg:
+        user = tg.create_task(get(<span class="s">&quot;user&quot;</span>, 0.1))
+        orders = tg.create_task(get(<span class="s">&quot;orders&quot;</span>, 0.2))
+    print(user.result(), orders.result())
+
+asyncio.run(main())     <span class="c"># user orders</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Calling an async function without await runs nothing. You only get a coroutine object and a warning.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Two awaits run one after the other</li><li>TaskGroup or gather runs them together</li><li>Total time is the slowest call</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-asyncio">Previous</a><a class="btn btn-main btn-next" href="#py-pytest">Next</a></div>
+</article>
+<article class="q" id="py-pytest">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you test with pytest? What is a fixture?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 43 of 57</span><a class="src" href="https://docs.pytest.org/en/stable/how-to/fixtures.html" rel="noopener noreferrer" target="_blank">docs.pytest.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-pytest"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The test has a parameter db. pytest looks for this fixture.</li><li>The fixture runs up to yield and gives the connection.</li><li>The test runs with the prepared database.</li><li>Prepare, test, clean up. The cleaning always runs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I write functions that start with test_ and check the result with assert. A fixture prepares something that a test needs, for example a database. The test asks for it by name. Code after yield in the fixture cleans up, also when the test fails.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> pytest
+
+<b class="k">def</b> discount(price, percent):
+    <b class="k">if</b> percent &gt; 100:
+        <b class="k">raise</b> ValueError(<span class="s">&quot;too much&quot;</span>)
+    <b class="k">return</b> price - price * percent / 100
+
+@pytest.mark.parametrize(<span class="s">&quot;p, want&quot;</span>, [(0, 200), (50, 100)])
+<b class="k">def</b> test_discount(p, want):
+    <b class="k">assert</b> discount(200, p) == want
+
+<b class="k">def</b> test_too_much():
+    <b class="k">with</b> pytest.raises(ValueError):
+        discount(200, 101)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Each test must work alone. If test B needs test A to run first, the tests break when the order changes.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Functions with test_ and assert</li><li>A fixture prepares what a test needs</li><li>Cleaning after yield</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-async-together">Previous</a><a class="btn btn-main btn-next" href="#py-security">Next</a></div>
+</article>
+<article class="q" id="py-security">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which security mistakes are common in Python code?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 44 of 57</span><a class="src" href="https://docs.python.org/3/library/security_warnings.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-security"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>With an f-string, user text can become a command.</li><li>pickle and eval can run any code.</li><li>A list keeps user text as plain text.</li><li>random can be guessed. secrets cannot.</li><li>A slow hash protects stolen passwords.</li><li>Everyone who sees the code sees the key.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The biggest is SQL injection: building a query with an f-string from user input. I always pass values as parameters. Others are pickle or eval on data from outside, shell=True with user text, random for tokens, and secret keys in the code.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> sqlite3
+db = sqlite3.connect(<span class="s">&quot;:memory:&quot;</span>)
+db.execute(<span class="s">&quot;create table users(name)&quot;</span>)
+db.execute(<span class="s">&quot;insert into users values (&#39;ram&#39;), (&#39;sita&#39;)&quot;</span>)
+
+name = <span class="s">&quot;x&#39; OR &#39;1&#39;=&#39;1&quot;</span>      <span class="c"># typed by an attacker</span>
+
+bad = <span class="s">f&quot;select * from users where name = &#39;{name}&#39;&quot;</span>
+print(len(db.execute(bad).fetchall()))       <span class="c"># 2: all users!</span>
+
+good = <span class="s">&quot;select * from users where name = ?&quot;</span>
+print(len(db.execute(good, [name]).fetchall()))   <span class="c"># 0</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not try to clean SQL text yourself. Parameters or an ORM do it correctly.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>SQL injection: use parameters</li><li>No pickle or eval on outside data</li><li>No secrets in the code</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-pytest">Previous</a><a class="btn btn-main btn-next" href="#py-whats-new">Next</a></div>
+</article>
+<article class="q" id="py-whats-new">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is new in the last Python versions?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 45 of 57</span><a class="src" href="https://docs.python.org/3/whatsnew/3.15.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-whats-new"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>3.13: the first test build without the GIL.</li><li>3.14: the build without the GIL is official, but still optional.</li><li>3.15: lazy imports, frozendict and UTF-8 by default.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python 3.14 made the free-threaded build official, added t-strings, and type annotations are now read only when needed. Python 3.15, from October 2026, added lazy imports for a faster start, a frozendict type, unpacking in comprehensions, and UTF-8 as the default for files.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># Python 3.15 or newer</span>
+lazy <b class="k">import</b> json                <span class="c"># loaded at first use</span>
+
+config = frozendict(debug=True) <span class="c"># a dict that cannot change</span>
+
+lists = [[1, 2], [3]]
+print([*x <b class="k">for</b> x <b class="k">in</b> lists])      <span class="c"># [1, 2, 3]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">New versions come every October. Check that your packages support a version before you use it at work.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Free-threaded build is official since 3.14</li><li>Lazy imports in 3.15</li><li>frozendict or t-strings</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-security">Previous</a><a class="btn btn-main btn-next" href="#py-mro">Next</a></div>
+</article>
+<article class="q" id="py-mro">
+<h2 class="q-title" tabindex="-1" style="outline:0">A class has two parents with the same method. Which one is used?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 46 of 57</span><a class="src" href="https://docs.python.org/3/howto/mro.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-mro"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Python starts in D itself. Nothing there.</li><li>Then the left parent, B. Nothing there.</li><li>Then C, not A: A waits until all its children were asked.</li><li>Order: D, B, C, A. The first match wins: &quot;from C&quot;.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python follows the method resolution order, the MRO. It goes from the class itself to its parents, from left to right, and a shared grandparent comes only after all of its children. You can see the order with D.__mro__. super() also follows this order.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> A:
+    <b class="k">def</b> hi(self): <b class="k">return</b> [<span class="s">&quot;A&quot;</span>]
+<b class="k">class</b> B(A):
+    <b class="k">def</b> hi(self): <b class="k">return</b> [<span class="s">&quot;B&quot;</span>] + super().hi()
+<b class="k">class</b> C(A):
+    <b class="k">def</b> hi(self): <b class="k">return</b> [<span class="s">&quot;C&quot;</span>] + super().hi()
+<b class="k">class</b> D(B, C):
+    <b class="k">def</b> hi(self): <b class="k">return</b> [<span class="s">&quot;D&quot;</span>] + super().hi()
+
+print(D().hi())                         <span class="c"># [&#39;D&#39;, &#39;B&#39;, &#39;C&#39;, &#39;A&#39;]</span>
+print([k.__name__ <b class="k">for</b> k <b class="k">in</b> D.__mro__][:4])
+<span class="c"># [&#39;D&#39;, &#39;B&#39;, &#39;C&#39;, &#39;A&#39;]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">super() means &quot;the next class in the MRO&quot;, not &quot;my parent&quot;. In the code above, super() in B calls C.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It is called the MRO</li><li>The class first, then parents left to right</li><li>A shared grandparent comes last</li><li>super() follows it too</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-whats-new">Previous</a><a class="btn btn-main btn-next" href="#py-decorator-arguments">Next</a></div>
+</article>
+<article class="q" id="py-decorator-arguments">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you write a decorator that takes arguments, such as @retry(3)?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 47 of 57</span><a class="src" href="https://docs.python.org/3/reference/compound_stmts.html#function-definitions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-decorator-arguments"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>1. retry(3) runs first. It takes the number.</li><li>2. The result is a decorator. It takes your function.</li><li>3. The wrapper gets the name of your function.</li><li>At each call only the wrapper runs. It can call yours 3 times.</li><li>Three levels: the arguments, the function, the call.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">You need three functions inside each other. The outer one takes the arguments, the middle one takes the function, and the inner one is the wrapper that runs at each call. @retry(3) first calls retry(3), and the result is the real decorator.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> functools <b class="k">import</b> wraps
+
+<b class="k">def</b> retry(times):                      <span class="c"># 1. the arguments</span>
+    <b class="k">def</b> decorator(fn):                 <span class="c"># 2. the function</span>
+        @wraps(fn)
+        <b class="k">def</b> wrapper(*args, **kwargs):  <span class="c"># 3. each call</span>
+            <b class="k">for</b> left <b class="k">in</b> range(times - 1, -1, -1):
+                <b class="k">try</b>:
+                    <b class="k">return</b> fn(*args, **kwargs)
+                <b class="k">except</b> ConnectionError:
+                    <b class="k">if</b> left == 0:
+                        <b class="k">raise</b>
+        <b class="k">return</b> wrapper
+    <b class="k">return</b> decorator</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With this version @retry without brackets does not work: your function would be taken as the number.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Three functions inside each other</li><li>The outer one takes the arguments</li><li>The inner wrapper runs at each call</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-mro">Previous</a><a class="btn btn-main btn-next" href="#py-garbage-collection">Next</a></div>
+</article>
+<article class="q" id="py-garbage-collection">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does Python free memory? What about objects that point to each other?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 48 of 57</span><a class="src" href="https://docs.python.org/3/library/gc.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-garbage-collection"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two names point to the list. Its count is 2.</li><li>del removes one name, not the object.</li><li>Count 0: freed at once.</li><li>This list contains itself. That counts too.</li><li>No name is left, but the count is still 1. A cycle.</li><li>Count 0 is freed at once. The gc finds the cycles.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python counts how many references each object has. When the count is zero, the object is freed at once. Objects that point to each other never reach zero, so a second system, the garbage collector, runs from time to time, finds such cycles and frees them.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> gc, weakref
+
+<b class="k">class</b> Node:
+    <b class="k">pass</b>
+
+n = Node()
+n.me = n                  <span class="c"># a cycle</span>
+seen = weakref.ref(n)     <span class="c"># watches, does not count</span>
+
+<b class="k">del</b> n
+print(seen() <b class="k">is</b> None)     <span class="c"># False: still in memory</span>
+gc.collect()
+print(seen() <b class="k">is</b> None)     <span class="c"># True: freed now</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Most memory leaks in Python are not cycles. They are global lists, dicts and caches that only grow. tracemalloc shows where the memory was made.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It counts the references</li><li>Zero: freed at once</li><li>The garbage collector finds cycles</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-decorator-arguments">Previous</a><a class="btn btn-main btn-next" href="#py-free-threaded">Next</a></div>
+</article>
+<article class="q" id="py-free-threaded">
+<h2 class="q-title" tabindex="-1" style="outline:0">Can Python run without the GIL today?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 49 of 57</span><a class="src" href="https://docs.python.org/3/howto/free-threading-python.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-free-threaded"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two builds of the same Python.</li><li>Without the GIL, threads use all cores.</li><li>The price: one thread alone is a little slower.</li><li>You must choose it, for example python3.14t.</li><li>It was only a test in 3.13. Now it is supported.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Yes, with a separate build called free-threaded Python. It started as a test in 3.13 and is officially supported since 3.14, but it is still optional; the normal build has the GIL. Threads then really use several cores, while a single thread is a little slower.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> sys, sysconfig
+
+<span class="c"># can this build run without the GIL?</span>
+print(sysconfig.get_config_var(<span class="s">&quot;Py_GIL_DISABLED&quot;</span>))
+
+<span class="c"># is the GIL on right now?</span>
+print(sys._is_gil_enabled())
+
+<span class="c"># try it:  uv run --python 3.15t app.py</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If you import a C package that is not ready for it, Python turns the GIL on again and shows a warning.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A separate, optional build</li><li>Officially supported since 3.14</li><li>Threads use several cores</li><li>One thread is a little slower</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-garbage-collection">Previous</a><a class="btn btn-main btn-next" href="#py-race">Next</a></div>
+</article>
+<article class="q" id="py-race">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a race condition? How do you prevent it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 50 of 57</span><a class="src" href="https://docs.python.org/3/library/threading.html#lock-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-race"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Thread 1 reads 5.</li><li>Before it writes, thread 2 also reads 5.</li><li>Both write 6. It should be 7. One change is lost.</li><li>With a lock, thread 2 waits outside.</li><li>No lock: one change is lost. With a lock: one after the other.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Two threads read the same value, both change it, and both write it back. One change is lost. It happens because &quot;read, add, write&quot; is not one single step, also with the GIL. I protect this part with a threading.Lock, so only one thread is inside at a time.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> threading
+
+count = 0
+lock = threading.Lock()
+
+<b class="k">def</b> work():
+    <b class="k">global</b> count
+    <b class="k">for</b> _ <b class="k">in</b> range(10_000):
+        <b class="k">with</b> lock:            <span class="c"># one thread at a time</span>
+            count += 1
+
+ts = [threading.Thread(target=work) <b class="k">for</b> _ <b class="k">in</b> range(4)]
+[t.start() <b class="k">for</b> t <b class="k">in</b> ts]; [t.join() <b class="k">for</b> t <b class="k">in</b> ts]
+print(count)                  <span class="c"># 40000</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Two locks taken in different order can wait for each other forever. This is a deadlock. Take locks always in the same order. In async code use asyncio.Lock, never threading.Lock.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Two threads change the same value</li><li>One change is lost</li><li>A Lock prevents it</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-free-threaded">Previous</a><a class="btn btn-main btn-next" href="#py-async-error">Next</a></div>
+</article>
+<article class="q" id="py-async-error">
+<h2 class="q-title" tabindex="-1" style="outline:0">Three async tasks run together and one fails. What happens to the others?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 51 of 57</span><a class="src" href="https://docs.python.org/3/library/asyncio-task.html#task-groups" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-async-error"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Task A fails in both cases.</li><li>The TaskGroup cancels B and waits until it has stopped.</li><li>TaskGroup stops the others. gather lets them run on.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">In a TaskGroup the other tasks are cancelled, the group waits for them to end, and then raises an ExceptionGroup, which I catch with except*. With asyncio.gather the first error is raised at once, but the other tasks continue to run in the background.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> asyncio
+
+<b class="k">async</b> <b class="k">def</b> fail():
+    <b class="k">raise</b> ValueError(<span class="s">&quot;no&quot;</span>)
+
+<b class="k">async</b> <b class="k">def</b> main():
+    <b class="k">try</b>:
+        <b class="k">async</b> <b class="k">with</b> asyncio.TaskGroup() <b class="k">as</b> tg:
+            tg.create_task(fail())
+            tg.create_task(asyncio.sleep(60))
+    <b class="k">except</b>* ValueError <b class="k">as</b> group:
+        print(len(group.exceptions))    <span class="c"># 1</span>
+
+asyncio.run(main())    <span class="c"># ends at once, not after 60 s</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Never catch CancelledError and ignore it. Then the task cannot be stopped. Clean up in finally instead.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>TaskGroup cancels the others</li><li>It raises an ExceptionGroup</li><li>gather lets the others run on</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-race">Previous</a><a class="btn btn-main btn-next" href="#py-new">Next</a></div>
+</article>
+<article class="q" id="py-new">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between __new__ and __init__? How do you write a singleton?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 52 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#object.__new__" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-new"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Config() first calls __new__, not __init__.</li><li>There is no object yet, so __new__ creates one.</li><li>__new__ returns the object. Then __init__ would fill it.</li><li>__new__ makes, __init__ fills. Same object again: a singleton.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">__new__ creates the object and returns it. After that, __init__ fills it with values. For a singleton, a class with only one object, __new__ keeps the first object and always returns it. In Python a module with a variable is usually simpler.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Config:
+    one = None
+    <b class="k">def</b> __new__(cls):
+        <b class="k">if</b> cls.one <b class="k">is</b> None:
+            cls.one = super().__new__(cls)
+        <b class="k">return</b> cls.one
+
+a = Config()
+b = Config()
+print(a <b class="k">is</b> b)        <span class="c"># True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">__init__ still runs at every call, also for a singleton. If it sets values, it sets them again.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>__new__ creates the object</li><li>__init__ fills it</li><li>Singleton: always the same object</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-async-error">Previous</a><a class="btn btn-main btn-next" href="#py-metaclass">Next</a></div>
+</article>
+<article class="q" id="py-metaclass">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a metaclass?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 53 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#metaclasses" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-metaclass"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>These are objects.</li><li>A class makes objects.</li><li>But who makes the class? type does.</li><li>Metaclass makes class. Class makes object.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">In Python a class is also an object, so something must make it. That is the metaclass; normally it is type. An object is made by its class, and a class is made by its metaclass. With an own metaclass you can change or check classes when they are created.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Plugin:
+    found = []
+    <b class="k">def</b> __init_subclass__(cls):     <span class="c"># simpler than a metaclass</span>
+        Plugin.found.append(cls.__name__)
+
+<b class="k">class</b> Pdf(Plugin): <b class="k">pass</b>
+<b class="k">class</b> Excel(Plugin): <b class="k">pass</b>
+
+print(Plugin.found)             <span class="c"># [&#39;Pdf&#39;, &#39;Excel&#39;]</span>
+print(type(Pdf), type(Pdf()) <b class="k">is</b> Pdf)   <span class="c"># &lt;class &#39;type&#39;&gt; True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You almost never need your own metaclass. __init_subclass__ or a class decorator is simpler. Libraries such as Pydantic and SQLAlchemy use metaclasses.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A class is an object too</li><li>The metaclass makes the class</li><li>Normally it is type</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-new">Previous</a><a class="btn btn-main btn-next" href="#py-slots">Next</a></div>
+</article>
+<article class="q" id="py-slots">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does __slots__ do?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 54 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#slots" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-slots"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Normally the attributes live in a dict.</li><li>Without the dict, each object is smaller.</li><li>A wrong name is an error at once.</li><li>Use it only when memory is a real problem.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A normal object keeps its attributes in a dict, which needs memory. With __slots__ you list the attributes in advance, and Python stores them without this dict. The object is smaller, but you cannot add other attributes later. It is useful when you have very many objects.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Point:
+    __slots__ = (<span class="s">&quot;x&quot;</span>, <span class="s">&quot;y&quot;</span>)
+    <b class="k">def</b> __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+p = Point(1, 2)
+<b class="k">try</b>:
+    p.z = 3
+<b class="k">except</b> AttributeError:
+    print(<span class="s">&quot;no place for z&quot;</span>)   <span class="c"># no place for z</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If the parent class has no __slots__, the objects still have a __dict__ and you save almost nothing.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>No dict in each object</li><li>Less memory</li><li>No new attributes later</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-metaclass">Previous</a><a class="btn btn-main btn-next" href="#py-protocol">Next</a></div>
+</article>
+<article class="q" id="py-protocol">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is duck typing? What is the difference between an ABC and a Protocol?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 55 of 57</span><a class="src" href="https://docs.python.org/3/library/typing.html#typing.Protocol" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-protocol"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A Protocol needs no parent class.</li><li>Protocol is duck typing with type hints.</li><li>An ABC stops you when the program runs.</li><li>With a Protocol, also foreign classes fit.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Duck typing means: only the methods of an object matter, not its class. An ABC is a parent class with methods that every child must write; without them you cannot make an object. A Protocol only describes the methods. A class fits it without inheritance, and the type checker checks it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> typing <b class="k">import</b> Protocol
+
+<b class="k">class</b> CanSend(Protocol):
+    <b class="k">def</b> send(self, text: str) -&gt; str: ...
+
+<b class="k">class</b> Sms:                       <span class="c"># no parent class</span>
+    <b class="k">def</b> send(self, text: str) -&gt; str:
+        <b class="k">return</b> <span class="s">f&quot;sms: {text}&quot;</span>
+
+<b class="k">def</b> notify(channel: CanSend) -&gt; str:
+    <b class="k">return</b> channel.send(<span class="s">&quot;hi&quot;</span>)
+
+print(notify(Sms()))             <span class="c"># sms: hi</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">isinstance() works with a Protocol only with @runtime_checkable, and then it checks only that the method names exist.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Duck typing: only the methods matter</li><li>ABC: a parent class with required methods</li><li>Protocol: no inheritance needed</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-slots">Previous</a><a class="btn btn-main btn-next" href="#py-mock">Next</a></div>
+</article>
+<article class="q" id="py-mock">
+<h2 class="q-title" tabindex="-1" style="outline:0">You mock a function, but the test still calls the real one. Why?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 56 of 57</span><a class="src" href="https://docs.python.org/3/library/unittest.mock.html#where-to-patch" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-mock"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The import makes a second name in shop.py.</li><li>You replaced the name in rates. shop still has the real one.</li><li>Replace the name in the module that uses it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Because the wrong name was replaced. &quot;from rates import get_rate&quot; makes a second name in my module. patch must replace the name where it is used, not where it is defined: so patch(&quot;shop.get_rate&quot;), not patch(&quot;rates.get_rate&quot;).</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> unittest.mock <b class="k">import</b> Mock, patch
+
+send = Mock(return_value=<span class="s">&quot;ok&quot;</span>)
+print(send(<span class="s">&quot;hi&quot;</span>))                  <span class="c"># ok</span>
+send.assert_called_once_with(<span class="s">&quot;hi&quot;</span>)
+
+<span class="c"># in a real test:</span>
+<span class="c"># with patch(&quot;shop.get_rate&quot;, return_value=2) as fake:</span>
+<span class="c">#     assert shop.price(5) == 10</span>
+<span class="c">#     fake.assert_called_once()</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Too many mocks test only the mocks. Mock what is outside your program: network, time, payment. Use autospec=True to catch wrong arguments.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The import makes a second name</li><li>Patch where it is used</li><li>Not where it is defined</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-protocol">Previous</a><a class="btn btn-main btn-next" href="#py-slow-program">Next</a></div>
+</article>
+<article class="q" id="py-slow-program">
+<h2 class="q-title" tabindex="-1" style="outline:0">A Python program is too slow. What do you do?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 57 of 57</span><a class="src" href="https://docs.python.org/3/library/profile.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="py-slow-program"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Do not guess. A profiler shows where the time goes.</li><li>Most of the time is often in one place.</li><li>Change only this place: algorithm first, then cache.</li><li>Measure, find, fix, measure again. Stop when fast enough.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I measure with a profiler; I do not guess. Usually one place needs most of the time. Then I fix this place: a better data structure, fewer database queries, a cache, or a library such as NumPy. Then I measure again.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># which function needs the time?</span>
+python3 -m cProfile -s cumtime app.py
+
+<span class="c"># which of two lines is faster?</span>
+python3 -m timeit -s <span class="s">&quot;a = list(range(9999))&quot;</span> <span class="s">&quot;9998 in a&quot;</span>
+python3 -m timeit -s <span class="s">&quot;a = set(range(9999))&quot;</span> <span class="s">&quot;9998 in a&quot;</span>
+
+<span class="c"># Python 3.15: watch a program that is already running</span>
+python3 -m profiling.sampling attach 1234</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">More threads do not help heavy calculation in the normal build, because of the GIL. Use processes, NumPy or a queue with workers.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Measure first with a profiler</li><li>Fix the one slow place</li><li>Better data structure, cache, fewer queries</li><li>Measure again</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#py-mock">Previous</a></div>
+</article>
+</div>
+</div>
+</main>
+<footer class="foot"><p id="save-note">Your progress stays in this browser. Nothing is sent anywhere.</p><p class="maker"><span>Made by Nitesh Karki</span> <a href="https://nitesh-karki.com.np/" rel="noopener noreferrer" target="_blank">nitesh-karki.com.np<span class="sr"> (my website, opens a new tab)</span></a> <a href="https://github.com/Nitesh511" rel="noopener noreferrer" target="_blank">GitHub<span class="sr"> (opens a new tab)</span></a></p></footer>
+<script>window.SITE={"topic":"python","name":"Python","pics":{"py-how-it-runs":{"kind":"flow","boxes":[["app.py","the text you write"],["Bytecode","small instructions"],["Interpreter","runs them one by one"],["Result"]],"steps":[{"at":0,"say":"You write normal text in a .py file."},{"at":1,"say":"Python compiles it to bytecode. This happens by itself."},{"at":2,"say":"The interpreter runs the bytecode."},{"at":3,"tone":"good","say":"So: first compiled to bytecode, then interpreted."}]},"py-types":{"kind":"tree","tree":"Value(Cannot change(int,str,tuple),Can change(list,dict))","steps":[{"now":["Value"],"say":"Every value in Python has a type."},{"off":["int","str","tuple"],"now":["Cannot change"],"tag":{"int":"42","str":"\"hi\"","tuple":"(1, 2)"},"say":"Numbers, text and tuples are immutable: they cannot change."},{"good":["Can change","list","dict"],"tag":{"list":"[1, 2]","dict":"{\"a\": 1}"},"say":"Lists and dicts are mutable. Sets too."},{"good":["Can change","list","dict"],"bad":["Cannot change","int","str","tuple"],"tag":{"int":"42","str":"\"hi\"","tuple":"(1, 2)","list":"[1, 2]","dict":"{\"a\": 1}"},"say":"Green can change in place. Red cannot."}]},"py-mutable":{"kind":"lanes","lanes":["Names","Objects in memory"],"code":"a = \"hi\"\nb = a\nb += \"!\"\n\nx = [1]\ny = x\ny.append(2)","steps":[{"line":1,"put":[["a → text 1"],["text 1: \"hi\""]],"say":"A name points to an object. It is not a box."},{"line":2,"put":[["a → text 1","b → text 1"],["text 1: \"hi\""]],"say":"Two names, one string."},{"line":3,"put":[["a → text 1","+b → text 2"],["text 1: \"hi\"","+text 2: \"hi!\""]],"say":"A string cannot change, so Python makes a new one for b."},{"line":[5,6],"put":[["a → text 1","b → text 2","x → list 1","y → list 1"],["text 1: \"hi\"","text 2: \"hi!\"","list 1: [1]"]],"say":"Now two names for one list."},{"line":7,"put":[["a → text 1","+b → text 2","x → list 1","y → list 1"],["text 1: \"hi\"","+new: text 2: \"hi!\"","+same list 1: [1, 2]"]],"say":"Text: a new object. List: the same object, so x changes too."}],"lines":["a = \u003cspan class=\"s\">&quot;hi&quot;\u003c/span>","b = a","b += \u003cspan class=\"s\">&quot;!&quot;\u003c/span>","","x = [1]","y = x","y.append(2)"]},"py-is-vs-equals":{"kind":"lanes","lanes":["Names","Objects in memory","Answer"],"code":"a = [1, 2]\nb = [1, 2]\nc = a\n\na == b\na is b\na is c","steps":[{"line":[1,2],"put":[["a → list 1","b → list 2"],["list 1: [1, 2]","list 2: [1, 2]"],[]],"say":"Two lists with equal values, at two places in memory."},{"line":3,"put":[["a → list 1","b → list 2","c → list 1"],["list 1: [1, 2]","list 2: [1, 2]"],[]],"say":"c is a second name for list 1."},{"line":5,"put":[["a → list 1","b → list 2","c → list 1"],["list 1: [1, 2]","list 2: [1, 2]"],["+a == b: True"]],"say":"== compares the values. They are equal."},{"line":6,"put":[["a → list 1","b → list 2","c → list 1"],["list 1: [1, 2]","list 2: [1, 2]"],["+a == b: True","!a is b: False"]],"say":"\"is\" compares the place. List 1 is not list 2."},{"line":7,"put":[["a → list 1","b → list 2","c → list 1"],["list 1: [1, 2]","list 2: [1, 2]"],["+a == b: True","!a is b: False","+a is c: True"]],"say":"== means equal value. \"is\" means the same object."}],"lines":["a = [1, 2]","b = [1, 2]","c = a","","a == b","a \u003cb class=\"k\">is\u003c/b> b","a \u003cb class=\"k\">is\u003c/b> c"]},"py-collections":{"kind":"compare","heads":["list","tuple","set","dict"],"rows":[["Looks like","[1, 2]","(1, 2)","{1, 2}","{\"a\": 1}"],["Keeps the order","yes","yes","no","yes"],["Can change","yes","no","yes","yes"],["Same thing two times","yes","yes","no","values only"],["Finding is fast","no","no","yes","yes, by key"]],"say":["The brackets show which one it is.","Only a set has no order.","Only a tuple cannot change.","A set removes copies. A dict has each key once.","Need fast search? Use a set or a dict."]},"py-methods":{"kind":"lanes","lanes":["You write","You get"],"code":"a = [1, 2]\nd = {\"x\": 1}","steps":[{"line":1,"put":[["a.append(3)"],["+a is [1, 2, 3]"]],"say":"append adds one item at the end."},{"line":1,"put":[["a.append(3)","a.extend([4, 5])"],["+a is [1, 2, 3]","+a is [1, 2, 3, 4, 5]"]],"say":"extend adds each item of another list."},{"line":1,"put":[["a.append(3)","a.extend([4, 5])","a.pop()"],["+a is [1, 2, 3]","+a is [1, 2, 3, 4, 5]","+gives 5, removes it"]],"say":"pop takes the last item out and gives it to you."},{"line":2,"put":[["a.append(3)","a.extend([4, 5])","a.pop()","d.get(\"y\", 0)"],["+a is [1, 2, 3]","+a is [1, 2, 3, 4, 5]","+gives 5, removes it","+gives 0, no error"]],"say":"get reads a key. If it is missing, you get your default."},{"line":2,"put":[["a.append(3)","a.extend([4, 5])","a.pop()","d.get(\"y\", 0)","d[\"y\"]"],["+a is [1, 2, 3]","+a is [1, 2, 3, 4, 5]","+gives 5, removes it","+gives 0, no error","!KeyError"]],"say":"List: append, extend, pop. Dict: get is safe, d[\"y\"] is not."}],"lines":["a = [1, 2]","d = {\u003cspan class=\"s\">&quot;x&quot;\u003c/span>: 1}"]},"py-slicing":{"kind":"lanes","lanes":["You write","It takes","You get"],"code":"s = \"python\"\n#    012345","steps":[{"line":[1,2],"put":[["s[0]"],["place 0"],["\"p\""]],"say":"Counting starts at 0."},{"line":[1,2],"put":[["s[0]","s[1:4]"],["place 0","1, 2, 3 but not 4"],["\"p\"","+\"yth\""]],"say":"The stop place is not included."},{"line":[1,2],"put":[["s[0]","s[1:4]","s[-2:]"],["place 0","1, 2, 3 but not 4","the last two"],["\"p\"","+\"yth\"","\"on\""]],"say":"A negative number counts from the end."},{"line":[1,2],"put":[["s[0]","s[1:4]","s[-2:]","s[::-1]"],["place 0","1, 2, 3 but not 4","the last two","all, backwards"],["\"p\"","+\"yth\"","\"on\"","+\"nohtyp\""]],"say":"Start, stop (not included), step. Step -1 goes backwards."}],"lines":["s = \u003cspan class=\"s\">&quot;python&quot;\u003c/span>","\u003cspan class=\"c\">#    012345\u003c/span>"]},"py-args-kwargs":{"kind":"lanes","lanes":["The call","a","args","kwargs"],"code":"def order(a, *args, **kwargs):\n    ...\n\norder(1, 2, 3, tip=5)","steps":[{"line":4,"put":[["1","2","3","tip=5"],[],[],[]],"say":"You call the function with four arguments."},{"line":1,"put":[["2","3","tip=5"],["1"],[],[]],"say":"The first one goes to the normal parameter a."},{"line":1,"put":[["tip=5"],["1"],["2","3"],[]],"say":"More values without a name go into args."},{"line":1,"put":[[],["1"],["2","3"],["tip=5"]],"say":"Values with a name go into kwargs."},{"line":2,"put":[["order(1, 2, 3, tip=5)"],["+a = 1"],["+args = (2, 3)"],["+kwargs = {\"tip\": 5}"]],"say":"args is a tuple. kwargs is a dict."}],"lines":["\u003cb class=\"k\">def\u003c/b> order(a, *args, **kwargs):","    ...","","order(1, 2, 3, tip=5)"]},"py-comprehension":{"kind":"lanes","lanes":["nums","if n % 2 == 0","New list"],"code":"[n * n for n in nums if n % 2 == 0]","steps":[{"line":1,"put":[["1","2","3","4"],[],[]],"say":"The loop takes one number after the other."},{"line":1,"put":[["2","3","4"],["!1: no"],[]],"say":"1 is odd. It is left out."},{"line":1,"put":[["3","4"],["!1: no","+2: yes"],["+2 * 2 = 4"]],"say":"2 is even. Its square goes into the new list."},{"line":1,"put":[["4"],["!1: no","+2: yes","!3: no"],["+2 * 2 = 4"]],"say":"3 is left out."},{"line":1,"put":[["1, 2, 3, 4"],["!1: no","+2: yes","!3: no","+4: yes"],["+2 * 2 = 4","+4 * 4 = 16"]],"say":"Loop, test, make. The result is [4, 16]."}],"lines":["[n * n \u003cb class=\"k\">for\u003c/b> n \u003cb class=\"k\">in\u003c/b> nums \u003cb class=\"k\">if\u003c/b> n % 2 == 0]"]},"py-lambda":{"kind":"lanes","lanes":["You write","What you get"],"code":"names = [\"ram\", \"sita\"]\nages = [25, 31]\nlong = lambda n: len(n) > 3","steps":[{"line":3,"put":[["long(\"sita\")"],["+True"]],"say":"A lambda is a small function in one line."},{"line":1,"put":[["long(\"sita\")","map(str.upper, names)"],["+True","+\"RAM\", \"SITA\""]],"say":"map: do the same with every item."},{"line":[1,3],"put":[["long(\"sita\")","map(str.upper, names)","filter(long, names)"],["+True","+\"RAM\", \"SITA\"","+only \"sita\""]],"say":"filter: keep only what passes the test."},{"line":1,"put":[["long(\"sita\")","map(str.upper, names)","filter(long, names)","enumerate(names)"],["+True","+\"RAM\", \"SITA\"","+only \"sita\"","+0 \"ram\", 1 \"sita\""]],"say":"enumerate: the position and the item."},{"line":[1,2],"put":[["long(\"sita\")","map(str.upper, names)","filter(long, names)","enumerate(names)","zip(names, ages)"],["+True","+\"RAM\", \"SITA\"","+only \"sita\"","+0 \"ram\", 1 \"sita\"","+\"ram\" 25, \"sita\" 31"]],"say":"map changes, filter keeps, enumerate counts, zip makes pairs."}],"lines":["names = [\u003cspan class=\"s\">&quot;ram&quot;\u003c/span>, \u003cspan class=\"s\">&quot;sita&quot;\u003c/span>]","ages = [25, 31]","long = \u003cb class=\"k\">lambda\u003c/b> n: len(n) &gt; 3"]},"py-exceptions":{"kind":"compare","heads":["No error","With an error"],"rows":[["try","runs to the end","stops at the error"],["except","no","yes"],["else","yes","no"],["finally","yes","yes"]],"say":["Put as little code as possible in try.","except runs only for an error of its type.","else runs only when nothing went wrong.","finally runs every time."]},"py-file-count":{"kind":"lanes","lanes":["names.txt","count (dict)","out.txt"],"code":"count = {}\nwith open(\"names.txt\",\n          encoding=\"utf-8\") as f:\n    for line in f:\n        name = line.strip()\n        count[name] = count.get(name, 0) + 1\n\nwith open(\"out.txt\", \"w\",\n          encoding=\"utf-8\") as f:\n    for name, n in count.items():\n        f.write(f\"{name} {n}\\n\")","steps":[{"line":[1,2,3],"put":[["line 1: ram","line 2: sita","line 3: ram"],["empty"],[]],"say":"Open the file. with closes it at the end."},{"line":[4,5,6],"put":[["line 1: ram","line 2: sita","line 3: ram"],["ram: 1"],[]],"say":"Line 1: ram is new. get gives 0, plus 1 is 1."},{"line":[4,5,6],"put":[["line 1: ram","line 2: sita","line 3: ram"],["ram: 1","sita: 1"],[]],"say":"Line 2: sita is new too."},{"line":[4,5,6],"put":[["line 1: ram","line 2: sita","line 3: ram"],["+ram: 2","sita: 1"],[]],"say":"Line 3: ram again. get gives 1, plus 1 is 2."},{"line":[8,9,10,11],"put":[["line 1: ram","line 2: sita","line 3: ram"],["+ram: 2","+sita: 1"],["+ram 2","+sita 1"]],"say":"Read line by line, count in the dict, write the result."}],"lines":["count = {}","\u003cb class=\"k\">with\u003c/b> open(\u003cspan class=\"s\">&quot;names.txt&quot;\u003c/span>,","          encoding=\u003cspan class=\"s\">&quot;utf-8&quot;\u003c/span>) \u003cb class=\"k\">as\u003c/b> f:","    \u003cb class=\"k\">for\u003c/b> line \u003cb class=\"k\">in\u003c/b> f:","        name = line.strip()","        count[name] = count.get(name, 0) + 1","","\u003cb class=\"k\">with\u003c/b> open(\u003cspan class=\"s\">&quot;out.txt&quot;\u003c/span>, \u003cspan class=\"s\">&quot;w&quot;\u003c/span>,","          encoding=\u003cspan class=\"s\">&quot;utf-8&quot;\u003c/span>) \u003cb class=\"k\">as\u003c/b> f:","    \u003cb class=\"k\">for\u003c/b> name, n \u003cb class=\"k\">in\u003c/b> count.items():","        f.write(\u003cspan class=\"s\">f&quot;{name} {n}\\n&quot;\u003c/span>)"]},"py-main":{"kind":"compare","heads":["python shop.py","import shop"],"rows":[["__name__ is","\"__main__\"","\"shop\""],["Functions are created","yes","yes"],["The if block runs","yes","no"]],"say":["The value depends on how the file is started.","The file runs from top to bottom both times.","The block runs only when you start the file yourself."]},"py-class-object":{"kind":"tree","tree":"class Dog(rex,bella)","steps":[{"now":["class Dog"],"say":"The class is the plan. There is no dog yet."},{"good":["rex"],"tag":{"rex":"name = \"Rex\""},"say":"Dog(\"Rex\") makes an object. __init__ stores the name."},{"good":["rex","bella"],"tag":{"rex":"name = \"Rex\"","bella":"name = \"Bella\""},"say":"Each object has its own values."},{"good":["rex","bella"],"now":["class Dog"],"tag":{"class Dog":"legs = 4, bark()","rex":"name = \"Rex\"","bella":"name = \"Bella\""},"say":"Methods and class values live once, in the class."},{"now":["class Dog"],"good":["rex"],"tag":{"class Dog":"legs = 4, bark()","rex":"self in rex.bark()","bella":"name = \"Bella\""},"say":"In rex.bark(), self is rex."}]},"py-inheritance":{"kind":"tree","tree":"Animal(Dog(Puppy),Cat)","steps":[{"now":["Animal"],"tag":{"Animal":"eat(), speak()"},"say":"The parent has two methods."},{"now":["Dog","Cat"],"tag":{"Animal":"eat(), speak()","Dog":"its own speak()"},"say":"Children get both. Dog writes its own speak()."},{"now":["Puppy"],"tag":{"Animal":"eat(), speak()","Dog":"its own speak()","Puppy":"speak()?"},"say":"puppy.speak(): Python looks in Puppy first. Not there."},{"good":["Dog"],"now":["Puppy"],"off":["Animal","Cat"],"tag":{"Dog":"speak() found"},"say":"Then one level up. Dog has it, so the search stops."},{"good":["Dog","Animal"],"now":["Puppy"],"tag":{"Puppy":"nothing of its own","Dog":"gives speak()","Animal":"gives eat()"},"say":"Python goes up and uses the nearest method."}]},"py-private":{"kind":"lanes","lanes":["In class Account","Real name","From outside"],"steps":[{"put":[["self.name"],["name"],["+free to use"]],"say":"No underscore: public."},{"put":[["self.name","self._tries"],["name","_tries"],["+free to use","works, but please not"]],"say":"One underscore: a polite sign. Nothing is blocked."},{"put":[["self.name","self._tries","self.__pin"],["name","_tries","_Account__pin"],["+free to use","works, but please not","!acc.__pin: error"]],"say":"Two underscores: Python changes the name."}]},"py-sort":{"kind":"lanes","lanes":["Names","Lists in memory"],"code":"a = [3, 1, 2]\nb = sorted(a)\nc = a.sort()","steps":[{"line":1,"put":[["a → list 1"],["list 1: [3, 1, 2]"]],"say":"One list, not sorted."},{"line":2,"put":[["a → list 1","+b → list 2"],["list 1: [3, 1, 2]","+list 2: [1, 2, 3]"]],"say":"sorted() makes a new list. The old one stays the same."},{"line":3,"put":[["a → list 1","+b → list 2","!c → None"],["list 1: now [1, 2, 3]","+list 2: [1, 2, 3]"]],"say":"sort() changes list 1 itself and gives back None."}],"lines":["a = [3, 1, 2]","b = sorted(a)","c = a.sort()"]},"py-venv":{"kind":"nest","tree":"Your computer(Project A(.venv of A(fastapi 0.168)),Project B(.venv of B(fastapi 0.95)))","steps":[{"now":["Your computer"],"say":"One computer, two projects."},{"now":["Project A","Project B"],"bad":["fastapi 0.168","fastapi 0.95"],"say":"They need different versions of the same package."},{"good":[".venv of A",".venv of B"],"say":"So each project gets its own .venv folder."},{"good":[".venv of A","fastapi 0.168",".venv of B","fastapi 0.95"],"say":"Each project has its own packages. No conflict."}]},"py-type-hints":{"kind":"lanes","lanes":["Your code","Type checker","python3"],"code":"def double(n: int) -> int:\n    return n * 2\n\ndouble(\"ab\")","steps":[{"line":1,"put":[["n should be an int"],[],[]],"say":"The hint says: n is a whole number."},{"line":4,"put":[["n should be an int","\"ab\" is a str"],[],[]],"say":"But you pass text."},{"line":4,"put":[["n should be an int","\"ab\" is a str"],["!error: str, not int"],[]],"say":"The type checker finds it before you run the code."},{"line":2,"put":[["n should be an int","\"ab\" is a str"],["!error: str, not int"],["+runs, gives \"abab\""]],"say":"Python itself does not check. It just runs."}],"lines":["\u003cb class=\"k\">def\u003c/b> double(n: int) -&gt; int:","    \u003cb class=\"k\">return\u003c/b> n * 2","","double(\u003cspan class=\"s\">&quot;ab&quot;\u003c/span>)"]},"py-pass-by":{"kind":"lanes","lanes":["Outside","Inside the function","Objects in memory"],"code":"def f(x):\n    x.append(3)\n    x = [9]\n\nnums = [1, 2]\nf(nums)\nprint(nums)","steps":[{"line":5,"put":[["nums → list 1"],[],["list 1: [1, 2]"]],"say":"nums points to a list."},{"line":[6,1],"put":[["nums → list 1"],["x → list 1"],["list 1: [1, 2]"]],"say":"In the call, x becomes a second name for the same list."},{"line":2,"put":[["nums → list 1"],["x → list 1"],["+list 1: [1, 2, 3]"]],"say":"append changes the list. Outside sees it."},{"line":3,"put":[["nums → list 1"],["x → list 2"],["+list 1: [1, 2, 3]","list 2: [9]"]],"say":"x = [9] only moves the name x."},{"line":7,"put":[["+nums is [1, 2, 3]"],["+append: seen outside","!x = [9]: not seen"],["+list 1: [1, 2, 3]"]],"say":"Change the object: outside sees it. Move the name: outside does not."}],"lines":["\u003cb class=\"k\">def\u003c/b> f(x):","    x.append(3)","    x = [9]","","nums = [1, 2]","f(nums)","print(nums)"]},"py-copy":{"kind":"lanes","lanes":["Names","Outer lists","Inner lists"],"code":"import copy\na = [1, [2]]\nb = a\nc = a.copy()\nd = copy.deepcopy(a)\na[1].append(3)","steps":[{"line":2,"put":[["a → A"],["A = [1, x]"],["x = [2]"]],"say":"List A has another list, x, inside."},{"line":3,"put":[["a → A","b → A"],["A = [1, x]"],["x = [2]"]],"say":"b = a: no copy, only a second name."},{"line":4,"put":[["a → A","b → A","c → B"],["A = [1, x]","B = [1, x]"],["x = [2]"]],"say":"Shallow copy: a new outer list B, but the same x inside."},{"line":5,"put":[["a → A","b → A","c → B","+d → C"],["A = [1, x]","B = [1, x]","+C = [1, y]"],["x = [2]","+y = [2]"]],"say":"Deep copy: the inner list is new too."},{"line":6,"put":[["a → A","!b → A: changed","!c → B: changed","+d → C: safe"],["A = [1, x]","!B = [1, x]","+C = [1, y]"],["!x = [2, 3]","+y = [2]"]],"say":"b and c see the change in a. Only the deep copy is safe."}],"lines":["\u003cb class=\"k\">import\u003c/b> copy","a = [1, [2]]","b = a","c = a.copy()","d = copy.deepcopy(a)","a[1].append(3)"]},"py-default-argument":{"kind":"lanes","lanes":["Call","The one default list","Returns"],"code":"def add(x, items=[]):\n    items.append(x)\n    return items\n\nadd(\"a\")\nadd(\"b\")","steps":[{"line":1,"put":[[],["items: []"],[]],"say":"The def line runs once. It makes one list."},{"line":5,"put":[["add(\"a\")"],["items: [\"a\"]"],["+[\"a\"]"]],"say":"The first call looks right."},{"line":6,"put":[["add(\"a\")","add(\"b\")"],["!items: [\"a\", \"b\"]"],["+[\"a\"]","![\"a\", \"b\"]"]],"say":"The second call uses the same list. \"a\" is still there."}],"lines":["\u003cb class=\"k\">def\u003c/b> add(x, items=[]):","    items.append(x)","    \u003cb class=\"k\">return\u003c/b> items","","add(\u003cspan class=\"s\">&quot;a&quot;\u003c/span>)","add(\u003cspan class=\"s\">&quot;b&quot;\u003c/span>)"]},"py-scope":{"kind":"nest","tree":"4 Built-in(3 Global(2 Enclosing(1 Local)))","steps":[{"now":["1 Local"],"say":"L: first in the function that is running."},{"now":["2 Enclosing"],"off":["1 Local"],"say":"E: then in the function around it."},{"now":["3 Global"],"off":["1 Local","2 Enclosing"],"say":"G: then at the top level of the file."},{"now":["4 Built-in"],"off":["1 Local","2 Enclosing","3 Global"],"say":"B: last, names of Python such as len and print."},{"good":["1 Local","2 Enclosing","3 Global","4 Built-in"],"say":"From the inside out: L, E, G, B. The first match wins."}]},"py-closure":{"kind":"lanes","lanes":["Functions","Variable that is kept","Result"],"code":"def counter():\n    n = 0\n    def add():\n        nonlocal n\n        n += 1\n        return n\n    return add\n\nc = counter()\nc()\nc()","steps":[{"line":[1,2],"put":[["counter() runs"],["n = 0"],[]],"say":"counter() starts and makes n."},{"line":[3,7],"put":[["counter() finished","+c = add"],["+n = 0, still here"],[]],"say":"counter() is finished, but add still needs n. So n stays."},{"line":10,"put":[["counter() finished","+c = add"],["+n = 1"],["+c() gives 1"]],"say":"The call changes the kept n."},{"line":11,"put":[["counter() finished","+c = add"],["+n = 2"],["+c() gives 1","+c() now gives 2"]],"say":"The function remembers n between calls. That is a closure."}],"lines":["\u003cb class=\"k\">def\u003c/b> counter():","    n = 0","    \u003cb class=\"k\">def\u003c/b> add():","        \u003cb class=\"k\">nonlocal\u003c/b> n","        n += 1","        \u003cb class=\"k\">return\u003c/b> n","    \u003cb class=\"k\">return\u003c/b> add","","c = counter()","c()","c()"]},"py-decorator":{"kind":"lanes","lanes":["The name","Functions","Output"],"code":"def log(fn):\n    def wrapper():\n        print(\"before\")\n        fn()\n        print(\"after\")\n    return wrapper\n\n@log\ndef hello():\n    print(\"hi\")\n\nhello()","steps":[{"line":[9,10],"put":[["hello → original"],["original"],[]],"say":"First Python makes the normal function."},{"line":8,"put":[["+hello → wrapper"],["original","+wrapper around it"],[]],"say":"@log puts a wrapper around it. The name now points to the wrapper."},{"line":[12,3],"put":[["+hello → wrapper"],["original","+wrapper around it"],["before"]],"say":"hello() starts the wrapper."},{"line":[4,10],"put":[["+hello → wrapper"],["original","+wrapper around it"],["before","hi"]],"say":"The wrapper calls the original."},{"line":5,"put":[["+hello → wrapper"],["original","+wrapper around it"],["before","hi","after"]],"say":"The original did not change. The wrapper works around it."}],"lines":["\u003cb class=\"k\">def\u003c/b> log(fn):","    \u003cb class=\"k\">def\u003c/b> wrapper():","        print(\u003cspan class=\"s\">&quot;before&quot;\u003c/span>)","        fn()","        print(\u003cspan class=\"s\">&quot;after&quot;\u003c/span>)","    \u003cb class=\"k\">return\u003c/b> wrapper","","@log","\u003cb class=\"k\">def\u003c/b> hello():","    print(\u003cspan class=\"s\">&quot;hi&quot;\u003c/span>)","","hello()"]},"py-iterator":{"kind":"lanes","lanes":["Iterable","Iterator","You get"],"code":"nums = [10, 20]\nit = iter(nums)\nnext(it)\nnext(it)\nnext(it)","steps":[{"line":1,"put":[["nums: [10, 20]"],[],[]],"say":"A list is iterable: you can loop over it."},{"line":2,"put":[["nums: [10, 20]"],["it: at place 0"],[]],"say":"iter() makes an iterator. It remembers the place."},{"line":3,"put":[["nums: [10, 20]"],["it: at place 1"],["+10"]],"say":"next() gives one item and moves forward."},{"line":4,"put":[["nums: [10, 20]"],["it: at the end"],["+10","+20"]],"say":"Again next()."},{"line":5,"put":[["+nums: can start again"],["!it: used up"],["+10","+20","!StopIteration"]],"say":"The iterator is used up. The list can give a new one."}],"lines":["nums = [10, 20]","it = iter(nums)","next(it)","next(it)","next(it)"]},"py-generator":{"kind":"lanes","lanes":["Generator","You get","Memory"],"code":"def count(n):\n    for i in range(n):\n        yield i\n\ng = count(1_000_000)\nnext(g)\nnext(g)","steps":[{"line":5,"put":[["created, not started"],[],["+200 bytes"]],"say":"The call runs no code yet. It only gives a generator."},{"line":[6,3],"put":[["paused at yield, i=0"],["0"],["+200 bytes"]],"say":"next() runs the code to yield. Then it pauses."},{"line":[7,3],"put":[["paused at yield, i=1"],["0","1"],["+200 bytes"]],"say":"It continues from the same place and pauses again."},{"line":5,"put":[["one value at a time"],["0","1","and so on"],["+generator: 200 bytes","!list: 8,000,000 bytes"]],"say":"One value at a time, so almost no memory. A list keeps all."}],"lines":["\u003cb class=\"k\">def\u003c/b> count(n):","    \u003cb class=\"k\">for\u003c/b> i \u003cb class=\"k\">in\u003c/b> range(n):","        \u003cb class=\"k\">yield\u003c/b> i","","g = count(1_000_000)","next(g)","next(g)"]},"py-big-file":{"kind":"lanes","lanes":["File on disk: 10 GB","Memory","Result"],"code":"text = f.read()        # bad\n\nfor line in f:         # good\n    if \"ERROR\" in line:\n        errors += 1","steps":[{"line":1,"put":[["line 1: ok","line 2: ERROR","line 3: ok"],["!all 10 GB"],["!the program crashes"]],"say":"read() takes the whole file at once."},{"line":3,"put":[["line 2: ERROR","line 3: ok"],["line 1: ok"],["errors = 0"]],"say":"A for loop takes one line."},{"line":[4,5],"put":[["line 3: ok"],["line 2: ERROR"],["errors = 1"]],"say":"The next line replaces it. The first line is gone."},{"line":3,"put":[["10 GB, all read"],["!read(): 10 GB","+for: 1 line"],["!read(): crash","+for: errors = 1"]],"say":"Only one line is in memory. The size of the file does not matter."}],"lines":["text = f.read()        \u003cspan class=\"c\"># bad\u003c/span>","","\u003cb class=\"k\">for\u003c/b> line \u003cb class=\"k\">in\u003c/b> f:         \u003cspan class=\"c\"># good\u003c/span>","    \u003cb class=\"k\">if\u003c/b> \u003cspan class=\"s\">&quot;ERROR&quot;\u003c/span> \u003cb class=\"k\">in\u003c/b> line:","        errors += 1"]},"py-with":{"kind":"time","end":10,"rows":[{"name":"with open(…)","bars":[[0,2,"open","now"],[2,5,"your code","now"],[5,6.8,"error","bad"],[6.8,9,"close","good"]]},{"name":"without with","bars":[[0,2,"open","now"],[2,5,"your code","now"],[5,6.8,"error","bad"],[6.8,10,"stays open","bad"]]}],"steps":[{"at":2,"say":"__enter__ opens the file."},{"at":5,"say":"Your code in the block runs."},{"at":6.8,"say":"Something goes wrong in the block."},{"at":10,"say":"with always closes the file. Without it, the file stays open."}]},"py-method-types":{"kind":"compare","heads":["instance method","class method","static method"],"rows":[["First argument","self","cls","nothing"],["Sees one object","yes","no","no"],["Sees the class","yes","yes","no"],["Good for","work with the object","making objects","small helpers"]],"say":["The first argument is the whole difference.","Only an instance method knows the object.","A static method knows nothing about the class.","Most methods are instance methods."]},"py-dunder":{"kind":"lanes","lanes":["You write","Python calls"],"steps":[{"put":[["print(cart)"],["+cart.__str__()"]],"say":"print needs text, so Python calls __str__."},{"put":[["print(cart)","len(cart)"],["+cart.__str__()","+cart.__len__()"]],"say":"len() calls __len__."},{"put":[["print(cart)","len(cart)","cart[0]"],["+cart.__str__()","+cart.__len__()","+cart.__getitem__(0)"]],"say":"Square brackets call __getitem__."},{"put":[["print(cart)","len(cart)","cart[0]","cart + other"],["+cart.__str__()","+cart.__len__()","+cart.__getitem__(0)","+cart.__add__(other)"]],"say":"Plus calls __add__."},{"put":[["print(cart)","len(cart)","cart[0]","cart + other","cart == other"],["+cart.__str__()","+cart.__len__()","+cart.__getitem__(0)","+cart.__add__(other)","+cart.__eq__(other)"]],"say":"Normal syntax on the left calls a dunder method on the right."}]},"py-property":{"kind":"lanes","lanes":["You write","Python runs","In the object"],"code":"class Temp:\n    def __init__(self, c):\n        self.c = c\n    @property\n    def f(self):\n        return self.c * 9 / 5 + 32\n\nt = Temp(100)\nt.f\nt.c = 0\nt.f","steps":[{"line":[8,3],"put":[["t = Temp(100)"],["__init__"],["c = 100"]],"say":"The object stores only c."},{"line":[9,5,6],"put":[["t.f"],["+the method f"],["c = 100","+f gives 212.0"]],"say":"t.f has no brackets, but it runs the method."},{"line":10,"put":[["t.c = 0"],["a normal set"],["c = 0"]],"say":"Now c changes."},{"line":[11,5,6],"put":[["t.f  (no brackets)"],["+the method f, again"],["c = 0","+f gives 32.0"]],"say":"Reads like a value, runs like a method. Always up to date."}],"lines":["\u003cb class=\"k\">class\u003c/b> Temp:","    \u003cb class=\"k\">def\u003c/b> __init__(self, c):","        self.c = c","    @property","    \u003cb class=\"k\">def\u003c/b> f(self):","        \u003cb class=\"k\">return\u003c/b> self.c * 9 / 5 + 32","","t = Temp(100)","t.f","t.c = 0","t.f"]},"py-dataclass":{"kind":"lanes","lanes":["You write","Python writes for you"],"code":"@dataclass\nclass User:\n    name: str\n    age: int = 0","steps":[{"line":[3,4],"put":[["name: str","age: int = 0"],[]],"say":"You write only the fields."},{"line":1,"put":[["name: str","age: int = 0"],["+__init__(name, age=0)"]],"say":"@dataclass writes __init__ for you."},{"line":1,"put":[["name: str","age: int = 0"],["+__init__(name, age=0)","+__repr__: nice print"]],"say":"And __repr__, so print shows the values."},{"line":1,"put":[["name: str","age: int = 0"],["+__init__(name, age=0)","+__repr__: nice print","+__eq__: compare values","!no type check"]],"say":"And __eq__. But it does not check the types."}],"lines":["@dataclass","\u003cb class=\"k\">class\u003c/b> User:","    name: str","    age: int = 0"]},"py-exception-tree":{"kind":"tree","tree":"BaseException(KeyboardInterrupt,Exception(ValueError,LookupError(KeyError,IndexError),Your own error))","steps":[{"now":["BaseException"],"say":"All exceptions are in one family tree."},{"good":["KeyError"],"say":"except KeyError catches only this one. Best when you know the error."},{"good":["LookupError","KeyError","IndexError"],"say":"A parent catches all of its children."},{"good":["Exception","ValueError","LookupError","KeyError","IndexError","Your own error"],"off":["BaseException","KeyboardInterrupt"],"say":"except Exception catches every normal error."},{"good":["Exception","ValueError","LookupError","KeyError","IndexError","Your own error"],"bad":["BaseException","KeyboardInterrupt"],"tag":{"KeyboardInterrupt":"Ctrl+C","BaseException":"bare except"},"say":"A bare except takes the red part too: Ctrl+C stops working."}]},"py-import":{"kind":"flow","boxes":[["import shop"],["Already loaded?","yes: go to the end. no: go on"],["Find the file","looks in sys.path"],["Run it once","top to bottom"],["shop is ready","saved in sys.modules"]],"steps":[{"at":0,"say":"You import a module."},{"at":1,"tone":"wait","say":"First import: it is not loaded yet."},{"at":[2,3],"say":"Python finds the file and runs all of it, one time."},{"at":4,"tone":"good","say":"The module is saved and the name is ready."},{"at":[0,1,4],"tone":"good","say":"Second import: already loaded. The file does not run again."}]},"py-hashable":{"kind":"lanes","lanes":["Key","hash(key)","Place in the table"],"steps":[{"put":[["\"ram\""],[],["place 1: empty","place 2: empty","place 3: empty"]],"say":"You save a value under the key \"ram\"."},{"put":[["\"ram\""],["a number → place 3"],["place 1: empty","place 2: empty","+place 3: ram, 25"]],"say":"The hash number says: place 3."},{"put":[["\"ram\""],["+again → place 3"],["place 1: empty","place 2: empty","+place 3: ram, 25"]],"say":"Reading: same hash, same place. No search."},{"put":[["+\"ram\"","+(27, 85) tuple","![27, 85] list"],["+again → place 3","+a tuple has a hash","!TypeError: no hash"],["place 1: empty","place 2: empty","+place 3: ram, 25"]],"say":"Straight to the right place. A list can change, so no hash."}]},"py-big-o":{"kind":"compare","heads":["list","dict or set","deque"],"rows":[["Find a value: x in …","O(n) slow","O(1) fast","O(n) slow"],["Add at the end","O(1) fast","O(1) fast","O(1) fast"],["Add at the start","O(n) slow","no positions","O(1) fast"],["Read by position","O(1) fast","no positions","O(n) in the middle"]],"say":["Search a lot? Use a set or a dict.","The end is fast everywhere.","A queue? Use a deque.","Read by number? Use a list."]},"py-array":{"kind":"compare","heads":["list","array module","NumPy array"],"rows":[["Mixed types","yes","no","not normally"],["Part of Python","yes","yes","no, install it"],["Memory","most","little","little"],["a * 2 gives","the list twice","the array twice","each value doubled"],["Good for","everything","many plain numbers","fast calculation"]],"say":["A list takes anything.","NumPy is a package that you install.","One fixed type needs less memory.","Only NumPy calculates with every value.","Start with a list. Need fast maths? NumPy."]},"py-gil":{"kind":"time","end":10,"rows":[{"name":"GIL: thread 1","bars":[[0,2,"runs","now"],[2,4,"waits","wait"],[4,6,"runs","now"],[6,8,"waits","wait"]]},{"name":"GIL: thread 2","bars":[[0,2,"waits","wait"],[2,4,"runs","now"],[4,6,"waits","wait"],[6,8,"runs","now"]]},{"name":"No GIL: thread 1","bars":[[0,4,"calculates","good"]]},{"name":"No GIL: thread 2","bars":[[0,4,"calculates","good"]]}],"steps":[{"at":2,"say":"With the GIL, one thread runs and the other one waits."},{"at":4,"say":"They take turns with the lock."},{"at":8,"say":"Two jobs take as long as one after the other."},{"at":10,"say":"With the GIL, calculation in threads is not faster."}]},"py-threads-processes-async":{"kind":"time","end":8,"rows":[{"name":"Waiting, one by one","bars":[[0,2,"A","bad"],[2,4,"B","bad"],[4,6,"C","bad"],[6,8,"D","bad"]]},{"name":"Waiting, asyncio","bars":[[0,2,"A B C D","good"]]},{"name":"Waiting, threads","bars":[[0,2,"A B C D","good"]]},{"name":"Calculating, threads","bars":[[0,8,"A B C D share one GIL","bad"]]},{"name":"Calculating, processes","bars":[[0,2,"A B C D","good"]]}],"steps":[{"at":2,"say":"Four jobs that wait: asyncio and threads finish together."},{"at":5,"say":"One by one is slow. So is calculating in threads."},{"at":8,"say":"Waiting: asyncio or threads. Calculating: processes."}]},"py-asyncio":{"kind":"lanes","lanes":["Running (only one)","Waiting","Done"],"code":"async def job(name, s):\n    await asyncio.sleep(s)\n    print(name)\n\nasync def main():\n    async with asyncio.TaskGroup() as tg:\n        tg.create_task(job(\"A\", 2))\n        tg.create_task(job(\"B\", 1))\n\nasyncio.run(main())","steps":[{"line":[7,8],"put":[["main"],["A","B"],[]],"say":"main makes two tasks. They have not started yet."},{"line":2,"put":[["A"],["B","main"],[]],"say":"main waits, so the loop starts A."},{"line":2,"put":[["B"],["main","A, 2 seconds"],[]],"say":"A reaches await. The loop starts B at once."},{"line":2,"put":[[],["main","A, 2 seconds","B, 1 second"],[]],"say":"Both wait. The thread is free for other work."},{"line":3,"put":[[],["main","A, 2 seconds"],["+B after 1 second"]],"say":"B is ready first and finishes first."},{"line":3,"put":[["1 task at a time"],["the others, at await"],["+B after 1 second","+A after 2 seconds"]],"say":"One runs, the others wait. 2 seconds in total, not 3."}],"lines":["\u003cb class=\"k\">async\u003c/b> \u003cb class=\"k\">def\u003c/b> job(name, s):","    \u003cb class=\"k\">await\u003c/b> asyncio.sleep(s)","    print(name)","","\u003cb class=\"k\">async\u003c/b> \u003cb class=\"k\">def\u003c/b> main():","    \u003cb class=\"k\">async\u003c/b> \u003cb class=\"k\">with\u003c/b> asyncio.TaskGroup() \u003cb class=\"k\">as\u003c/b> tg:","        tg.create_task(job(\u003cspan class=\"s\">&quot;A&quot;\u003c/span>, 2))","        tg.create_task(job(\u003cspan class=\"s\">&quot;B&quot;\u003c/span>, 1))","","asyncio.run(main())"]},"py-async-together":{"kind":"time","end":7,"rows":[{"name":"await, then await","bars":[[0,3,"user","now"],[3,7,"orders","bad"]]},{"name":"TaskGroup","bars":[[0,3,"user","good"],[0,4,"orders","good"]]}],"marks":[[4,"Together: done","good"]],"steps":[{"at":3,"say":"Above, orders has not even started."},{"at":4,"say":"Together: finished after the slowest call."},{"at":7,"say":"One by one: 3 + 4 = 7. Together: only 4."}]},"py-pytest":{"kind":"lanes","lanes":["Fixture db","Test","Result"],"code":"@pytest.fixture\ndef db():\n    conn = connect()\n    yield conn\n    conn.close()\n\ndef test_add(db):\n    db.add(\"pen\")\n    assert db.count() == 1","steps":[{"line":7,"put":[[],["test_add needs db"],[]],"say":"The test has a parameter db. pytest looks for this fixture."},{"line":[3,4],"put":[["1. connect"],["test_add gets conn"],[]],"say":"The fixture runs up to yield and gives the connection."},{"line":[8,9],"put":[["1. connect"],["2. add, then assert"],["+passed"]],"say":"The test runs with the prepared database."},{"line":5,"put":[["1. connect","+3. close"],["2. add, then assert"],["+passed"]],"say":"Prepare, test, clean up. The cleaning always runs."}],"lines":["@pytest.fixture","\u003cb class=\"k\">def\u003c/b> db():","    conn = connect()","    \u003cb class=\"k\">yield\u003c/b> conn","    conn.close()","","\u003cb class=\"k\">def\u003c/b> test_add(db):","    db.add(\u003cspan class=\"s\">&quot;pen&quot;\u003c/span>)","    \u003cb class=\"k\">assert\u003c/b> db.count() == 1"]},"py-security":{"kind":"compare","heads":["Unsafe","Safe"],"rows":[["SQL","f-string","parameters"],["Data from outside","pickle, eval","json, Pydantic"],["Run a command","shell=True","a list of words"],["Token or code","random","secrets"],["Password","plain text, md5","Argon2 hash"],["Secret key","in the code","environment variable"]],"say":["With an f-string, user text can become a command.","pickle and eval can run any code.","A list keeps user text as plain text.","random can be guessed. secrets cannot.","A slow hash protects stolen passwords.","Everyone who sees the code sees the key."]},"py-whats-new":{"kind":"lanes","lanes":["3.13","3.14","3.15 (newest)"],"steps":[{"put":[["no GIL: only a test","better Python shell"],[],[]],"say":"3.13: the first test build without the GIL."},{"put":[["no GIL: only a test","better Python shell"],["+no GIL: official","+t\"Hi {name}\"","+lazy annotations"],[]],"say":"3.14: the build without the GIL is official, but still optional."},{"put":[["no GIL: only a test","better Python shell"],["+no GIL: official","+t\"Hi {name}\"","+lazy annotations"],["+lazy import json","+frozendict(a=1)","+[*x for x in lists]","+UTF-8 for all files"]],"say":"3.15: lazy imports, frozendict and UTF-8 by default."}]},"py-mro":{"kind":"lanes","lanes":["Order of the search","hi in this class?"],"code":"class A:       hi = \"from A\"\nclass B(A):    pass\nclass C(A):    hi = \"from C\"\nclass D(B, C): pass\n\nD().hi","steps":[{"line":4,"put":[["1. D"],["!D: no"]],"say":"Python starts in D itself. Nothing there."},{"line":2,"put":[["1. D","2. B"],["!D: no","!B: no"]],"say":"Then the left parent, B. Nothing there."},{"line":3,"put":[["1. D","2. B","3. C"],["!D: no","!B: no","+C: yes, \"from C\""]],"say":"Then C, not A: A waits until all its children were asked."},{"line":[3,6],"put":[["1. D","2. B","3. C","4. A"],["!D: no","!B: no","+C: yes, \"from C\"","A: not asked"]],"say":"Order: D, B, C, A. The first match wins: \"from C\"."}],"lines":["\u003cb class=\"k\">class\u003c/b> A:       hi = \u003cspan class=\"s\">&quot;from A&quot;\u003c/span>","\u003cb class=\"k\">class\u003c/b> B(A):    \u003cb class=\"k\">pass\u003c/b>","\u003cb class=\"k\">class\u003c/b> C(A):    hi = \u003cspan class=\"s\">&quot;from C&quot;\u003c/span>","\u003cb class=\"k\">class\u003c/b> D(B, C): \u003cb class=\"k\">pass\u003c/b>","","D().hi"]},"py-decorator-arguments":{"kind":"nest","tree":"retry(decorator(wrapper(your function)))","steps":[{"now":["retry"],"say":"1. retry(3) runs first. It takes the number."},{"now":["decorator"],"say":"2. The result is a decorator. It takes your function."},{"now":["wrapper"],"say":"3. The wrapper gets the name of your function."},{"good":["wrapper","your function"],"say":"At each call only the wrapper runs. It can call yours 3 times."},{"now":["retry","decorator"],"good":["wrapper","your function"],"say":"Three levels: the arguments, the function, the call."}]},"py-garbage-collection":{"kind":"lanes","lanes":["Names","Objects","Freed"],"code":"a = [1]\nb = a\ndel a\ndel b\n\nx = []\nx.append(x)\ndel x\ngc.collect()","steps":[{"line":[1,2],"put":[["a → list 1","b → list 1"],["list 1, count 2"],[]],"say":"Two names point to the list. Its count is 2."},{"line":3,"put":[["b → list 1"],["list 1, count 1"],[]],"say":"del removes one name, not the object."},{"line":4,"put":[[],[],["+list 1: count 0"]],"say":"Count 0: freed at once."},{"line":[6,7],"put":[["x → list 2"],["list 2, count 2"],["+list 1: count 0"]],"say":"This list contains itself. That counts too."},{"line":8,"put":[[],["!list 2, count 1"],["+list 1: count 0"]],"say":"No name is left, but the count is still 1. A cycle."},{"line":9,"put":[["a, b deleted","x deleted"],["list 1 had count 0","list 2 was a cycle"],["+list 1: at once","+list 2: by the gc"]],"say":"Count 0 is freed at once. The gc finds the cycles."}],"lines":["a = [1]","b = a","\u003cb class=\"k\">del\u003c/b> a","\u003cb class=\"k\">del\u003c/b> b","","x = []","x.append(x)","\u003cb class=\"k\">del\u003c/b> x","gc.collect()"]},"py-free-threaded":{"kind":"compare","heads":["Normal build","Free-threaded build"],"rows":[["Has the GIL","yes","no"],["Threads calculate together","no","yes"],["Speed of one thread","full","1 to 8% slower"],["Used by default","yes","no"],["Officially supported","yes","since 3.14"]],"say":["Two builds of the same Python.","Without the GIL, threads use all cores.","The price: one thread alone is a little slower.","You must choose it, for example python3.14t.","It was only a test in 3.13. Now it is supported."]},"py-race":{"kind":"lanes","lanes":["Thread 1","count","Thread 2"],"code":"count += 1     # read, add, write\n\nwith lock:\n    count += 1","steps":[{"line":1,"put":[["T1 reads 5"],["count is 5"],[]],"say":"Thread 1 reads 5."},{"line":1,"put":[["T1 reads 5"],["count is 5"],["T2 reads 5"]],"say":"Before it writes, thread 2 also reads 5."},{"line":1,"put":[["T1 reads 5","T1 writes 6"],["!count is 6"],["T2 reads 5","!T2 writes 6 too"]],"say":"Both write 6. It should be 7. One change is lost."},{"line":[3,4],"put":[["T1: 5 → 6"],["+lock: T1 is inside"],["T2 waits"]],"say":"With a lock, thread 2 waits outside."},{"line":[3,4],"put":[["!no lock: 5 → 6","+with lock: 5 → 6"],["!6: one is lost","+7: right"],["!also 5 → 6","+then 6 → 7"]],"say":"No lock: one change is lost. With a lock: one after the other."}],"lines":["count += 1     \u003cspan class=\"c\"># read, add, write\u003c/span>","","\u003cb class=\"k\">with\u003c/b> lock:","    count += 1"]},"py-async-error":{"kind":"time","end":9,"rows":[{"name":"TaskGroup: A","bars":[[0,3,"fails","bad"]]},{"name":"TaskGroup: B","bars":[[0,3,"works","now"],[3,4,"stop","good"]]},{"name":"gather: A","bars":[[0,3,"fails","bad"]]},{"name":"gather: B","bars":[[0,3,"works","now"],[3,9,"still runs, nobody waits","bad"]]}],"marks":[[3,"A fails","bad"]],"steps":[{"at":3,"say":"Task A fails in both cases."},{"at":4,"say":"The TaskGroup cancels B and waits until it has stopped."},{"at":9,"say":"TaskGroup stops the others. gather lets them run on."}]},"py-new":{"kind":"lanes","lanes":["Names","What runs","Objects in memory"],"code":"class Config:\n    one = None\n    def __new__(cls):\n        if cls.one is None:\n            cls.one = super().__new__(cls)\n        return cls.one\n\na = Config()\nb = Config()","steps":[{"line":[8,3],"put":[[],["1. __new__"],[]],"say":"Config() first calls __new__, not __init__."},{"line":[4,5],"put":[[],["1. __new__ makes it"],["+object 1"]],"say":"There is no object yet, so __new__ creates one."},{"line":[6,8],"put":[["a → object 1"],["1. __new__ makes it","2. __init__ fills it"],["+object 1"]],"say":"__new__ returns the object. Then __init__ would fill it."},{"line":[9,4,6],"put":[["a → object 1","b → object 1"],["1. __new__ makes it","2. __init__ fills it","+b: gives the old one"],["+object 1, the only one"]],"say":"__new__ makes, __init__ fills. Same object again: a singleton."}],"lines":["\u003cb class=\"k\">class\u003c/b> Config:","    one = None","    \u003cb class=\"k\">def\u003c/b> __new__(cls):","        \u003cb class=\"k\">if\u003c/b> cls.one \u003cb class=\"k\">is\u003c/b> None:","            cls.one = super().__new__(cls)","        \u003cb class=\"k\">return\u003c/b> cls.one","","a = Config()","b = Config()"]},"py-metaclass":{"kind":"tree","tree":"type(class Dog(rex,bella),class Cat(tom))","steps":[{"now":["rex","bella","tom"],"say":"These are objects."},{"now":["class Dog","class Cat"],"tag":{"rex":"type(rex) is Dog"},"say":"A class makes objects."},{"good":["type"],"tag":{"class Dog":"type(Dog) is type"},"say":"But who makes the class? type does."},{"good":["type"],"now":["class Dog","class Cat"],"tag":{"type":"metaclass","class Dog":"made by type","rex":"made by Dog"},"say":"Metaclass makes class. Class makes object."}]},"py-slots":{"kind":"compare","heads":["Normal class","With __slots__"],"rows":[["Has a __dict__","yes","no"],["Memory: 2 values","about 96 bytes","about 56 bytes"],["Add new attributes later","yes","no"],["Good for","almost everything","very many objects"]],"say":["Normally the attributes live in a dict.","Without the dict, each object is smaller.","A wrong name is an error at once.","Use it only when memory is a real problem."]},"py-protocol":{"kind":"compare","heads":["ABC","Protocol"],"rows":[["Must inherit from it","yes","no"],["What counts","the parent class","the methods"],["Checked by","Python, creating objects","the type checker"],["Good for","your own family","classes of others"]],"say":["A Protocol needs no parent class.","Protocol is duck typing with type hints.","An ABC stops you when the program runs.","With a Protocol, also foreign classes fit."]},"py-mock":{"kind":"lanes","lanes":["You replace","Name in shop.py","The test calls"],"code":"# shop.py\nfrom rates import get_rate\n\n# test: wrong, then right\npatch(\"rates.get_rate\")\npatch(\"shop.get_rate\")","steps":[{"line":2,"put":[["nothing yet"],["get_rate → real"],[]],"say":"The import makes a second name in shop.py."},{"line":5,"put":[["rates.get_rate"],["!still → real"],["!the real function"]],"say":"You replaced the name in rates. shop still has the real one."},{"line":6,"put":[["rates.get_rate","shop.get_rate"],["!still → real","+now → fake"],["!the real function","+the fake"]],"say":"Replace the name in the module that uses it."}],"lines":["\u003cspan class=\"c\"># shop.py\u003c/span>","\u003cb class=\"k\">from\u003c/b> rates \u003cb class=\"k\">import\u003c/b> get_rate","","\u003cspan class=\"c\"># test: wrong, then right\u003c/span>","patch(\u003cspan class=\"s\">&quot;rates.get_rate&quot;\u003c/span>)","patch(\u003cspan class=\"s\">&quot;shop.get_rate&quot;\u003c/span>)"]},"py-slow-program":{"kind":"flow","loop":true,"boxes":[["Measure","with a profiler"],["Find the slow place","often one function"],["Fix only this","set, cache, fewer queries"],["Measure again","is it really faster?"]],"steps":[{"at":0,"say":"Do not guess. A profiler shows where the time goes."},{"at":1,"tone":"bad","say":"Most of the time is often in one place."},{"at":2,"say":"Change only this place: algorithm first, then cache."},{"at":[0,1,2,3],"tone":"good","say":"Measure, find, fix, measure again. Stop when fast enough."}]}}}</script>
+<script src="assets/board.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

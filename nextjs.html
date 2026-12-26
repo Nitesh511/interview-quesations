@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>49 Next.js interview questions with pictures | Interview Board</title>
+<meta name="description" content="Next.js interview questions from basic to hard: Server Components, caching, routing. Every answer is a picture that plays step by step.">
+<meta name="author" content="Nitesh Karki">
+<meta property="og:title" content="49 Next.js interview questions with pictures | Interview Board">
+<meta property="og:description" content="Next.js interview questions from basic to hard: Server Components, caching, routing. Every answer is a picture that plays step by step.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('interview-board-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="topic">
+<a class="skip" href="#main">Go to the content</a>
+<header class="top">
+<a class="brand" href="index.html">Interview Board</a>
+<nav class="top-nav" id="top-nav" aria-label="Main">
+<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: Next.js</button><noscript><a href="index.html#topics">Topics</a></noscript>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html" aria-current="page">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+</nav>
+<button class="theme" type="button" aria-label="Change to dark"></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
+</header>
+<main id="main" tabindex="-1" style="outline:0">
+<div class="learn">
+<div class="learn-head"><h1>Next.js</h1><p data-known>49 questions</p><span class="known-line" style="--done:0"></span><button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All questions</button></div>
+<nav class="q-list" id="q-list" aria-label="Next.js questions">
+<div class="q-find"><label class="find"><span class="sr">Search the questions</span><input class="field" type="search" placeholder="Search 49 questions" autocomplete="off"></label><fieldset class="seg"><legend class="sr">Level</legend><label><input type="radio" name="level" value="" checked><span>All</span></label><label><input type="radio" name="level" value="1"><span>Basic</span></label><label><input type="radio" name="level" value="2"><span>Medium</span></label><label><input type="radio" name="level" value="3"><span>Hard</span></label></fieldset></div>
+<div class="q-scroll"><h3 class="q-group">Basic <span>14</span></h3>
+<ol><li><a class="q-link" href="#next-why"><span class="q-num">1</span><span>What is Next.js, and why do people use it with React?</span></a></li>
+<li><a class="q-link" href="#next-or-react"><span class="q-num">2</span><span>When do you choose plain React, and when Next.js?</span></a></li>
+<li><a class="q-link" href="#next-routers"><span class="q-num">3</span><span>What is the difference between the App Router and the Pages Router?</span></a></li>
+<li><a class="q-link" href="#next-file-routing"><span class="q-num">4</span><span>How does routing with files work in the app folder?</span></a></li>
+<li><a class="q-link" href="#next-dynamic-routes"><span class="q-num">5</span><span>What is the difference between [slug], [...slug] and [[...slug]]?</span></a></li>
+<li><a class="q-link" href="#next-layout-template"><span class="q-num">6</span><span>What is a layout, and how is a template different?</span></a></li>
+<li><a class="q-link" href="#next-loading-error"><span class="q-num">7</span><span>What do loading.js and error.js do?</span></a></li>
+<li><a class="q-link" href="#next-server-client"><span class="q-num">8</span><span>What is the difference between a Server Component and a Client Component?</span></a></li>
+<li><a class="q-link" href="#next-link"><span class="q-num">9</span><span>Why do we use Link and not a normal a tag?</span></a></li>
+<li><a class="q-link" href="#next-router-push"><span class="q-num">10</span><span>What is the difference between router.push and router.replace?</span></a></li>
+<li><a class="q-link" href="#next-rendering-kinds"><span class="q-num">11</span><span>What are SSG, ISR, SSR and CSR?</span></a></li>
+<li><a class="q-link" href="#next-fetch-data"><span class="q-num">12</span><span>How do you get data in the App Router?</span></a></li>
+<li><a class="q-link" href="#next-image"><span class="q-num">13</span><span>What does the Image component do better than a normal img tag?</span></a></li>
+<li><a class="q-link" href="#next-env"><span class="q-num">14</span><span>How do environment variables work in Next.js?</span></a></li></ol>
+<h3 class="q-group">Medium <span>20</span></h3>
+<ol><li><a class="q-link" href="#next-use-client"><span class="q-num">15</span><span>What does &#39;use client&#39; really do? Can a Client Component contain a Server Component?</span></a></li>
+<li><a class="q-link" href="#next-pass-data"><span class="q-num">16</span><span>Which data can you pass from a Server Component to a Client Component?</span></a></li>
+<li><a class="q-link" href="#next-read-request"><span class="q-num">17</span><span>How do you read the URL id, the search text and cookies?</span></a></li>
+<li><a class="q-link" href="#next-filter-url"><span class="q-num">18</span><span>How do you add search, filter and sorting to a list page?</span></a></li>
+<li><a class="q-link" href="#next-static-server-props"><span class="q-num">19</span><span>What is the difference between getStaticProps and getServerSideProps?</span></a></li>
+<li><a class="q-link" href="#next-isr"><span class="q-num">20</span><span>How does ISR (Incremental Static Regeneration) work?</span></a></li>
+<li><a class="q-link" href="#next-shop-rendering"><span class="q-num">21</span><span>SSG, ISR, SSR or CSR: which one do you choose for a shop?</span></a></li>
+<li><a class="q-link" href="#next-static-params"><span class="q-num">22</span><span>What is generateStaticParams for?</span></a></li>
+<li><a class="q-link" href="#next-streaming"><span class="q-num">23</span><span>What is streaming, and how does Suspense help?</span></a></li>
+<li><a class="q-link" href="#next-waterfall"><span class="q-num">24</span><span>Your page loads two things one after the other. How do you make it faster?</span></a></li>
+<li><a class="q-link" href="#next-hydration-error"><span class="q-num">25</span><span>What is hydration, and why do you get a hydration error?</span></a></li>
+<li><a class="q-link" href="#next-server-actions"><span class="q-num">26</span><span>What is a Server Action, and how do you use it in a form?</span></a></li>
+<li><a class="q-link" href="#next-route-handlers"><span class="q-num">27</span><span>What is a Route Handler, and when do you use it and not a Server Action?</span></a></li>
+<li><a class="q-link" href="#next-proxy"><span class="q-num">28</span><span>What is proxy.js? (Before Next.js 16: middleware.js)</span></a></li>
+<li><a class="q-link" href="#next-metadata"><span class="q-num">29</span><span>How do you do SEO in Next.js? Why is it easier than in plain React?</span></a></li>
+<li><a class="q-link" href="#next-font-script"><span class="q-num">30</span><span>How do you add fonts and outside scripts without making the page slow?</span></a></li>
+<li><a class="q-link" href="#next-fetch-default"><span class="q-num">31</span><span>How is fetch in Next.js different from normal fetch? Is it cached?</span></a></li>
+<li><a class="q-link" href="#next-turbopack"><span class="q-num">32</span><span>What is Turbopack, and why is it faster than webpack?</span></a></li>
+<li><a class="q-link" href="#next-deploy"><span class="q-num">33</span><span>Can you run Next.js without Vercel? What are the ways to deploy it?</span></a></li>
+<li><a class="q-link" href="#next-16-changes"><span class="q-num">34</span><span>What changed in Next.js 16?</span></a></li></ol>
+<h3 class="q-group">Hard <span>15</span></h3>
+<ol><li><a class="q-link" href="#next-cache-components"><span class="q-num">35</span><span>What are Cache Components and Partial Prerendering?</span></a></li>
+<li><a class="q-link" href="#next-use-cache"><span class="q-num">36</span><span>How does &#39;use cache&#39; work?</span></a></li>
+<li><a class="q-link" href="#next-cache-life"><span class="q-num">37</span><span>In cacheLife, what do stale, revalidate and expire mean?</span></a></li>
+<li><a class="q-link" href="#next-revalidate"><span class="q-num">38</span><span>What is the difference between updateTag, revalidateTag and revalidatePath?</span></a></li>
+<li><a class="q-link" href="#next-cache-layers"><span class="q-num">39</span><span>Which caches are there between the user and the database?</span></a></li>
+<li><a class="q-link" href="#next-auth"><span class="q-num">40</span><span>Where do you check if a user is logged in?</span></a></li>
+<li><a class="q-link" href="#next-security"><span class="q-num">41</span><span>How do you make a Next.js app more secure?</span></a></li>
+<li><a class="q-link" href="#next-action-security"><span class="q-num">42</span><span>Is a Server Action safe if the form is only on an admin page?</span></a></li>
+<li><a class="q-link" href="#next-data-leak"><span class="q-num">43</span><span>How can a secret reach the browser by mistake, and how do you stop it?</span></a></li>
+<li><a class="q-link" href="#next-modal-route"><span class="q-num">44</span><span>How do you build a photo modal that has its own URL? (parallel and intercepting routes)</span></a></li>
+<li><a class="q-link" href="#next-not-found"><span class="q-num">45</span><span>How do you show a 404 page? Why is the status sometimes 200?</span></a></li>
+<li><a class="q-link" href="#next-many-servers"><span class="q-num">46</span><span>You run your app on several servers behind a load balancer. What can go wrong?</span></a></li>
+<li><a class="q-link" href="#next-slow-page"><span class="q-num">47</span><span>A Next.js page is slow. How do you find the problem and fix it?</span></a></li>
+<li><a class="q-link" href="#next-bundle"><span class="q-num">48</span><span>The page sends too much JavaScript. How do you make it smaller?</span></a></li>
+<li><a class="q-link" href="#next-migrate"><span class="q-num">49</span><span>How do you move an app from the Pages Router to the App Router?</span></a></li></ol><p class="empty" hidden style="padding-inline:10px"><b>Nothing fits.</b> Try a shorter word or another level.</p></div>
+</nav>
+<div class="q-view">
+<article class="q" id="next-why">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is Next.js, and why do people use it with React?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 49</span><a class="src" href="https://nextjs.org/docs" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-why"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>React only makes the user interface.</li><li>Next.js adds routes. A folder becomes a page.</li><li>It makes HTML on the server, so people and Google see content early.</li><li>React is the user interface. Next.js is everything around it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Next.js is a full-stack framework built on React. React makes the user interface, and Next.js adds the rest: routes from folders, HTML made on the server, back-end code, and small images and fonts. So the first page is fast and search engines can read it.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Next.js is not only front end: it can read a database and answer API requests. And it does not replace React. You still write React components.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It is built on React</li><li>Routes come from folders</li><li>HTML is made on the server</li><li>Fast first page and SEO</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-main btn-next push" href="#next-or-react">Next</a></div>
+</article>
+<article class="q" id="next-or-react">
+<h2 class="q-title" tabindex="-1" style="outline:0">When do you choose plain React, and when Next.js?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 49</span><a class="src" href="https://react.dev/learn/creating-a-react-app" rel="noopener noreferrer" target="_blank">react.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-or-react"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Four projects. Which tool fits each one?</li><li>Google must find these pages, and they must open fast: Next.js.</li><li>One project for the pages and the server code: Next.js.</li><li>Two times no: plain React is enough. One yes: Next.js.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I choose Next.js when Google must find the pages and the first view must be fast, like a blog or a shop, or when I need server code too. Plain React with Vite is enough for an app behind a login, like a dashboard, when the back end already exists.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not say that Next.js always needs a server. It can also make only static files. For new apps, the React docs recommend to start with a framework.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Google must find it: Next.js</li><li>Fast first view: Next.js</li><li>Server code too: Next.js</li><li>Behind a login: plain React is enough</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-why">Previous</a><a class="btn btn-main btn-next" href="#next-routers">Next</a></div>
+</article>
+<article class="q" id="next-routers">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between the App Router and the Pages Router?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/migrating/app-router-migration" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-routers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The folder name tells you which router it is.</li><li>In app, components stay on the server until you say something else.</li><li>In app, each folder can have its own layout.</li><li>In app, the component itself waits for the data.</li><li>The new cache model works only in app.</li><li>Both work today, also together in one project.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The App Router uses the app folder. Its components are Server Components by default, and it has nested layouts and streaming. The Pages Router uses the pages folder and loads data with functions like getServerSideProps; it still works, but new apps start with the App Router.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The Pages Router is not removed and not deprecated. The docs say it is still supported.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Two folders: app and pages</li><li>Server Components by default in app</li><li>getServerSideProps belongs to pages</li><li>New apps use the App Router</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-or-react">Previous</a><a class="btn btn-main btn-next" href="#next-file-routing">Next</a></div>
+</article>
+<article class="q" id="next-file-routing">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does routing with files work in the app folder?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/project-structure" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-file-routing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>app/page.js is the home page.</li><li>A folder with page.js becomes a part of the URL.</li><li>Square brackets take any text from the URL.</li><li>Folders are URLs. A folder with an underscore is only for your code.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Each folder is one part of the URL, and a page.js file makes that URL open for visitors. Square brackets make a part that can change. A folder in round brackets, or one that starts with an underscore, adds nothing to the URL.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>app/page.js              /
+app/about/page.js        /about
+app/blog/[slug]/page.js  /blog/hello
+app/(shop)/cart/page.js  /cart
+app/blog/_lib/data.js    no URL</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A folder alone is not a page. Without page.js or route.js the URL gives a 404.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A folder is a part of the URL</li><li>page.js makes it public</li><li>Square brackets for changing parts</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-routers">Previous</a><a class="btn btn-main btn-next" href="#next-dynamic-routes">Next</a></div>
+</article>
+<article class="q" id="next-dynamic-routes">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between [slug], [...slug] and [[...slug]]?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-dynamic-routes"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Only double brackets match when there is no part.</li><li>All three match one part.</li><li>With dots, it takes many parts.</li><li>One part gives text. Catch-all gives an array.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">[slug] takes exactly one part of the URL. [...slug] is a catch-all: it takes one or more parts and gives an array. [[...slug]] is optional, so it also matches the URL with no part at all.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// app/shop/[...slug]/page.js</span>
+<b class="k">export</b> <b class="k">default</b> <b class="k">async</b> <b class="k">function</b> Page({ params }) {
+  <b class="k">const</b> { slug } = <b class="k">await</b> params
+  <b class="k">return</b> &lt;p&gt;{slug.join(<span class="s">&#39; / &#39;</span>)}&lt;/p&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Old tutorials read params.slug directly, but Next.js 16 needs await params. In a new app (Cache Components on), add a loading.js too, or the build stops, because the wait is not inside Suspense.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>[slug] takes one part</li><li>Catch-all gives an array</li><li>Optional also matches no part</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-file-routing">Previous</a><a class="btn btn-main btn-next" href="#next-layout-template">Next</a></div>
+</article>
+<article class="q" id="next-layout-template">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a layout, and how is a template different?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/file-conventions/template" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-layout-template"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You open /about. All three are made.</li><li>You go to /blog, a new page. Only the layout stays.</li><li>In new apps, going back to /about soon brings the old state back.</li><li>New page: the layout keeps its state, the template starts new.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A layout is shared UI around all pages in its folder; when you go to another page, it stays and keeps its state. A template looks the same, but a new page gets a new one, so its state starts again. In new apps, a page visited shortly before can come back with its old state.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// app/layout.js: the root layout is required</span>
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> RootLayout({ children }) {
+  <b class="k">return</b> (
+    &lt;html lang=<span class="s">&quot;en&quot;</span>&gt;
+      &lt;body&gt;
+        &lt;nav&gt;Menu&lt;/nav&gt;
+        {children}
+      &lt;/body&gt;
+    &lt;/html&gt;
+  )
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With Cache Components (on in new apps), Next.js hides up to 3 visited routes and does not remove them. So a template or a form can come back with its old state. Reset it yourself if you need an empty one.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A layout is shared around pages</li><li>A layout stays and keeps its state</li><li>A template is new for a new page</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-dynamic-routes">Previous</a><a class="btn btn-main btn-next" href="#next-loading-error">Next</a></div>
+</article>
+<article class="q" id="next-loading-error">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do loading.js and error.js do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/file-conventions/error" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-loading-error"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The page waits for data. You see the layout and loading.js.</li><li>The data is here. The page takes the place of loading.js.</li><li>The page crashes. error.js shows &quot;Try again&quot;.</li><li>Each file is a box around the page. The layout always stays.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">loading.js shows a waiting screen while the page gets its data; Next.js puts the page inside Suspense for you. error.js is an error boundary: if the page crashes, it shows its own UI with a &quot;Try again&quot; button. In both cases the layout stays on the screen.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// app/blog/error.js</span>
+<span class="s">&#39;use client&#39;</span>
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> Error({ error, retry }) {
+  <b class="k">return</b> &lt;button onClick={() =&gt; retry()}&gt;Try again&lt;/button&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">error.js must be a Client Component, and it does not catch errors of layout.js in the same folder. The error.js one folder higher does. Older code uses reset instead of retry.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>loading.js shows while data loads</li><li>It works with Suspense</li><li>error.js catches a crash</li><li>The layout stays</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-layout-template">Previous</a><a class="btn btn-main btn-next" href="#next-server-client">Next</a></div>
+</article>
+<article class="q" id="next-server-client">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between a Server Component and a Client Component?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/server-and-client-boundary" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-server-client"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Both run on the server. This surprises many people.</li><li>Only a Client Component runs in the browser too.</li><li>State and clicks need the browser.</li><li>The database and secrets need the server.</li><li>Server Components add no JavaScript to the page.</li><li>In the app folder, everything is a Server Component first.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A Server Component runs only on the server. It can read the database, and its code never goes to the browser. A Client Component starts with &quot;use client&quot;; it can use state, effects and clicks, and its code is sent to the browser.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A Client Component is not &quot;only in the browser&quot;. Next.js also runs it on the server to make the first HTML.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A Server Component runs only on the server</li><li>Its code is not sent</li><li>State and clicks need a Client Component</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-loading-error">Previous</a><a class="btn btn-main btn-next" href="#next-link">Next</a></div>
+</article>
+<article class="q" id="next-link">
+<h2 class="q-title" tabindex="-1" style="outline:0">Why do we use Link and not a normal a tag?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/linking-and-navigating" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-link"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Link comes on the screen. Next.js loads the page early.</li><li>You click.</li><li>The a tag loads everything again. Link already shows the page.</li><li>Link is faster, and the menu and its state stay.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Link changes the page without a full reload, so the layout and its state stay. It also prefetches: when the link comes on the screen, Next.js loads the next page early in the background. So the new page can show right after the click.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> Link <b class="k">from</b> <span class="s">&#39;next/link&#39;</span>
+
+&lt;Link href=<span class="s">&quot;/about&quot;</span>&gt;About&lt;/Link&gt;
+
+<span class="c">// a long list: load nothing early</span>
+&lt;Link href=<span class="s">&quot;/post/9&quot;</span> prefetch={false}&gt;Post 9&lt;/Link&gt;</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Prefetching works only in production, not with next dev. A page that must be made for each request is prefetched only in part.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>No full page reload</li><li>It prefetches</li><li>Layout and state stay</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-server-client">Previous</a><a class="btn btn-main btn-next" href="#next-router-push">Next</a></div>
+</article>
+<article class="q" id="next-router-push">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between router.push and router.replace?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/functions/use-router" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-router-push"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>1. Login page: You are on /login. The browser history has two pages.</li><li>2. push: push adds /account. /login stays in the history.</li><li>3. replace: replace puts /account in the place of /login.</li><li>4. Back button: Back: with push you see /login again. With replace, you see /home.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both open another page from code, for example after a form. push adds a new entry to the browser history, so the Back button returns to the old page. replace puts the new page in the place of the current entry, so Back does not show it again. I use replace after a login.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> { useRouter } <b class="k">from</b> <span class="s">&#39;next/navigation&#39;</span>
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> LoginForm() {
+  <b class="k">const</b> router = useRouter()
+  <b class="k">async</b> <b class="k">function</b> onSubmit(event) {
+    event.preventDefault()
+    <b class="k">await</b> login(<b class="k">new</b> FormData(event.target))
+    router.replace(<span class="s">&#39;/account&#39;</span>)
+  }
+  <b class="k">return</b> &lt;form onSubmit={onSubmit}&gt;…&lt;/form&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In the app folder, import useRouter from next/navigation, not from next/router. For a normal link use Link, and on the server use redirect().</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>push adds to the history</li><li>replace changes the current entry</li><li>What the Back button does</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-link">Previous</a><a class="btn btn-main btn-next" href="#next-rendering-kinds">Next</a></div>
+</article>
+<article class="q" id="next-rendering-kinds">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are SSG, ISR, SSR and CSR?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/rendering-philosophy" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-rendering-kinds"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>SSG and ISR make the HTML before anybody comes.</li><li>A visitor opens the page.</li><li>SSG and ISR answer at once. SSR must first make the page.</li><li>CSR shows the page last. ISR also renews its page later.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">They say when the HTML is made. SSG makes it once at build time, and ISR does the same but renews the page later in the background. SSR makes it on the server for every request, and CSR sends an almost empty page and builds it in the browser.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In the App Router this is not a choice for the whole page. With Cache Components, one page can have fixed, cached and fresh parts.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>SSG: at build time</li><li>ISR: renewed later</li><li>SSR: for every request</li><li>CSR: built in the browser</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-router-push">Previous</a><a class="btn btn-main btn-next" href="#next-fetch-data">Next</a></div>
+</article>
+<article class="q" id="next-fetch-data">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you get data in the App Router?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/fetching-data" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-fetch-data"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The page component runs on the server.</li><li>It asks the database and waits with await.</li><li>The posts go to the browser as ready HTML.</li><li>The browser gets the result. Code and secrets stay on the server.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I make the Server Component async and await the data inside it, with fetch or directly from the database. It runs on the server, so I need no useEffect and no extra API route. In a Client Component I use a library like SWR or TanStack Query.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">export</b> <b class="k">default</b> <b class="k">async</b> <b class="k">function</b> Page() {
+  <b class="k">const</b> res = <b class="k">await</b> fetch(<span class="s">&#39;https://api.example.com/posts&#39;</span>)
+  <b class="k">const</b> posts = <b class="k">await</b> res.json()
+  <b class="k">return</b> (
+    &lt;ul&gt;
+      {posts.map((p) =&gt; &lt;li key={p.id}&gt;{p.title}&lt;/li&gt;)}
+    &lt;/ul&gt;
+  )
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not call your own route.js from a Server Component; call the same function directly. In a new app (Cache Components on), add a loading.js beside the page, or the build stops, because the wait is not inside Suspense.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>An async Server Component</li><li>await inside the component</li><li>No useEffect and no extra API</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-rendering-kinds">Previous</a><a class="btn btn-main btn-next" href="#next-image">Next</a></div>
+</article>
+<article class="q" id="next-image">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does the Image component do better than a normal img tag?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/images" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-image"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The browser keeps the space free. The page will not jump.</li><li>A phone asks for the photo. Next.js makes a small copy.</li><li>A laptop asks. It gets a bigger copy.</li><li>One file from you. Each screen gets only what it needs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Image makes a smaller copy of the picture for each screen size, in a modern format like WebP. It loads a picture only when it comes near the screen. It also keeps the space free with width and height, so the page does not jump.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> Image <b class="k">from</b> <span class="s">&#39;next/image&#39;</span>
+
+&lt;Image
+  src=<span class="s">&quot;/hero.jpg&quot;</span>
+  alt=<span class="s">&quot;Mountains&quot;</span>
+  width={1200}
+  height={600}
+  loading=<span class="s">&quot;eager&quot;</span>   <span class="c">// only for the picture at the top</span>
+/&gt;</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In Next.js 16 the priority prop is deprecated. Use loading=&quot;eager&quot; or preload. Pictures from another site need images.remotePatterns in next.config.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The right size for each screen</li><li>Modern format</li><li>Loads when it is near</li><li>The page does not jump</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-fetch-data">Previous</a><a class="btn btn-main btn-next" href="#next-env">Next</a></div>
+</article>
+<article class="q" id="next-env">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do environment variables work in Next.js?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 14 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/environment-variables" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-env"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Code on the server can read all variables of the .env file.</li><li>next build writes the NEXT_PUBLIC_ value into the browser code.</li><li>Without the prefix, the browser gets nothing.</li><li>No prefix: a secret is safe. NEXT_PUBLIC_: everybody can read it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I put them in a .env file. Without a prefix, only server code can read them, so secrets are safe there. With the prefix NEXT_PUBLIC_, the build writes the value into the browser JavaScript, so everybody can read it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># .env.local</span>
+DB_KEY=secret
+NEXT_PUBLIC_ID=42</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">NEXT_PUBLIC_ values are fixed at build time. If you change them on the server later, nothing happens until you build again.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Without prefix: server only</li><li>NEXT_PUBLIC_ goes to the browser</li><li>The value is written at build time</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-image">Previous</a><a class="btn btn-main btn-next" href="#next-use-client">Next</a></div>
+</article>
+<article class="q" id="next-use-client">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does &#39;use client&#39; really do? Can a Client Component contain a Server Component?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 15 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/server-and-client-components" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-use-client"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>At first, all are Server Components.</li><li>Modal needs state, so its file starts with &#39;use client&#39;.</li><li>Modal imports the button, so the button is client code too.</li><li>Page gives Cart as children, so Cart stays on the server.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It marks a border. That file and everything it imports become client code and go to the browser. A Client Component cannot import a Server Component, but it can receive one as children, because the server has already rendered it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// modal.js</span>
+<span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> CloseButton <b class="k">from</b> <span class="s">&#39;./close-button&#39;</span> <span class="c">// client too</span>
+
+<span class="c">// page.js (server)</span>
+&lt;Modal&gt;
+  &lt;Cart /&gt; {<span class="c">/* stays on the server */</span>}
+&lt;/Modal&gt;</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You do not need &#39;use client&#39; in every file. Put it only in the first file, as low in the tree as possible.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It is a border between server and client</li><li>Imports become client code too</li><li>Server Components can come as children</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-env">Previous</a><a class="btn btn-main btn-next" href="#next-pass-data">Next</a></div>
+</article>
+<article class="q" id="next-pass-data">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which data can you pass from a Server Component to a Client Component?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 16 of 49</span><a class="src" href="https://react.dev/reference/rsc/use-client" rel="noopener noreferrer" target="_blank">react.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-pass-data"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The server wants to pass these as props.</li><li>Simple data can cross.</li><li>Dates, promises and Server Actions can cross too.</li><li>Data can cross. Normal functions and class objects cannot.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Only data that can be sent over the network, which is called serializable: text, numbers, objects, arrays, dates and promises. A normal function like onClick cannot cross. A Server Action can, because only a reference to it is sent.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// page.js (server)</span>
+<b class="k">const</b> posts = getPosts() <span class="c">// no await: pass the promise</span>
+&lt;Posts posts={posts} /&gt;
+
+<span class="c">// posts.js</span>
+<span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> { use } <b class="k">from</b> <span class="s">&#39;react&#39;</span>
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> Posts({ posts }) {
+  <b class="k">const</b> list = use(posts) <span class="c">// Suspense shows a fallback</span>
+  <b class="k">return</b> &lt;p&gt;{list.length} posts&lt;/p&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Props are visible in the browser. Pass user.name, not the whole user object.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Only serializable data</li><li>Normal functions cannot cross</li><li>A Server Action can</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-use-client">Previous</a><a class="btn btn-main btn-next" href="#next-read-request">Next</a></div>
+</article>
+<article class="q" id="next-read-request">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you read the URL id, the search text and cookies?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 17 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/upgrading/version-16" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-read-request"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>params is a prop of pages and layouts. It is a promise.</li><li>Only pages get searchParams, not layouts.</li><li>cookies() is for the server. Pass the value down if needed.</li><li>On the server, all four need await.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">In a Server Component they are promises, so I write await params, await searchParams, await cookies() and await headers(). In a Client Component I use the hooks useParams and useSearchParams. Since Next.js 16, reading them without await does not work any more.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> { cookies } <b class="k">from</b> <span class="s">&#39;next/headers&#39;</span>
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">async</b> <b class="k">function</b> Page({ params, searchParams }) {
+  <b class="k">const</b> { id } = <b class="k">await</b> params
+  <b class="k">const</b> { q } = <b class="k">await</b> searchParams
+  <b class="k">const</b> theme = (<b class="k">await</b> cookies()).get(<span class="s">&#39;theme&#39;</span>)?.value
+  <b class="k">return</b> &lt;p&gt;{id} {q} {theme}&lt;/p&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A Server Component can read cookies but not set them: use a Server Action or route.js. In a new app (Cache Components on), the wait must be inside Suspense, or beside a loading.js.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>They are promises: use await</li><li>Hooks in Client Components</li><li>Next.js 16 needs await</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-pass-data">Previous</a><a class="btn btn-main btn-next" href="#next-filter-url">Next</a></div>
+</article>
+<article class="q" id="next-filter-url">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you add search, filter and sorting to a list page?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 18 of 49</span><a class="src" href="https://nextjs.org/learn/dashboard-app/adding-search-and-pagination" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-filter-url"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You type in the search box.</li><li>After a short wait, router.replace puts the text in the URL.</li><li>The page reads the URL on the server and asks the database.</li><li>The URL remembers the search. So refresh and shared links work.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I keep the search text and the sorting in the URL, like ?q=shoes&amp;sort=price. The input changes the URL with router.replace, and the page reads searchParams on the server and loads the right rows. So a refresh or a shared link shows the same list.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> { useRouter, useSearchParams } <b class="k">from</b> <span class="s">&#39;next/navigation&#39;</span>
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> Search() {
+  <b class="k">const</b> router = useRouter()
+  <b class="k">const</b> params = useSearchParams()
+  <b class="k">function</b> onChange(event) {
+    <b class="k">const</b> next = <b class="k">new</b> URLSearchParams(params)
+    next.set(<span class="s">&#39;q&#39;</span>, event.target.value)
+    router.replace(<span class="s">`/shop?</span><b class="k">${</b>next<b class="k">}</b><span class="s">`</span>)
+  }
+  <b class="k">return</b> &lt;input defaultValue={params.get(<span class="s">&#39;q&#39;</span>) ?? <span class="s">&#39;&#39;</span>}
+    onChange={onChange} /&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Wait about 300 ms after the last key (debounce). If not, each letter makes a request. Also put this input inside Suspense, because it uses useSearchParams.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Keep it in the URL</li><li>Change the URL with router.replace</li><li>The page reads searchParams</li><li>Refresh and shared links work</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-read-request">Previous</a><a class="btn btn-main btn-next" href="#next-static-server-props">Next</a></div>
+</article>
+<article class="q" id="next-static-server-props">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between getStaticProps and getServerSideProps?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 49</span><a class="src" href="https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-static-server-props"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>This is the main difference: when it runs.</li><li>At build time there is no visitor, so no cookies.</li><li>A stored page needs no work on a visit.</li><li>Same for everybody, or different for each person.</li><li>In app you choose for each component, not for the page.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both belong to the Pages Router. getStaticProps runs at build time, so the page is stored and very fast. getServerSideProps runs on every request, so it can use cookies and show fresh data, but it is slower. In the App Router, async Server Components replace both.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// pages/blog.js (Pages Router)</span>
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> getStaticProps() {
+  <b class="k">return</b> { props: { posts: <b class="k">await</b> getPosts() }, revalidate: 60 }
+}
+
+<span class="c">// app/blog/page.js, with cacheComponents: true</span>
+<b class="k">async</b> <b class="k">function</b> Posts() {
+  <span class="s">&#39;use cache&#39;</span>
+  <b class="k">const</b> posts = <b class="k">await</b> getPosts()
+  <b class="k">return</b> &lt;p&gt;{posts.length} posts&lt;/p&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You cannot use these functions in the app folder. The build stops with an error.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>getStaticProps: at build time</li><li>getServerSideProps: every request</li><li>Only in the Pages Router</li><li>App Router: async Server Components</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-filter-url">Previous</a><a class="btn btn-main btn-next" href="#next-isr">Next</a></div>
+</article>
+<article class="q" id="next-isr">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does ISR (Incremental Static Regeneration) work?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/incremental-static-regeneration" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-isr"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Visitor A gets the stored page at once.</li><li>After 60 seconds the page is old. Nothing happens yet.</li><li>B still gets the old page. The server makes a new one.</li><li>C gets the new page. Nobody had to wait.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The page is made once and stored, so visitors get it at once. When its time is over, the next visitor still gets the old page, and the server makes a new one in the background. The visitor after that gets the new page, without a new build.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// without Cache Components: in page.js</span>
+<b class="k">export</b> <b class="k">const</b> revalidate = 60
+
+<span class="c">// with cacheComponents: true</span>
+<b class="k">import</b> { cacheLife } <b class="k">from</b> <span class="s">&#39;next/cache&#39;</span>
+<b class="k">async</b> <b class="k">function</b> Posts() {
+  <span class="s">&#39;use cache&#39;</span>
+  cacheLife(<span class="s">&#39;minutes&#39;</span>) <span class="c">// renew after 1 minute</span>
+  <b class="k">return</b> &lt;List posts={<b class="k">await</b> getPosts()} /&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The page is not renewed exactly every 60 seconds. It needs a visitor after the 60 seconds, and that visitor sees the old page.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Stored and served at once</li><li>The first visitor after that gets the old page</li><li>New page made in the background</li><li>No new build</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-static-server-props">Previous</a><a class="btn btn-main btn-next" href="#next-shop-rendering">Next</a></div>
+</article>
+<article class="q" id="next-shop-rendering">
+<h2 class="q-title" tabindex="-1" style="outline:0">SSG, ISR, SSR or CSR: which one do you choose for a shop?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/rendering-philosophy" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-shop-rendering"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Same for everybody and almost never new: SSG.</li><li>Same for everybody, but prices change sometimes: ISR.</li><li>Different for each person: SSR.</li><li>It answers while you type or click: CSR.</li><li>Ask: how often does it change, and is it for one person?</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I choose for each page, not for the whole shop. The about page is the same for everybody, so SSG. Product pages change sometimes, so ISR. My orders belong to one person, so SSR. The search that answers while you type runs in the browser, so CSR.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With Cache Components you choose for each part, not for each page: a stored product text, and the cart of this person inside Suspense, on one page.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Choose for each page</li><li>Same for everybody: SSG</li><li>Changes sometimes: ISR</li><li>For one person: SSR</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-isr">Previous</a><a class="btn btn-main btn-next" href="#next-static-params">Next</a></div>
+</article>
+<article class="q" id="next-static-params">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is generateStaticParams for?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/functions/generate-static-params" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-static-params"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>generateStaticParams returns a and b.</li><li>next build makes both pages and stores them.</li><li>Someone opens c. It was not in the list.</li><li>c is made on the first visit and stored for the next.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It gives Next.js a list of values for a dynamic route like /post/[id], and those pages are made at build time. A page that is not in the list is made on the first visit and then stored. In the Pages Router this was getStaticPaths.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// app/post/[id]/page.js</span>
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> generateStaticParams() {
+  <b class="k">const</b> posts = <b class="k">await</b> getTopPosts()
+  <b class="k">return</b> posts.map((post) =&gt; ({ id: String(post.id) }))
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With Cache Components the list must have at least one value, or the build stops. Without it, an empty list is allowed, and dynamicParams = false gives a 404 for other values.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A list for a dynamic route</li><li>Pages are made at build time</li><li>Others are made on the first visit</li><li>Before: getStaticPaths</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-shop-rendering">Previous</a><a class="btn btn-main btn-next" href="#next-streaming">Next</a></div>
+</article>
+<article class="q" id="next-streaming">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is streaming, and how does Suspense help?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/streaming" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-streaming"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>With streaming, the header and the fallbacks come at once.</li><li>The posts are ready. They take the place of their fallback.</li><li>Reviews are slow, but they stop nobody.</li><li>Without streaming, you wait for the slowest part. With it, you do not.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Streaming means that the server sends the page in parts and does not wait for the slowest part. I put a slow component inside Suspense with a fallback. The rest shows at once, and the slow part comes in when its data is ready.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> { Suspense } <b class="k">from</b> <span class="s">&#39;react&#39;</span>
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> Page() {
+  <b class="k">return</b> (
+    &lt;&gt;
+      &lt;h1&gt;Shop&lt;/h1&gt;
+      &lt;Suspense fallback={&lt;p&gt;Loading reviews…&lt;/p&gt;}&gt;
+        &lt;Reviews /&gt;
+      &lt;/Suspense&gt;
+    &lt;/&gt;
+  )
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The await must be inside the component in Suspense. If the page itself waits for the data, Suspense below it cannot help.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The page comes in parts</li><li>Suspense with a fallback</li><li>Fast parts do not wait</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-static-params">Previous</a><a class="btn btn-main btn-next" href="#next-waterfall">Next</a></div>
+</article>
+<article class="q" id="next-waterfall">
+<h2 class="q-title" tabindex="-1" style="outline:0">Your page loads two things one after the other. How do you make it faster?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/fetching-data" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-waterfall"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two awaits: only one request runs. Promise.all: both run.</li><li>With Promise.all, everything is done now.</li><li>With two awaits, the second one started late.</li><li>Start both together: half the time.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Two awaits in a row make a waterfall: the second request starts only when the first is done. If they do not need each other, I start both and wait with Promise.all. If one is slow, I put it in its own component inside Suspense.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// slow</span>
+<b class="k">const</b> user = <b class="k">await</b> getUser(id)
+<b class="k">const</b> posts = <b class="k">await</b> getPosts(id)
+
+<span class="c">// fast</span>
+<b class="k">const</b> [user, posts] = <b class="k">await</b> Promise.all([
+  getUser(id),
+  getPosts(id),
+])</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With Promise.all, one failed request makes all fail. Use Promise.allSettled if you want to show the rest.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A waterfall: one after the other</li><li>Start both with Promise.all</li><li>A slow part goes in Suspense</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-streaming">Previous</a><a class="btn btn-main btn-next" href="#next-hydration-error">Next</a></div>
+</article>
+<article class="q" id="next-hydration-error">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is hydration, and why do you get a hydration error?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 49</span><a class="src" href="https://nextjs.org/docs/messages/react-hydration-error" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-hydration-error"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The server writes 10:00 into the HTML.</li><li>The browser renders again. Now it is 10:01: hydration error.</li><li>Better: the server makes the time once and passes it.</li><li>The first browser render must be the same as the server HTML.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Hydration means that React takes the HTML from the server and adds the click handlers. The first render in the browser must give the same HTML. If it is different, for example because of the time, localStorage or wrong HTML tags, you get a hydration error.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> { Suspense, use } <b class="k">from</b> <span class="s">&#39;react&#39;</span>
+<b class="k">import</b> { browser } <b class="k">from</b> <span class="s">&#39;react-dom&#39;</span> <span class="c">// React 19.3</span>
+
+<b class="k">function</b> Theme() {
+  use(browser()) <span class="c">// render this only in the browser</span>
+  <b class="k">return</b> &lt;p&gt;{localStorage.getItem(<span class="s">&#39;theme&#39;</span>)}&lt;/p&gt;
+}
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> Settings() {
+  <b class="k">return</b> &lt;Suspense fallback={&lt;p&gt;…&lt;/p&gt;}&gt;&lt;Theme /&gt;&lt;/Suspense&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">typeof window !== &#39;undefined&#39; in the render does not fix it. It is one of the causes, because server and browser then give different HTML.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>React adds handlers to server HTML</li><li>Both first renders must be the same</li><li>Causes: time, localStorage, wrong tags</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-waterfall">Previous</a><a class="btn btn-main btn-next" href="#next-server-actions">Next</a></div>
+</article>
+<article class="q" id="next-server-actions">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a Server Action, and how do you use it in a form?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/mutating-data" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-server-actions"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You press the button of the form.</li><li>The form data goes to the server with a POST request.</li><li>The function runs on the server and saves it.</li><li>The answer brings the new page. You wrote no API.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A Server Action is an async function with &quot;use server&quot; that runs on the server. I give it to the action of a form, and it gets the FormData. It saves the data and refreshes the page data, and the new UI comes back in the same answer.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> { useActionState } <b class="k">from</b> <span class="s">&#39;react&#39;</span>
+<b class="k">import</b> { save } <b class="k">from</b> <span class="s">&#39;./actions&#39;</span> <span class="c">// file with &#39;use server&#39;</span>
+
+<b class="k">export</b> <b class="k">function</b> Form() {
+  <b class="k">const</b> [state, action, pending] = useActionState(save, null)
+  <b class="k">return</b> (
+    &lt;form action={action}&gt;
+      &lt;input name=<span class="s">&quot;title&quot;</span> required /&gt;
+      &lt;button disabled={pending}&gt;Save&lt;/button&gt;
+      &lt;p&gt;{state?.error}&lt;/p&gt;
+    &lt;/form&gt;
+  )
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With useActionState, the action gets the old state first: save(prevState, formData). Also, redirect() works by throwing, so do not call it inside try.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It runs on the server</li><li>It is given to the form action</li><li>It gets FormData</li><li>It refreshes the data</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-hydration-error">Previous</a><a class="btn btn-main btn-next" href="#next-route-handlers">Next</a></div>
+</article>
+<article class="q" id="next-route-handlers">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a Route Handler, and when do you use it and not a Server Action?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 27 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/route-handlers" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-route-handlers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A Server Action is a function. A Route Handler is a file.</li><li>A Route Handler can answer every HTTP method.</li><li>Other programs need a URL.</li><li>Only a Server Action can also send the new page.</li><li>Your own form: action. Someone else: Route Handler.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A Route Handler is a route.js file with functions like GET and POST. It is a normal API endpoint. I use it when others call my app, like a webhook or a mobile app, and I use a Server Action for forms inside my own app.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// app/api/posts/route.js</span>
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> GET() {
+  <b class="k">return</b> Response.json(<b class="k">await</b> getPosts())
+}
+
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> POST(request) {
+  <b class="k">const</b> body = <b class="k">await</b> request.json()
+  <b class="k">return</b> Response.json({ ok: true, body }, { status: 201 })
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">route.js and page.js cannot be in the same folder. Since Next.js 15, GET is not cached by default.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>route.js with GET, POST</li><li>For webhooks and other apps</li><li>Server Actions for own forms</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-server-actions">Previous</a><a class="btn btn-main btn-next" href="#next-proxy">Next</a></div>
+</article>
+<article class="q" id="next-proxy">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is proxy.js? (Before Next.js 16: middleware.js)</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/file-conventions/proxy" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-proxy"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two people open /dashboard.</li><li>proxy.js runs first, before any page.</li><li>A has no cookie. proxy.js sends A to /login.</li><li>B goes on. The page is made only for B.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">proxy.js runs on the server before a page is chosen. It can redirect, rewrite the URL, or change headers and cookies. In Next.js 16, middleware got the new name proxy, and it runs on Node.js.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// proxy.js, next to the app folder</span>
+<b class="k">import</b> { NextResponse } <b class="k">from</b> <span class="s">&#39;next/server&#39;</span>
+
+<b class="k">export</b> <b class="k">function</b> proxy(request) {
+  <b class="k">if</b> (!request.cookies.has(<span class="s">&#39;session&#39;</span>)) {
+    <b class="k">return</b> NextResponse.redirect(<b class="k">new</b> URL(<span class="s">&#39;/login&#39;</span>, request.url))
+  }
+}
+
+<b class="k">export</b> <b class="k">const</b> config = { matcher: <span class="s">&#39;/dashboard/:path*&#39;</span> }</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not use it as your only login check, and do not ask the database there. It runs for prefetched links too.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It runs before the page</li><li>Redirect, rewrite, headers</li><li>The old name is middleware</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-route-handlers">Previous</a><a class="btn btn-main btn-next" href="#next-metadata">Next</a></div>
+</article>
+<article class="q" id="next-metadata">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you do SEO in Next.js? Why is it easier than in plain React?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/metadata-and-og-images" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-metadata"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Next.js sends ready HTML. Plain React sends an almost empty page.</li><li>metadata: the title and description of this page.</li><li>generateMetadata: for example the title of a blog post.</li><li>This picture shows when someone shares the link.</li><li>sitemap.js lists your pages. robots.js tells bots where to go.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Plain React sends an almost empty page. Next.js sends ready HTML from the server, so search engines can read it at once. I export a metadata object with title and description. If the title comes from data, I use generateMetadata. I also add sitemap.js and robots.js.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// app/blog/[slug]/page.js</span>
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> generateMetadata({ params }) {
+  <b class="k">const</b> { slug } = <b class="k">await</b> params
+  <b class="k">const</b> post = <b class="k">await</b> getPost(slug)
+  <b class="k">return</b> { title: post.title, description: post.intro }
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">metadata works only in Server Components. In a file with &quot;use client&quot; the build stops. Old code uses next/head.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>metadata object</li><li>generateMetadata for data</li><li>Sitemap and robots</li><li>HTML from the server</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-proxy">Previous</a><a class="btn btn-main btn-next" href="#next-font-script">Next</a></div>
+</article>
+<article class="q" id="next-font-script">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you add fonts and outside scripts without making the page slow?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 30 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/scripts" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-font-script"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The font comes from your own server, together with the page.</li><li>beforeInteractive is early. Use it only for very important scripts.</li><li>afterInteractive: after hydration starts. Good for analytics.</li><li>lazyOnload: when the browser is free. Good for a chat box.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With next/font the font file comes from my own server, so there is no request to Google and the text does not jump. With next/script I choose when a script loads: afterInteractive is the default, and lazyOnload waits until the browser has free time.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> { Inter } <b class="k">from</b> <span class="s">&#39;next/font/google&#39;</span>
+<b class="k">import</b> Script <b class="k">from</b> <span class="s">&#39;next/script&#39;</span>
+
+<b class="k">const</b> inter = Inter({ subsets: [<span class="s">&#39;latin&#39;</span>] })
+
+&lt;html lang=<span class="s">&quot;en&quot;</span> className={inter.className}&gt;
+  &lt;body&gt;
+    {children}
+    &lt;Script src=<span class="s">&quot;https://example.com/chat.js&quot;</span>
+      strategy=<span class="s">&quot;lazyOnload&quot;</span> /&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">onLoad on Script works only in a Client Component.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Fonts from your own server</li><li>Text does not jump</li><li>Choose when the script loads</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-metadata">Previous</a><a class="btn btn-main btn-next" href="#next-fetch-default">Next</a></div>
+</article>
+<article class="q" id="next-fetch-default">
+<h2 class="q-title" tabindex="-1" style="outline:0">How is fetch in Next.js different from normal fetch? Is it cached?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 31 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/upgrading/version-15" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-fetch-default"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>This changed in version 15. Old tutorials are wrong now.</li><li>GET in route.js changed at the same time.</li><li>Today you ask for the cache. It does not come alone.</li><li>New model (cacheComponents: true): &#39;use cache&#39; says what, cacheLife how long.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">On the server, Next.js adds a cache to fetch, with options like revalidate and tags. Next.js 14 stored results by default, and since version 15 it does not. Now I ask for it: with force-cache, or with &quot;use cache&quot; when cacheComponents is true.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// Next.js 15 and 16, without Cache Components</span>
+<b class="k">await</b> fetch(url, {
+  cache: <span class="s">&#39;force-cache&#39;</span>,
+  next: { revalidate: 3600, tags: [<span class="s">&#39;posts&#39;</span>] },
+})</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Without Cache Components, a page with no cookies or other request data is still made once at build. So its data can look cached. Use cache: &quot;no-store&quot; for fresh data.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Next.js 14: yes</li><li>Since 15: no</li><li>You ask for it</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-font-script">Previous</a><a class="btn btn-main btn-next" href="#next-turbopack">Next</a></div>
+</article>
+<article class="q" id="next-turbopack">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is Turbopack, and why is it faster than webpack?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 32 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/turbopack" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-turbopack"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>First start: it builds only the page that you open.</li><li>You change one file.</li><li>Only the changed part is built again. The rest is remembered.</li><li>The cache is on the disk, so a restart is fast too.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Turbopack is the bundler of Next.js, written in Rust. It remembers every small piece of work, so after a change it does only the changed part again, and it uses many processor cores. In Next.js 16 it is the default for dev and build.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>next dev               <span class="c"># Turbopack</span>
+next build             <span class="c"># Turbopack</span>
+next build --webpack   <span class="c"># the old way, only in Next.js 16</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If your next.config has a webpack part, next build stops with an error in Next.js 16. The Next.js team says that version 17 will remove webpack.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The bundler, in Rust</li><li>It does only the changed part</li><li>Default in Next.js 16</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-fetch-default">Previous</a><a class="btn btn-main btn-next" href="#next-deploy">Next</a></div>
+</article>
+<article class="q" id="next-deploy">
+<h2 class="q-title" tabindex="-1" style="outline:0">Can you run Next.js without Vercel? What are the ways to deploy it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/deploying" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-deploy"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>All three can show pages that are the same for everybody.</li><li>Work on each request needs a server.</li><li>Renewing pages needs a server too.</li><li>A static export is only a folder with files.</li><li>Vercel is one choice, not a rule.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Yes. I can run next build and next start on any Node.js server, or put it in a Docker container; both have all features. With output: &quot;export&quot; I get only static files for any file host, but then there is no SSR, no Server Actions and no ISR.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// next.config.js: a small folder for Docker</span>
+module.exports = { output: <span class="s">&#39;standalone&#39;</span> }
+
+<span class="c">// The container needs three things after next build:</span>
+<span class="c">// .next/standalone   start it with: node server.js</span>
+<span class="c">// .next/static       copy to .next/standalone/.next/static</span>
+<span class="c">// public             copy to .next/standalone/public</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Put a reverse proxy like nginx in front, and turn off its buffering. If not, streaming does not work.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>next start on a Node.js server</li><li>Docker</li><li>Static export has limits</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-turbopack">Previous</a><a class="btn btn-main btn-next" href="#next-16-changes">Next</a></div>
+</article>
+<article class="q" id="next-16-changes">
+<h2 class="q-title" tabindex="-1" style="outline:0">What changed in Next.js 16?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 34 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/upgrading/version-16" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-16-changes"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>This is how it was in Next.js 15.</li><li>Turbopack is the default. middleware has a new name.</li><li>Reading params without await does not work any more.</li><li>Left is old. Right is the new way, line by line.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Turbopack is now the default bundler, and middleware is called proxy. params, cookies and headers work only with await. Caching is now something you ask for, with Cache Components and &quot;use cache&quot;, and next lint is gone.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>npx @next/codemod@canary upgrade latest</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">cacheComponents is not turned on by an upgrade. New apps have it since 16.4, old apps must add it. The Edge runtime is deprecated too.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Turbopack by default</li><li>middleware is now proxy</li><li>await for params and cookies</li><li>Cache Components</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-deploy">Previous</a><a class="btn btn-main btn-next" href="#next-cache-components">Next</a></div>
+</article>
+<article class="q" id="next-cache-components">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are Cache Components and Partial Prerendering?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 35 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/caching" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-cache-components"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>At build: fixed parts, cached parts and fallbacks make the shell.</li><li>A visitor comes and gets this shell at once.</li><li>The server makes the cart for this person and streams it in.</li><li>Green comes at once. Blue is fresh for this person and comes later.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With cacheComponents: true, one page can be both static and dynamic. Next.js makes a static shell early, from the fixed parts, the &quot;use cache&quot; parts and the Suspense fallbacks. The visitor gets the shell at once, and the parts that need the request, like cookies, stream in.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// next.config.js</span>
+module.exports = {
+  cacheComponents: true,
+  partialPrefetching: true,
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If a component waits for fresh data and is not in Suspense and has no &quot;use cache&quot;, Next.js reports an error. New apps have this model since 16.4, and it will be the default in 17.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One page, static and dynamic</li><li>A static shell comes at once</li><li>Suspense parts stream in</li><li>Needs cacheComponents: true</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-16-changes">Previous</a><a class="btn btn-main btn-next" href="#next-use-cache">Next</a></div>
+</article>
+<article class="q" id="next-use-cache">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does &#39;use cache&#39; work?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 36 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/directives/use-cache" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-use-cache"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>First call. The cache is empty.</li><li>So the function runs and asks the database.</li><li>Same input: the result comes from the cache. No query.</li><li>New input: the function runs again.</li><li>Three calls, two queries. Each input has its own stored result.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">&quot;use cache&quot; stores the result of an async function or component. It needs cacheComponents: true. The arguments are the key, so each different input has its own stored result. cacheLife says how long it lives, and cacheTag gives it a name so that I can clear it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> { cacheLife, cacheTag } <b class="k">from</b> <span class="s">&#39;next/cache&#39;</span>
+
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> getPost(id) {
+  <span class="s">&#39;use cache&#39;</span>
+  cacheLife(<span class="s">&#39;hours&#39;</span>)
+  cacheTag(<span class="s">&#39;posts&#39;</span>, <span class="s">`post-</span><b class="k">${</b>id<b class="k">}</b><span class="s">`</span>)
+  <b class="k">return</b> db.post(id)
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">You cannot call cookies() or headers() inside it. Read them outside and pass the value as an argument. By default the store is in memory, so on serverless it may be empty again. &quot;use cache: remote&quot; uses a shared store.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It stores a result</li><li>The arguments are the key</li><li>cacheLife: how long</li><li>Needs cacheComponents: true</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-cache-components">Previous</a><a class="btn btn-main btn-next" href="#next-cache-life">Next</a></div>
+</article>
+<article class="q" id="next-cache-life">
+<h2 class="q-title" tabindex="-1" style="outline:0">In cacheLife, what do stale, revalidate and expire mean?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 37 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/functions/cacheLife" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-cache-life"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>stale: for 5 minutes the browser does not ask the server.</li><li>Until revalidate, the server gives the stored result.</li><li>After 1 hour: you get the old one, and a new one is made.</li><li>After expire, you wait. These are the times of cacheLife(&#39;hours&#39;).</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">stale is how long the browser uses its copy without asking the server. After revalidate, the next request still gets the old result, but the server makes a new one in the background. After expire, the old result is not used, and the request waits for a new one.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use cache&#39;</span>
+cacheLife(<span class="s">&#39;hours&#39;</span>) <span class="c">// 5 minutes, 1 hour, 1 day</span>
+
+<span class="c">// or your own times, in seconds</span>
+cacheLife({ stale: 300, revalidate: 3600, expire: 86400 })</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A very short life, like cacheLife(&quot;seconds&quot;), is not put in the static shell. That part is made at request time and needs Suspense. All this needs cacheComponents: true.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>stale: the browser does not ask</li><li>revalidate: old result, new one in background</li><li>expire: the request waits</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-use-cache">Previous</a><a class="btn btn-main btn-next" href="#next-revalidate">Next</a></div>
+</article>
+<article class="q" id="next-revalidate">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between updateTag, revalidateTag and revalidatePath?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 38 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/revalidating" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-revalidate"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two work with a tag. One works with a path.</li><li>After a form, all three are possible.</li><li>updateTag gives an error outside a Server Action.</li><li>With &#39;max&#39;, nobody waits, but the change comes a little later.</li><li>Own change: updateTag. A small delay is fine: revalidateTag.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">updateTag clears data with a tag at once, so the user sees the own change; it works only in Server Actions. revalidateTag with &quot;max&quot; shows the old data once more and renews it in the background. revalidatePath clears one page by its URL and not by a tag.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use server&#39;</span>
+<b class="k">import</b> { updateTag } <b class="k">from</b> <span class="s">&#39;next/cache&#39;</span>
+
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> addPost(formData) {
+  <b class="k">await</b> db.add(formData.get(<span class="s">&#39;title&#39;</span>))
+  updateTag(<span class="s">&#39;posts&#39;</span>) <span class="c">// the user sees the new post now</span>
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">revalidateTag(&quot;posts&quot;) with one argument is deprecated in Next.js 16. All three also work without Cache Components, with tags from fetch. Only cacheTag needs cacheComponents: true.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>updateTag: new data at once</li><li>updateTag only in Server Actions</li><li>revalidateTag: old once more, then new</li><li>revalidatePath: by URL</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-cache-life">Previous</a><a class="btn btn-main btn-next" href="#next-cache-layers">Next</a></div>
+</article>
+<article class="q" id="next-cache-layers">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which caches are there between the user and the database?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 39 of 49</span><a class="src" href="https://nextjs.org/docs/app/getting-started/caching" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-cache-layers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Is it in the browser? Then there is no request at all.</li><li>Is the page ready? Then the server only sends it.</li><li>Did this render already ask? Then the answer is used again.</li><li>Is the data stored from before? Then the database can rest.</li><li>Nobody has it? Only now the database works.</li><li>The first one that has the answer stops the request.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First the cache in the browser, with visited and prefetched pages. Then the prerendered page on disk or a CDN. If the page must be made, the same GET fetch runs only once in one render, and results can be stored with &quot;use cache&quot; or the fetch cache. Last comes the database.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> { cache } <b class="k">from</b> <span class="s">&#39;react&#39;</span>
+
+<span class="c">// not fetch? React cache: one query for each request</span>
+<b class="k">export</b> <b class="k">const</b> getUser = cache(<b class="k">async</b> (id) =&gt; {
+  <b class="k">return</b> db.user(id)
+})</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">React cache() and &quot;use cache&quot; are different. cache() remembers only during one request. &quot;use cache&quot; remembers for the next visitors too.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Browser cache</li><li>Prerendered page</li><li>Stored data</li><li>One fetch in one render</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-revalidate">Previous</a><a class="btn btn-main btn-next" href="#next-auth">Next</a></div>
+</article>
+<article class="q" id="next-auth">
+<h2 class="q-title" tabindex="-1" style="outline:0">Where do you check if a user is logged in?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 40 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/authentication" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-auth"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>proxy.js can redirect early. But somebody can get around it.</li><li>A check in the layout is not done on every page change.</li><li>The page asks the data layer for the user data.</li><li>No check, no data. This is the safe place.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The real check must be close to the data: in a data access layer that every page, Server Action and Route Handler calls. In proxy.js I do only a quick look at the cookie to redirect. A layout is a bad place, because it does not run again on navigation.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// lib/dal.js</span>
+<b class="k">import</b> <span class="s">&#39;server-only&#39;</span>
+<b class="k">import</b> { cache } <b class="k">from</b> <span class="s">&#39;react&#39;</span>
+<b class="k">import</b> { cookies } <b class="k">from</b> <span class="s">&#39;next/headers&#39;</span>
+<b class="k">import</b> { redirect } <b class="k">from</b> <span class="s">&#39;next/navigation&#39;</span>
+
+<b class="k">export</b> <b class="k">const</b> getUser = cache(<b class="k">async</b> () =&gt; {
+  <b class="k">const</b> token = (<b class="k">await</b> cookies()).get(<span class="s">&#39;session&#39;</span>)?.value
+  <b class="k">const</b> user = <b class="k">await</b> findUserBySession(token)
+  <b class="k">if</b> (!user) redirect(<span class="s">&#39;/login&#39;</span>)
+  <b class="k">return</b> { id: user.id, name: user.name }
+})</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Since December 2026 the Next.js team does not treat a way around proxy.js as a security hole. They say: proxy is not an authorization border.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Check close to the data</li><li>Also in Server Actions and Route Handlers</li><li>proxy.js only for a quick redirect</li><li>Not in the layout</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-cache-layers">Previous</a><a class="btn btn-main btn-next" href="#next-security">Next</a></div>
+</article>
+<article class="q" id="next-security">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you make a Next.js app more secure?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 41 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/data-security" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-security"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Check the user where the data is read, not only in proxy.js.</li><li>Anybody can call an action. So check inside each one.</li><li>NEXT_PUBLIC_ and props go to the browser. Keep secrets out.</li><li>A Content Security Policy says which scripts may run.</li><li>Five places to protect. No single one is enough.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I check the user close to the data, and inside every Server Action and Route Handler. I check all input, and I keep secrets in variables without NEXT_PUBLIC_. I send the browser only the fields that it needs. I add a Content Security Policy, and I install security updates fast.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>npm outdated next      <span class="c"># is there a newer version?</span>
+npm audit              <span class="c"># known security problems</span>
+npm install next@latest</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">React protects text in JSX from script attacks, but not dangerouslySetInnerHTML. Clean that HTML first.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Check the user close to the data</li><li>Check inside every Server Action</li><li>Secrets without NEXT_PUBLIC_</li><li>CSP and updates</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-auth">Previous</a><a class="btn btn-main btn-next" href="#next-action-security">Next</a></div>
+</article>
+<article class="q" id="next-action-security">
+<h2 class="q-title" tabindex="-1" style="outline:0">Is a Server Action safe if the form is only on an admin page?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 42 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/server-actions" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-action-security"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Anybody can send this request without opening your page.</li><li>First check: who is it?</li><li>Second check: may this person change this row?</li><li>Third check: is the input what you expect?</li><li>Three checks inside the action. Only then change the data.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">No. A Server Action can be called with a direct POST request, without the page. So inside every action I check that the user is logged in, that the user may do this, and that the input is valid. Then I change the data and return only what the UI needs.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use server&#39;</span>
+<b class="k">import</b> { auth } <b class="k">from</b> <span class="s">&#39;@/lib/auth&#39;</span>
+
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> deletePost(id) {
+  <b class="k">const</b> session = <b class="k">await</b> auth()
+  <b class="k">if</b> (!session) <b class="k">throw</b> <b class="k">new</b> Error(<span class="s">&#39;Not logged in&#39;</span>)
+
+  <b class="k">const</b> post = <b class="k">await</b> db.post(String(id))
+  <b class="k">if</b> (post?.ownerId !== session.userId) {
+    <b class="k">throw</b> <b class="k">new</b> Error(<span class="s">&#39;Not allowed&#39;</span>)
+  }
+  <b class="k">await</b> db.deletePost(post.id)
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Next.js does some work for you: it compares Origin with Host, and it removes unused actions. But it cannot know who may delete what.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Anybody can send the POST</li><li>Check the login</li><li>Check the rights</li><li>Check the input</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-security">Previous</a><a class="btn btn-main btn-next" href="#next-data-leak">Next</a></div>
+</article>
+<article class="q" id="next-data-leak">
+<h2 class="q-title" tabindex="-1" style="outline:0">How can a secret reach the browser by mistake, and how do you stop it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 43 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/data-security" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-data-leak"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The page gets the whole user, with the password hash.</li><li>It passes the whole user object to a Client Component.</li><li>Props are inside the page. Everybody can read the hash.</li><li>Pass only the name. The rest stays on the server.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Props of a Client Component are written into the page, so if I pass the whole user object, everybody can read the password hash. I return only the needed fields from the data layer. I also import server-only in that file, so the build stops if client code imports it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// lib/user.js</span>
+<b class="k">import</b> <span class="s">&#39;server-only&#39;</span> <span class="c">// build error if client code imports it</span>
+
+<b class="k">export</b> <b class="k">async</b> <b class="k">function</b> getProfile(id) {
+  <b class="k">const</b> user = <b class="k">await</b> db.user(id)
+  <b class="k">return</b> { name: user.name } <span class="c">// not the whole user</span>
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The Client Component does not have to show the field. It is enough that you pass it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Props are visible in the browser</li><li>Pass only the needed fields</li><li>server-only stops wrong imports</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-action-security">Previous</a><a class="btn btn-main btn-next" href="#next-modal-route">Next</a></div>
+</article>
+<article class="q" id="next-modal-route">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you build a photo modal that has its own URL? (parallel and intercepting routes)</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 44 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/file-conventions/intercepting-routes" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-modal-route"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>1. Gallery: The gallery is open. The @modal slot is empty.</li><li>2. Click photo 7: The URL changes, but the photo opens over the gallery.</li><li>3. Refresh: After a refresh, the normal photo page opens.</li><li>Both: Same URL. Left: after a click. Right: after a refresh.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A parallel route is a slot like @modal that the layout shows together with the page. An intercepting route like (.)photo catches the click and opens the photo inside this slot, over the gallery. After a refresh, or with a shared link, the normal photo page opens.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>app/layout.js                    shows {children} and {modal}
+app/page.js                      the gallery
+app/photo/[id]/page.js           the full page
+app/@modal/(.)photo/[id]/page.js the modal
+app/@modal/default.js            returns null</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In Next.js 16 every slot needs a default.js, or the build stops. Close the modal with router.back().</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>@modal is a slot in the layout</li><li>(.) catches the click</li><li>Refresh shows the full page</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-data-leak">Previous</a><a class="btn btn-main btn-next" href="#next-not-found">Next</a></div>
+</article>
+<article class="q" id="next-not-found">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you show a 404 page? Why is the status sometimes 200?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 45 of 49</span><a class="src" href="https://nextjs.org/docs/app/api-reference/file-conventions/loading" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-not-found"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>With streaming, the server sends the first part with status 200.</li><li>The post does not exist. The page calls notFound().</li><li>Both show not-found.js. But a sent status cannot change.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I call notFound() when the data does not exist, and Next.js shows the nearest not-found.js. If streaming has already started, the status 200 was already sent and cannot change. Then Next.js adds a noindex tag, so search engines still skip the page.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> { notFound } <b class="k">from</b> <span class="s">&#39;next/navigation&#39;</span>
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">async</b> <b class="k">function</b> Page({ params }) {
+  <b class="k">const</b> { id } = <b class="k">await</b> params
+  <b class="k">const</b> post = <b class="k">await</b> getPost(id)
+  <b class="k">if</b> (!post) notFound() <span class="c">// stops here, no return needed</span>
+  <b class="k">return</b> &lt;h1&gt;{post.title}&lt;/h1&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With Cache Components the shell is sent first, so a check at request time gives 200. If you need a real 404 status, check early, for example in proxy.js.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Call notFound()</li><li>It shows not-found.js</li><li>The status was already sent</li><li>noindex for search engines</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-modal-route">Previous</a><a class="btn btn-main btn-next" href="#next-many-servers">Next</a></div>
+</article>
+<article class="q" id="next-many-servers">
+<h2 class="q-title" tabindex="-1" style="outline:0">You run your app on several servers behind a load balancer. What can go wrong?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 46 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/self-hosting" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-many-servers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Each server has its own cache.</li><li>revalidateTag runs on A. B does not know about it.</li><li>A cache handler puts the cache in one shared place.</li><li>Share the cache and the key, and give each version a deploymentId.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Each server has its own cache, so revalidateTag on one server does not reach the others. I use a shared cache handler, for example with Redis. All servers also need the same build, the same encryption key for Server Actions, and a deploymentId for safe updates.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// next.config.js</span>
+module.exports = {
+  cacheHandler: require.resolve(<span class="s">&#39;./cache-handler.js&#39;</span>),
+  cacheMaxMemorySize: 0, <span class="c">// no own cache in memory</span>
+  deploymentId: process.env.VERSION,
+}
+
+<span class="c">// and NEXT_SERVER_ACTIONS_ENCRYPTION_KEY at build time</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">cacheHandler is for pages and fetch. The store of &quot;use cache&quot; is set with cacheHandlers, with an s at the end.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Each server has its own cache</li><li>Shared cache handler</li><li>The same encryption key</li><li>deploymentId</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-not-found">Previous</a><a class="btn btn-main btn-next" href="#next-slow-page">Next</a></div>
+</article>
+<article class="q" id="next-slow-page">
+<h2 class="q-title" tabindex="-1" style="outline:0">A Next.js page is slow. How do you find the problem and fix it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 47 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/production-checklist" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-slow-page"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Measure first, with a production build. What is slow?</li><li>The server waits for data. Cache it, or stream with Suspense.</li><li>The picture is big or starts late. Use Image and load it early.</li><li>Too much JavaScript. Move &#39;use client&#39; down, load parts later.</li><li>Three kinds of slow. Each one has its own fix.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I measure first, with a production build, Lighthouse and the network tab. If the first answer is slow, the server waits for data, so I cache it or stream it. If the big picture comes late, I use Image and load it early. If clicks are slow, I send less JavaScript.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> { useReportWebVitals } <b class="k">from</b> <span class="s">&#39;next/web-vitals&#39;</span>
+
+<b class="k">export</b> <b class="k">function</b> WebVitals() {
+  useReportWebVitals((metric) =&gt; {
+    console.log(metric.name, metric.value) <span class="c">// TTFB, LCP, INP</span>
+  })
+  <b class="k">return</b> null
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not measure with next dev. It is slower, because it builds a page when you open it. Use next build and next start.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Measure first</li><li>Slow server: cache or stream</li><li>Late picture: Image, early</li><li>Slow clicks: less JavaScript</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-many-servers">Previous</a><a class="btn btn-main btn-next" href="#next-bundle">Next</a></div>
+</article>
+<article class="q" id="next-bundle">
+<h2 class="q-title" tabindex="-1" style="outline:0">The page sends too much JavaScript. How do you make it smaller?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 48 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/package-bundling" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-bundle"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>&#39;use client&#39; is on the page. The browser gets everything.</li><li>Move &#39;use client&#39; to the menu. The date library stays on the server.</li><li>next/dynamic loads the chart only when it is opened.</li><li>At the start, the browser gets only the small menu.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I measure with next analyze. Then I move &quot;use client&quot; down to the small parts that need it, so big libraries run on the server. A heavy part that is not needed at the start, like a chart after a click, I load later with next/dynamic.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="s">&#39;use client&#39;</span>
+<b class="k">import</b> dynamic <b class="k">from</b> <span class="s">&#39;next/dynamic&#39;</span>
+<b class="k">import</b> { useState } <b class="k">from</b> <span class="s">&#39;react&#39;</span>
+
+<b class="k">const</b> Chart = dynamic(() =&gt; <b class="k">import</b>(<span class="s">&#39;./chart&#39;</span>))
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">function</b> Report() {
+  <b class="k">const</b> [open, setOpen] = useState(false)
+  <b class="k">if</b> (open) <b class="k">return</b> &lt;Chart /&gt;
+  <b class="k">return</b> &lt;button onClick={() =&gt; setOpen(true)}&gt;Chart&lt;/button&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">next build in version 16 no longer prints the JavaScript size of each page. Use npx next analyze, or next build --analyze since 16.5.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Measure first</li><li>Move &#39;use client&#39; down</li><li>Big libraries run on the server</li><li>Load later with next/dynamic</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-slow-page">Previous</a><a class="btn btn-main btn-next" href="#next-migrate">Next</a></div>
+</article>
+<article class="q" id="next-migrate">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you move an app from the Pages Router to the App Router?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 49 of 49</span><a class="src" href="https://nextjs.org/docs/app/guides/migrating/app-router-migration" rel="noopener noreferrer" target="_blank">nextjs.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="next-migrate"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>These are the parts of the old router.</li><li>First the frame: the root layout and metadata.</li><li>Then the pages, one by one, with their data.</li><li>Each old part has a new one, line by line.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Step by step, because the pages and app folders work together. First I make the root layout, then I move one page at a time. A page can start as a Client Component, and later I move its data loading into a Server Component.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// 1. app/home.js: the old page, with &#39;use client&#39;</span>
+<span class="c">// 2. app/page.js: a new Server Component loads the data</span>
+<b class="k">import</b> Home <b class="k">from</b> <span class="s">&#39;./home&#39;</span>
+
+<b class="k">export</b> <b class="k">default</b> <b class="k">async</b> <b class="k">function</b> Page() {
+  <b class="k">const</b> posts = <b class="k">await</b> getPosts()
+  <b class="k">return</b> &lt;Home posts={posts} /&gt;
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">useRouter changes too: import it from next/navigation, not from next/router. For the path and the search text there are usePathname and useSearchParams.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Both folders work together</li><li>One page at a time</li><li>Root layout first</li><li>Data goes into Server Components</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#next-bundle">Previous</a></div>
+</article>
+</div>
+</div>
+</main>
+<footer class="foot"><p id="save-note">Your progress stays in this browser. Nothing is sent anywhere.</p><p class="maker"><span>Made by Nitesh Karki</span> <a href="https://nitesh-karki.com.np/" rel="noopener noreferrer" target="_blank">nitesh-karki.com.np<span class="sr"> (my website, opens a new tab)</span></a> <a href="https://github.com/Nitesh511" rel="noopener noreferrer" target="_blank">GitHub<span class="sr"> (opens a new tab)</span></a></p></footer>
+<script>window.SITE={"topic":"nextjs","name":"Next.js","pics":{"next-why":{"kind":"tree","tree":"Your app(React,Next.js(Routes,Server HTML,API,Images))","steps":[{"now":["React"],"off":["Next.js","Routes","Server HTML","API","Images"],"tag":{"React":"components, state"},"say":"React only makes the user interface."},{"good":["React"],"now":["Next.js","Routes"],"off":["Server HTML","API","Images"],"tag":{"Routes":"a folder is a URL"},"say":"Next.js adds routes. A folder becomes a page."},{"good":["React","Routes"],"now":["Next.js","Server HTML"],"off":["API","Images"],"tag":{"Server HTML":"fast first page, SEO"},"say":"It makes HTML on the server, so people and Google see content early."},{"good":["React","Next.js","Routes","Server HTML","API","Images"],"tag":{"React":"components, state","Routes":"a folder is a URL","Server HTML":"fast first page, SEO","API":"backend code","Images":"small files"},"say":"React is the user interface. Next.js is everything around it."}]},"next-or-react":{"kind":"lanes","lanes":["Ask first","React + Vite","Next.js"],"steps":[{"put":[["blog","shop","admin panel","app and its API"],[],[]],"say":"Four projects. Which tool fits each one?"},{"put":[["Must Google find it?","admin panel","app and its API"],[],["+ blog","+ shop"]],"say":"Google must find these pages, and they must open fast: Next.js."},{"put":[["Must Google find it?","Needs server code?","admin panel"],[],["+ blog","+ shop","+ app and its API"]],"say":"One project for the pages and the server code: Next.js."},{"put":[["Must Google find it?","Needs server code?"],["two times no:","+ admin panel"],["one time yes:","+ blog","+ shop","+ app and its API"]],"say":"Two times no: plain React is enough. One yes: Next.js."}]},"next-routers":{"kind":"compare","heads":["App Router","Pages Router"],"rows":[["Folder","app/","pages/"],["Normal component","Server Component","Client Component"],["Layouts","layout.js, nested","one _app.js"],["Get data","async component","getServer​SideProps"],["Cache Components","yes","no"],["Choose it for","new apps","older apps"]],"say":["The folder name tells you which router it is.","In app, components stay on the server until you say something else.","In app, each folder can have its own layout.","In app, the component itself waits for the data.","The new cache model works only in app.","Both work today, also together in one project."]},"next-file-routing":{"kind":"tree","tree":"app(about,blog([slug],_lib))","steps":[{"now":["app"],"tag":{"app":"/"},"say":"app/page.js is the home page."},{"good":["app"],"now":["about","blog"],"tag":{"app":"/","about":"/about","blog":"/blog"},"say":"A folder with page.js becomes a part of the URL."},{"good":["app","about","blog"],"now":["[slug]"],"tag":{"app":"/","about":"/about","blog":"/blog","[slug]":"/blog/any-text"},"say":"Square brackets take any text from the URL."},{"good":["app","about","blog","[slug]"],"off":["_lib"],"tag":{"app":"/","about":"/about","blog":"/blog","[slug]":"/blog/any-text","_lib":"no URL"},"say":"Folders are URLs. A folder with an underscore is only for your code."}]},"next-dynamic-routes":{"kind":"compare","heads":["[slug]","[...slug]","[[...slug]]"],"rows":[["/shop","no","no","yes"],["/shop/a","yes","yes","yes"],["/shop/a/b","no","yes","yes"],["You get","text: 'a'","array: ['a', 'b']","array or undefined"]],"say":["Only double brackets match when there is no part.","All three match one part.","With dots, it takes many parts.","One part gives text. Catch-all gives an array."]},"next-layout-template":{"kind":"nest","tree":"layout.js(template.js(page.js))","steps":[{"now":["layout.js","template.js","page.js"],"say":"You open /about. All three are made."},{"good":["layout.js"],"now":["template.js","page.js"],"tag":{"layout.js":"stays","template.js":"new, state is 0","page.js":"new"},"say":"You go to /blog, a new page. Only the layout stays."},{"good":["layout.js"],"wait":["template.js","page.js"],"tag":{"template.js":"old state is back","page.js":"old state is back"},"say":"In new apps, going back to /about soon brings the old state back."},{"good":["layout.js"],"now":["template.js","page.js"],"tag":{"layout.js":"always keeps its state","template.js":"new for a new page","page.js":"new page"},"say":"New page: the layout keeps its state, the template starts new."}]},"next-loading-error":{"kind":"nest","tree":"layout.js(error.js(loading.js(page.js)))","steps":[{"good":["layout.js"],"wait":["loading.js"],"off":["error.js","page.js"],"say":"The page waits for data. You see the layout and loading.js."},{"good":["layout.js","page.js"],"off":["error.js","loading.js"],"say":"The data is here. The page takes the place of loading.js."},{"good":["layout.js"],"now":["error.js"],"off":["loading.js"],"bad":["page.js"],"say":"The page crashes. error.js shows \"Try again\"."},{"good":["layout.js","page.js"],"wait":["loading.js"],"bad":["error.js"],"tag":{"layout.js":"always stays","error.js":"shown on a crash","loading.js":"shown while waiting","page.js":"shown when ready"},"say":"Each file is a box around the page. The layout always stays."}]},"next-server-client":{"kind":"compare","heads":["Server","Client"],"rows":[["Runs on the server","yes","yes"],["Runs in the browser","no","yes"],["useState, onClick","no","yes"],["Reads the database","yes","no"],["Sends its code","no","yes"],["How to get it","the default","'use client'"]],"say":["Both run on the server. This surprises many people.","Only a Client Component runs in the browser too.","State and clicks need the browser.","The database and secrets need the server.","Server Components add no JavaScript to the page.","In the app folder, everything is a Server Component first."]},"next-link":{"kind":"time","end":10,"rows":[{"name":"a tag","bars":[[3,8,"Full page load","bad"],[8,10,"Page","good"]]},{"name":"Link","bars":[[0,2.5,"Prefetch","now"],[3,10,"Page is there","good"]]}],"marks":[[3,"Click","now"]],"steps":[{"at":2.5,"say":"Link comes on the screen. Next.js loads the page early."},{"at":3,"say":"You click."},{"at":8,"say":"The a tag loads everything again. Link already shows the page."},{"at":10,"say":"Link is faster, and the menu and its state stay."}]},"next-router-push":{"kind":"live","html":"\u003cdiv class=\"cols\">\u003cdiv class=\"area p\">\u003cb>push\u003c/b>\u003cdiv class=\"box\">/home\u003c/div>\u003cdiv class=\"box old\">/login\u003cspan class=\"note back\">Back opens this\u003c/span>\u003c/div>\u003cdiv class=\"box hot new\">/account\u003c/div>\u003c/div>\u003cdiv class=\"area r\">\u003cb>replace\u003c/b>\u003cdiv class=\"box\">/home\u003cspan class=\"note back\">Back opens this\u003c/span>\u003c/div>\u003cdiv class=\"box old\">/login\u003c/div>\u003cdiv class=\"box hot new\">/account\u003c/div>\u003c/div>\u003c/div>","css":".cols{display:flex;gap:12px;max-width:460px;margin:0 auto}.area{flex:1 1 0;min-width:0;min-height:212px;box-sizing:border-box;display:flex;flex-direction:column;gap:8px}.area b{text-align:center}.box{margin:0;padding:9px 6px}.note{display:none;margin:2px 0 0;color:inherit}","options":[{"name":"1. Login page","css":".new{display:none}.old{outline:3px solid currentColor;outline-offset:-3px}","say":"You are on /login. The browser history has two pages."},{"name":"2. push","css":".r .new{display:none}","say":"push adds /account. /login stays in the history."},{"name":"3. replace","css":".r .old{display:none}","say":"replace puts /account in the place of /login."},{"name":"4. Back button","css":".r .old{display:none}.back{display:block}","say":"Back: with push you see /login again. With replace, you see /home."}]},"next-rendering-kinds":{"kind":"time","end":10,"rows":[{"name":"SSG","bars":[[0,3,"Build","now"],[4,10,"Page at once","good"]]},{"name":"ISR","bars":[[0,3,"Build","now"],[4,7.5,"Page at once","good"],[7.5,10,"Renew","now"]]},{"name":"SSR","bars":[[4,7,"Server works","wait"],[7,10,"Page","good"]]},{"name":"CSR","bars":[[4,8,"Empty page","bad"],[8,10,"Page","good"]]}],"marks":[[4,"Visit","now"]],"steps":[{"at":3,"say":"SSG and ISR make the HTML before anybody comes."},{"at":4,"say":"A visitor opens the page."},{"at":7,"say":"SSG and ISR answer at once. SSR must first make the page."},{"at":10,"say":"CSR shows the page last. ISR also renews its page later."}]},"next-fetch-data":{"kind":"lanes","lanes":["Database","Server","Browser"],"code":"export default async function Page() {\n  const posts = await db.posts()\n  return \u003cList posts={posts} />\n}","steps":[{"line":1,"put":[["posts"],["Page() runs"],[]],"say":"The page component runs on the server."},{"line":2,"put":[[],["Page() runs","posts","secrets"],[]],"say":"It asks the database and waits with await."},{"line":3,"put":[[],["Page() runs","secrets"],["+ posts"]],"say":"The posts go to the browser as ready HTML."},{"line":3,"put":[["only the server asks"],["+ your code","+ secrets"],["+ posts as HTML"]],"say":"The browser gets the result. Code and secrets stay on the server."}],"lines":["\u003cb class=\"k\">export\u003c/b> \u003cb class=\"k\">default\u003c/b> \u003cb class=\"k\">async\u003c/b> \u003cb class=\"k\">function\u003c/b> Page() {","  \u003cb class=\"k\">const\u003c/b> posts = \u003cb class=\"k\">await\u003c/b> db.posts()","  \u003cb class=\"k\">return\u003c/b> &lt;List posts={posts} /&gt;","}"]},"next-image":{"kind":"lanes","lanes":["Your file","Next.js server","Browser"],"steps":[{"put":[["photo.jpg 4000px"],[],["free space, no jump"]],"say":"The browser keeps the space free. The page will not jump."},{"put":[["photo.jpg 4000px"],["640px WebP"],["free space, no jump"]],"say":"A phone asks for the photo. Next.js makes a small copy."},{"put":[["photo.jpg 4000px"],["1920px WebP"],["+ phone: 640px"]],"say":"A laptop asks. It gets a bigger copy."},{"put":[["photo.jpg 4000px"],["right size, WebP"],["+ phone: 640px","+ laptop: 1920px","+ no jump","+ loads when near"]],"say":"One file from you. Each screen gets only what it needs."}]},"next-env":{"kind":"lanes","lanes":["Server can read","Browser can read"],"code":"DB_KEY=secret\nNEXT_PUBLIC_ID=42","steps":[{"line":[1,2],"put":[["DB_KEY","NEXT_​PUBLIC_​ID"],[]],"say":"Code on the server can read all variables of the .env file."},{"line":2,"put":[["DB_KEY","NEXT_​PUBLIC_​ID"],["42"]],"say":"next build writes the NEXT_PUBLIC_ value into the browser code."},{"line":1,"put":[["DB_KEY","NEXT_​PUBLIC_​ID"],["42","DB_KEY: undefined"]],"say":"Without the prefix, the browser gets nothing."},{"line":[1,2],"put":[["+ DB_KEY","NEXT_​PUBLIC_​ID"],["+ no DB_KEY","! 42: open for all"]],"say":"No prefix: a secret is safe. NEXT_PUBLIC_: everybody can read it."}],"lines":["DB_KEY=secret","NEXT_PUBLIC_ID=42"]},"next-use-client":{"kind":"tree","tree":"Page(Header,Modal(Close button,Cart))","steps":[{"good":["Page","Header","Modal","Close button","Cart"],"tag":{"Page":"server"},"say":"At first, all are Server Components."},{"good":["Page","Header","Cart","Close button"],"now":["Modal"],"tag":{"Modal":"'use client'"},"say":"Modal needs state, so its file starts with 'use client'."},{"good":["Page","Header","Cart"],"now":["Modal","Close button"],"tag":{"Modal":"'use client'","Close button":"client: imported"},"say":"Modal imports the button, so the button is client code too."},{"good":["Page","Header","Cart"],"now":["Modal","Close button"],"tag":{"Page":"server","Header":"server","Modal":"'use client'","Close button":"client: imported","Cart":"server: as children"},"say":"Page gives Cart as children, so Cart stays on the server."}]},"next-pass-data":{"kind":"lanes","lanes":["Server Component","Client Component"],"steps":[{"put":[["text, numbers","objects, arrays","Date, promise","Server Action","onClick function"],[]],"say":"The server wants to pass these as props."},{"put":[["Date, promise","Server Action","onClick function"],["+ text, numbers","+ objects, arrays"]],"say":"Simple data can cross."},{"put":[["onClick function"],["+ text, numbers","+ objects, arrays","+ Date, promise","+ Server Action"]],"say":"Dates, promises and Server Actions can cross too."},{"put":[["! onClick function","! class objects"],["+ text, numbers","+ objects, arrays","+ Date, promise","+ Server Action"]],"say":"Data can cross. Normal functions and class objects cannot."}]},"next-read-request":{"kind":"compare","heads":["Server","Client"],"rows":[["id in /post/7","await params","useParams()"],["?q=cat","await search​Params","useSearch​Params()"],["Cookies","await cookies()","as a prop"],["Headers","await headers()","as a prop"]],"say":["params is a prop of pages and layouts. It is a promise.","Only pages get searchParams, not layouts.","cookies() is for the server. Pass the value down if needed.","On the server, all four need await."]},"next-filter-url":{"kind":"lanes","lanes":["Browser","URL","Server"],"steps":[{"put":[["you type: shoes"],["/shop"],[]],"say":"You type in the search box."},{"put":[["you type: shoes"],["/shop","+ ?q=​shoes"],[]],"say":"After a short wait, router.replace puts the text in the URL."},{"put":[["you type: shoes"],["/shop","?q=​shoes"],["reads search​Params","finds: 3 shoes"]],"say":"The page reads the URL on the server and asks the database."},{"put":[["+ list: 3 shoes","+ reload: same list","+ shared: same list"],["/shop","+ ?q=​shoes"],["reads search​Params"]],"say":"The URL remembers the search. So refresh and shared links work."}]},"next-static-server-props":{"kind":"compare","heads":["getStatic​Props","getServer​SideProps"],"rows":[["Runs","at build time","on every request"],["Knows the user","no","yes"],["Speed","very fast","waits for the server"],["Good for","blog, docs","account, orders"],["App Router today","'use cache'","no cache + Suspense"]],"say":["This is the main difference: when it runs.","At build time there is no visitor, so no cookies.","A stored page needs no work on a visit.","Same for everybody, or different for each person.","In app you choose for each component, not for the page."]},"next-isr":{"kind":"time","end":100,"rows":[{"name":"Stored page","bars":[[0,60,"Page 1","good"],[60,80,"old","wait"],[80,100,"Page 2","good"]]},{"name":"Visitors","bars":[[15,30,"A","good"],[65,78,"B","wait"],[85,98,"C","good"]]},{"name":"Server","bars":[[65,80,"works","now"]]}],"marks":[[60,"60 s","wait"]],"steps":[{"at":30,"say":"Visitor A gets the stored page at once."},{"at":60,"say":"After 60 seconds the page is old. Nothing happens yet."},{"at":80,"say":"B still gets the old page. The server makes a new one."},{"at":100,"say":"C gets the new page. Nobody had to wait."}]},"next-shop-rendering":{"kind":"lanes","lanes":["SSG","ISR","SSR","CSR"],"steps":[{"put":[["about page","help page"],[],[],[]],"say":"Same for everybody and almost never new: SSG."},{"put":[["about page","help page"],["product page","category page"],[],[]],"say":"Same for everybody, but prices change sometimes: ISR."},{"put":[["about page","help page"],["product page","category page"],["my orders","checkout"],[]],"say":"Different for each person: SSR."},{"put":[["about page","help page"],["product page","category page"],["my orders","checkout"],["live search","photo zoom"]],"say":"It answers while you type or click: CSR."},{"put":[["never changes","+ about page","+ help page"],["changes sometimes","+ product page","+ category page"],["for one person","+ my orders","+ checkout"],["while you type","+ live search","+ photo zoom"]],"say":"Ask: how often does it change, and is it for one person?"}]},"next-static-params":{"kind":"lanes","lanes":["Build","First visit","Stored pages"],"steps":[{"put":[["/post/a","/post/b"],[],[]],"say":"generateStaticParams returns a and b."},{"put":[["list: a, b"],[],["+ /post/a","+ /post/b"]],"say":"next build makes both pages and stores them."},{"put":[["list: a, b"],["/post/c"],["+ /post/a","+ /post/b"]],"say":"Someone opens c. It was not in the list."},{"put":[["list: a, b"],["c is made now"],["+ /post/a","+ /post/b","+ /post/c"]],"say":"c is made on the first visit and stored for the next."}]},"next-streaming":{"kind":"time","end":10,"rows":[{"name":"No streaming","bars":[[0,8,"Nothing to see","bad"],[8,10,"All","good"]]},{"name":"Header","bars":[[1,10,"Header","good"]]},{"name":"Posts","bars":[[1,4,"Loading","wait"],[4,10,"Ready","good"]]},{"name":"Reviews","bars":[[1,8,"Loading","wait"],[8,10,"Ready","good"]]}],"steps":[{"at":2,"say":"With streaming, the header and the fallbacks come at once."},{"at":4,"say":"The posts are ready. They take the place of their fallback."},{"at":8,"say":"Reviews are slow, but they stop nobody."},{"at":10,"say":"Without streaming, you wait for the slowest part. With it, you do not."}]},"next-waterfall":{"kind":"time","end":9,"rows":[{"name":"await, await","bars":[[0,4,"user","now"],[4,8,"posts","bad"]]},{"name":"Promise.all 1","bars":[[0,4,"user","good"]]},{"name":"Promise.all 2","bars":[[0,4,"posts","good"]]}],"marks":[[4,"Done","good"],[8,"Done","bad"]],"steps":[{"at":1,"say":"Two awaits: only one request runs. Promise.all: both run."},{"at":4,"say":"With Promise.all, everything is done now."},{"at":8,"say":"With two awaits, the second one started late."},{"at":9,"say":"Start both together: half the time."}]},"next-hydration-error":{"kind":"lanes","lanes":["Server HTML","Browser, first render","Result"],"steps":[{"put":[["new Date(): 10:00"],[],[]],"say":"The server writes 10:00 into the HTML."},{"put":[["new Date(): 10:00"],["new Date(): 10:01"],["! not the same"]],"say":"The browser renders again. Now it is 10:01: hydration error."},{"put":[["new Date(): 10:00","time as prop: 10:00"],["new Date(): 10:01","same prop: 10:00"],["! not the same"]],"say":"Better: the server makes the time once and passes it."},{"put":[["new Date(): 10:00","time as prop: 10:00"],["new Date(): 10:01","same prop: 10:00"],["! error","+ no error"]],"say":"The first browser render must be the same as the server HTML."}]},"next-server-actions":{"kind":"lanes","lanes":["Browser","Server","Database"],"code":"\u003cform action={save}>\n\nasync function save(formData) {\n  'use server'\n  await db.add(formData.get('title'))\n  revalidatePath('/posts')\n}","steps":[{"line":1,"put":[["title: Hello"],[],[]],"say":"You press the button of the form."},{"line":3,"put":[[],["title: Hello"],[]],"say":"The form data goes to the server with a POST request."},{"line":5,"put":[[],[],["title: Hello"]],"say":"The function runs on the server and saves it."},{"line":6,"put":[["+ page with Hello"],["one POST, one answer"],["+ title: Hello"]],"say":"The answer brings the new page. You wrote no API."}],"lines":["&lt;form action={save}&gt;","","async function save(formData) {","  \u003cspan class=\"s\">&#39;use server&#39;\u003c/span>","  \u003cb class=\"k\">await\u003c/b> db.add(formData.get(\u003cspan class=\"s\">&#39;title&#39;\u003c/span>))","  revalidatePath(\u003cspan class=\"s\">&#39;/posts&#39;\u003c/span>)","}"]},"next-route-handlers":{"kind":"compare","heads":["Server Action","Route Handler"],"rows":[["Where","'use server'","route.js"],["Methods","only POST","GET, POST and more"],["You call it with","a form or function","a URL"],["It returns","data and new UI","a Response"],["Use it for","your own forms","webhooks, mobile apps"]],"say":["A Server Action is a function. A Route Handler is a file.","A Route Handler can answer every HTTP method.","Other programs need a URL.","Only a Server Action can also send the new page.","Your own form: action. Someone else: Route Handler."]},"next-proxy":{"kind":"lanes","lanes":["Visitors","proxy.js","Your app"],"steps":[{"put":[["A: no cookie","B: has a cookie"],[],[]],"say":"Two people open /dashboard."},{"put":[["B: has a cookie"],["A: no cookie"],[]],"say":"proxy.js runs first, before any page."},{"put":[["! A: go to /login"],["B: has a cookie"],[]],"say":"A has no cookie. proxy.js sends A to /login."},{"put":[["! A: go to /login"],["quick cookie check"],["+ B: page opens"]],"say":"B goes on. The page is made only for B."}]},"next-metadata":{"kind":"tree","tree":"Good SEO(metadata,generateMetadata,opengraph-image,sitemap.js,robots.js)","steps":[{"now":["Good SEO"],"off":["metadata","generateMetadata","opengraph-image","sitemap.js","robots.js"],"tag":{"Good SEO":"HTML is ready"},"say":"Next.js sends ready HTML. Plain React sends an almost empty page."},{"good":["Good SEO"],"now":["metadata"],"tag":{"metadata":"fixed title"},"say":"metadata: the title and description of this page."},{"good":["Good SEO","metadata"],"now":["generateMetadata"],"tag":{"metadata":"fixed title","generateMetadata":"title from data"},"say":"generateMetadata: for example the title of a blog post."},{"good":["Good SEO","metadata","generateMetadata"],"now":["opengraph-image"],"tag":{"metadata":"fixed title","generateMetadata":"title from data","opengraph-image":"picture when shared"},"say":"This picture shows when someone shares the link."},{"good":["Good SEO","metadata","generateMetadata","opengraph-image","sitemap.js","robots.js"],"tag":{"metadata":"fixed title","generateMetadata":"title from data","opengraph-image":"picture when shared","sitemap.js":"list of your pages","robots.js":"rules for bots"},"say":"sitemap.js lists your pages. robots.js tells bots where to go."}]},"next-font-script":{"kind":"time","end":10,"rows":[{"name":"Page","bars":[[0,2,"HTML","now"],[2,5,"Hydration","now"],[5,10,"Ready to use","good"]]},{"name":"next/font","bars":[[0,2,"Font","good"]]},{"name":"before​Interactive","bars":[[0,2,"Script","wait"]]},{"name":"after​Interactive","bars":[[3.5,6,"Script","now"]]},{"name":"lazyOnload","bars":[[7,9.5,"Script","good"]]}],"steps":[{"at":2,"say":"The font comes from your own server, together with the page."},{"at":3,"say":"beforeInteractive is early. Use it only for very important scripts."},{"at":6,"say":"afterInteractive: after hydration starts. Good for analytics."},{"at":10,"say":"lazyOnload: when the browser is free. Good for a chat box."}]},"next-fetch-default":{"kind":"compare","heads":["Next.js 14","Next.js 15, 16","New cache model"],"rows":[["fetch is stored","yes","no","no"],["GET in route.js is stored","yes","no","like a page"],["To store data","do nothing","force-cache","'use cache'"],["For how long","revalidate","revalidate","cacheLife()"]],"say":["This changed in version 15. Old tutorials are wrong now.","GET in route.js changed at the same time.","Today you ask for the cache. It does not come alone.","New model (cacheComponents: true): 'use cache' says what, cacheLife how long."]},"next-turbopack":{"kind":"tree","tree":"app(Header,Main(Card,Button))","steps":[{"now":["app","Header","Main","Card","Button"],"say":"First start: it builds only the page that you open."},{"good":["app","Header","Main","Card"],"now":["Button"],"tag":{"Button":"you change this"},"say":"You change one file."},{"good":["app","Header","Main","Card"],"now":["Button"],"tag":{"Button":"built again","Header":"from the cache","Card":"from the cache"},"say":"Only the changed part is built again. The rest is remembered."},{"good":["app","Header","Main","Card","Button"],"tag":{"app":"cache is on the disk","Header":"from the cache","Card":"from the cache","Button":"built again"},"say":"The cache is on the disk, so a restart is fast too."}]},"next-deploy":{"kind":"compare","heads":["Node.js server","Docker","Static export"],"rows":[["Fixed pages","yes","yes","yes"],["SSR, Server Actions","yes","yes","no"],["ISR, proxy.js","yes","yes","no"],["You run","next start","a container","nothing"],["Where","any Node.js host","any container host","any file host"]],"say":["All three can show pages that are the same for everybody.","Work on each request needs a server.","Renewing pages needs a server too.","A static export is only a folder with files.","Vercel is one choice, not a rule."]},"next-16-changes":{"kind":"lanes","lanes":["Next.js 15","Next.js 16"],"steps":[{"put":[["webpack","middleware.js","params.id","experimental ppr","next lint"],[]],"say":"This is how it was in Next.js 15."},{"put":[["params.id","experimental ppr","next lint"],["+ Turbopack","+ proxy.js"]],"say":"Turbopack is the default. middleware has a new name."},{"put":[["experimental ppr","next lint"],["+ Turbopack","+ proxy.js","+ await params"]],"say":"Reading params without await does not work any more."},{"put":[["! webpack","! middleware.js","! params.id","! experimental ppr","! next lint"],["+ Turbopack","+ proxy.js","+ await params","+ cache​Components","+ eslint"]],"say":"Left is old. Right is the new way, line by line."}]},"next-cache-components":{"kind":"nest","tree":"Page(Menu,Product,Suspense(Cart))","steps":[{"good":["Menu","Product"],"wait":["Suspense"],"off":["Cart"],"tag":{"Menu":"fixed","Product":"'use cache'","Suspense":"fallback"},"say":"At build: fixed parts, cached parts and fallbacks make the shell."},{"good":["Page","Menu","Product"],"wait":["Suspense"],"off":["Cart"],"tag":{"Page":"the shell, at once","Suspense":"Loading…"},"say":"A visitor comes and gets this shell at once."},{"good":["Page","Menu","Product"],"now":["Cart"],"tag":{"Cart":"reads cookies"},"say":"The server makes the cart for this person and streams it in."},{"good":["Page","Menu","Product"],"now":["Suspense","Cart"],"tag":{"Suspense":"border","Cart":"comes later"},"say":"Green comes at once. Blue is fresh for this person and comes later."}]},"next-use-cache":{"kind":"lanes","lanes":["Calls","Cache","Database"],"code":"async function getPost(id) {\n  'use cache'\n  cacheLife('hours')\n  return db.post(id)\n}","steps":[{"line":1,"put":[["getPost(1)"],[],[]],"say":"First call. The cache is empty."},{"line":4,"put":[["getPost(1)"],[],["! query for 1"]],"say":"So the function runs and asks the database."},{"line":2,"put":[["getPost(1) again"],["+ 1: post one"],[]],"say":"Same input: the result comes from the cache. No query."},{"line":4,"put":[["getPost(2)"],["+ 1: post one"],["! query for 2"]],"say":"New input: the function runs again."},{"line":2,"put":[["getPost(1)","getPost(1) again","getPost(2)"],["+ 1: post one","+ 2: post two"],["+ only 2 queries"]],"say":"Three calls, two queries. Each input has its own stored result."}],"lines":["\u003cb class=\"k\">async\u003c/b> \u003cb class=\"k\">function\u003c/b> getPost(id) {","  \u003cspan class=\"s\">&#39;use cache&#39;\u003c/span>","  cacheLife(\u003cspan class=\"s\">&#39;hours&#39;\u003c/span>)","  \u003cb class=\"k\">return\u003c/b> db.post(id)","}"]},"next-cache-life":{"kind":"time","end":10,"rows":[{"name":"Browser","bars":[[0,2,"No ask","good"],[2,10,"Asks the server","now"]]},{"name":"Server","bars":[[0,5,"Stored result","good"],[5,8,"Old + renew","wait"],[8,10,"Wait","bad"]]}],"marks":[[2,"stale 5 min","now"],[5,"revalidate 1 h","wait"],[8,"expire 1 day","bad"]],"steps":[{"at":2,"say":"stale: for 5 minutes the browser does not ask the server."},{"at":5,"say":"Until revalidate, the server gives the stored result."},{"at":8,"say":"After 1 hour: you get the old one, and a new one is made."},{"at":10,"say":"After expire, you wait. These are the times of cacheLife('hours')."}]},"next-revalidate":{"kind":"compare","heads":["updateTag","revalidate​Tag","revalidate​Path"],"rows":[["You give","'posts'","'posts', 'max'","'/blog'"],["In a Server Action","yes","yes","yes"],["In route.js","no","yes","yes"],["Next visitor gets","new data","old data, then new","new data"],["Use it when","user saves a form","webhook, blog, shop","one page changed"]],"say":["Two work with a tag. One works with a path.","After a form, all three are possible.","updateTag gives an error outside a Server Action.","With 'max', nobody waits, but the change comes a little later.","Own change: updateTag. A small delay is fine: revalidateTag."]},"next-cache-layers":{"kind":"flow","boxes":[["Browser","visited and prefetched pages"],["Ready page","HTML on disk or a CDN"],["Same render","the same GET fetch runs once"],["Stored data","'use cache' or fetch cache"],["Database","the slow place"]],"steps":[{"at":0,"say":"Is it in the browser? Then there is no request at all."},{"at":1,"say":"Is the page ready? Then the server only sends it."},{"at":2,"say":"Did this render already ask? Then the answer is used again."},{"at":3,"say":"Is the data stored from before? Then the database can rest."},{"at":4,"tone":"bad","say":"Nobody has it? Only now the database works."},{"at":[0,1,2,3],"tone":"good","say":"The first one that has the answer stops the request."}]},"next-auth":{"kind":"nest","tree":"proxy.js(layout.js(page.js(data layer)))","steps":[{"wait":["proxy.js"],"off":["layout.js","page.js","data layer"],"tag":{"proxy.js":"quick look at cookie"},"say":"proxy.js can redirect early. But somebody can get around it."},{"wait":["proxy.js"],"bad":["layout.js"],"off":["page.js","data layer"],"tag":{"layout.js":"does not run again"},"say":"A check in the layout is not done on every page change."},{"wait":["proxy.js"],"bad":["layout.js"],"now":["page.js"],"off":["data layer"],"tag":{"page.js":"asks for the data"},"say":"The page asks the data layer for the user data."},{"wait":["proxy.js"],"bad":["layout.js"],"now":["page.js"],"good":["data layer"],"tag":{"proxy.js":"only a quick look","layout.js":"not safe","page.js":"calls the data layer","data layer":"the real check"},"say":"No check, no data. This is the safe place."}]},"next-security":{"kind":"tree","tree":"Safe app(Data,Server Actions,Secrets,Scripts,Updates)","steps":[{"now":["Data"],"tag":{"Data":"check the user here"},"say":"Check the user where the data is read, not only in proxy.js."},{"good":["Data"],"now":["Server Actions"],"tag":{"Server Actions":"login, rights, input"},"say":"Anybody can call an action. So check inside each one."},{"good":["Data","Server Actions"],"now":["Secrets"],"tag":{"Secrets":"no NEXT_PUBLIC_"},"say":"NEXT_PUBLIC_ and props go to the browser. Keep secrets out."},{"good":["Data","Server Actions","Secrets"],"now":["Scripts"],"tag":{"Scripts":"CSP header"},"say":"A Content Security Policy says which scripts may run."},{"good":["Safe app","Data","Server Actions","Secrets","Scripts","Updates"],"tag":{"Updates":"install fast"},"say":"Five places to protect. No single one is enough."}]},"next-action-security":{"kind":"flow","boxes":[["POST from anybody","your form is not needed"],["Logged in?","read the session"],["Allowed?","does this user own the row?"],["Input valid?","check every field"],["Change the data","return only a little"]],"steps":[{"at":0,"tone":"bad","say":"Anybody can send this request without opening your page."},{"at":1,"say":"First check: who is it?"},{"at":2,"say":"Second check: may this person change this row?"},{"at":3,"say":"Third check: is the input what you expect?"},{"at":4,"tone":"good","say":"Three checks inside the action. Only then change the data."}]},"next-data-leak":{"kind":"lanes","lanes":["Server","Props","Browser can read"],"steps":[{"put":[["name","hash"],[],[]],"say":"The page gets the whole user, with the password hash."},{"put":[[],["name","hash"],[]],"say":"It passes the whole user object to a Client Component."},{"put":[[],[],["name","! hash"]],"say":"Props are inside the page. Everybody can read the hash."},{"put":[["+ hash","+ import 'server-only'"],["only the name"],["+ name"]],"say":"Pass only the name. The rest stays on the server."}]},"next-modal-route":{"kind":"live","html":"\u003cdiv class=\"wins\">\u003cdiv class=\"area win click\">\u003cdiv class=\"note url\">\u003cspan class=\"home\">example.com/\u003c/span>\u003cspan class=\"photo\">example.com/photo/7\u003c/span>\u003c/div>\u003cdiv class=\"grid\">\u003cdiv class=\"box\">5\u003c/div>\u003cdiv class=\"box\">6\u003c/div>\u003cdiv class=\"box\">7\u003c/div>\u003cdiv class=\"box\">8\u003c/div>\u003cdiv class=\"box\">9\u003c/div>\u003cdiv class=\"box\">10\u003c/div>\u003c/div>\u003cdiv class=\"box hot modal\">Photo 7\u003c/div>\u003cdiv class=\"note file\">@modal/(.)photo/[id]\u003c/div>\u003c/div>\u003cdiv class=\"area win fresh\">\u003cdiv class=\"note url\">example.com/photo/7\u003c/div>\u003cdiv class=\"box hot full\">Photo 7\u003c/div>\u003cdiv class=\"note file\">photo/[id]/page.js\u003c/div>\u003c/div>\u003c/div>","css":".wins{display:flex;gap:12px;justify-content:center;width:100%}.win{position:relative;flex:1 1 0;min-width:0;max-width:300px;height:210px;box-sizing:border-box;padding:8px;display:flex;flex-direction:column;gap:6px;overflow:hidden}.note{margin:0;font-size:11px;line-height:1.3;overflow-wrap:anywhere}.grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:6px}.grid .box,.full,.modal{margin:0;padding:0;width:auto;height:auto;min-width:0;min-height:0;display:flex;align-items:center;justify-content:center}.full{flex:1}.modal{position:absolute;left:18%;right:18%;top:32%;height:42%}","options":[{"name":"1. Gallery","css":".fresh,.modal,.photo,.click .file{display:none}","say":"The gallery is open. The @modal slot is empty."},{"name":"2. Click photo 7","css":".fresh,.home{display:none}.grid{opacity:.35}","say":"The URL changes, but the photo opens over the gallery."},{"name":"3. Refresh","css":".click{display:none}","say":"After a refresh, the normal photo page opens."},{"name":"Both","css":".home{display:none}.grid{opacity:.35}","say":"Same URL. Left: after a click. Right: after a refresh."}]},"next-not-found":{"kind":"time","end":10,"rows":[{"name":"No streaming","bars":[[0,5,"Look for the post","now"],[5,10,"404 + not-found","good"]]},{"name":"Streaming","bars":[[0,1.5,"200","wait"],[1.5,5,"Look for it","now"],[5,10,"not-found + noindex","wait"]]}],"marks":[[5,"notFound()","bad"]],"steps":[{"at":1.5,"say":"With streaming, the server sends the first part with status 200."},{"at":5,"say":"The post does not exist. The page calls notFound()."},{"at":10,"say":"Both show not-found.js. But a sent status cannot change."}]},"next-many-servers":{"kind":"lanes","lanes":["Server A","Server B","Shared by both"],"steps":[{"put":[["A: old price"],["B: old price"],[]],"say":"Each server has its own cache."},{"put":[["+ A: new price"],["! B: old price"],[]],"say":"revalidateTag runs on A. B does not know about it."},{"put":[["A asks the store"],["B asks the store"],["+ new price (Redis)"]],"say":"A cache handler puts the cache in one shared place."},{"put":[["+ A: new price"],["+ B: new price"],["+ cache in Redis","+ secret key","+ version id"]],"say":"Share the cache and the key, and give each version a deploymentId."}]},"next-slow-page":{"kind":"tree","tree":"Slow page(First answer late(Cache or stream),Main picture late(Small and early),Clicks are slow(Less JavaScript))","steps":[{"now":["Slow page"],"tag":{"Slow page":"measure first"},"say":"Measure first, with a production build. What is slow?"},{"bad":["First answer late"],"good":["Cache or stream"],"tag":{"First answer late":"TTFB"},"say":"The server waits for data. Cache it, or stream with Suspense."},{"bad":["Main picture late"],"good":["Small and early"],"tag":{"Main picture late":"LCP"},"say":"The picture is big or starts late. Use Image and load it early."},{"bad":["Clicks are slow"],"good":["Less JavaScript"],"tag":{"Clicks are slow":"INP"},"say":"Too much JavaScript. Move 'use client' down, load parts later."},{"bad":["First answer late","Main picture late","Clicks are slow"],"good":["Cache or stream","Small and early","Less JavaScript"],"say":"Three kinds of slow. Each one has its own fix."}]},"next-bundle":{"kind":"lanes","lanes":["Server only","Browser: at start","Browser: later"],"steps":[{"put":[[],["page","date library","small menu","chart library"],[]],"say":"'use client' is on the page. The browser gets everything."},{"put":[["+ page","+ date library"],["small menu","chart library"],[]],"say":"Move 'use client' to the menu. The date library stays on the server."},{"put":[["+ page","+ date library"],["small menu"],["chart library"]],"say":"next/dynamic loads the chart only when it is opened."},{"put":[["+ page","+ date library"],["+ small menu"],["+ chart library"]],"say":"At the start, the browser gets only the small menu."}]},"next-migrate":{"kind":"lanes","lanes":["pages (old)","app (new)"],"steps":[{"put":[["_app.js","next/head","getServer​SideProps","getStaticPaths","pages/api"],[]],"say":"These are the parts of the old router."},{"put":[["getServer​SideProps","getStaticPaths","pages/api"],["+ layout.js","+ metadata"]],"say":"First the frame: the root layout and metadata."},{"put":[["pages/api"],["+ layout.js","+ metadata","+ async page","+ generate​StaticParams"]],"say":"Then the pages, one by one, with their data."},{"put":[["_app.js","next/head","getServer​SideProps","getStaticPaths","pages/api"],["+ layout.js","+ metadata","+ async page","+ generate​StaticParams","+ route.js"]],"say":"Each old part has a new one, line by line."}]}}}</script>
+<script src="assets/board.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

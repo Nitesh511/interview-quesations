@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19 TypeScript interview questions with pictures | Interview Board</title>
+<meta name="description" content="TypeScript interview questions from basic to hard: Types, generics, narrowing. Every answer is a picture that plays step by step.">
+<meta name="author" content="Nitesh Karki">
+<meta property="og:title" content="19 TypeScript interview questions with pictures | Interview Board">
+<meta property="og:description" content="TypeScript interview questions from basic to hard: Types, generics, narrowing. Every answer is a picture that plays step by step.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('interview-board-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="topic">
+<a class="skip" href="#main">Go to the content</a>
+<header class="top">
+<a class="brand" href="index.html">Interview Board</a>
+<nav class="top-nav" id="top-nav" aria-label="Main">
+<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: TypeScript</button><noscript><a href="index.html#topics">Topics</a></noscript>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html" aria-current="page">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+</nav>
+<button class="theme" type="button" aria-label="Change to dark"></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
+</header>
+<main id="main" tabindex="-1" style="outline:0">
+<div class="learn">
+<div class="learn-head"><h1>TypeScript</h1><p data-known>19 questions</p><span class="known-line" style="--done:0"></span><button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All questions</button></div>
+<nav class="q-list" id="q-list" aria-label="TypeScript questions">
+<div class="q-find"><label class="find"><span class="sr">Search the questions</span><input class="field" type="search" placeholder="Search 19 questions" autocomplete="off"></label><fieldset class="seg"><legend class="sr">Level</legend><label><input type="radio" name="level" value="" checked><span>All</span></label><label><input type="radio" name="level" value="1"><span>Basic</span></label><label><input type="radio" name="level" value="2"><span>Medium</span></label><label><input type="radio" name="level" value="3"><span>Hard</span></label></fieldset></div>
+<div class="q-scroll"><h3 class="q-group">Basic <span>5</span></h3>
+<ol><li><a class="q-link" href="#ts-why"><span class="q-num">1</span><span>What is TypeScript, and why do teams use it?</span></a></li>
+<li><a class="q-link" href="#ts-runtime"><span class="q-num">2</span><span>What happens to types when the code runs? Can a browser run TypeScript?</span></a></li>
+<li><a class="q-link" href="#ts-inference"><span class="q-num">3</span><span>Do you have to write a type everywhere?</span></a></li>
+<li><a class="q-link" href="#ts-interface-type"><span class="q-num">4</span><span>What is the difference between an interface and a type?</span></a></li>
+<li><a class="q-link" href="#ts-any-unknown"><span class="q-num">5</span><span>What is the difference between any, unknown and never?</span></a></li></ol>
+<h3 class="q-group">Medium <span>10</span></h3>
+<ol><li><a class="q-link" href="#ts-narrowing"><span class="q-num">6</span><span>What is a union type, and what is narrowing?</span></a></li>
+<li><a class="q-link" href="#ts-generics"><span class="q-num">7</span><span>What are generics? Write a function that returns the first item of an array.</span></a></li>
+<li><a class="q-link" href="#ts-utility-types"><span class="q-num">8</span><span>What do Partial, Pick, Omit and Record do?</span></a></li>
+<li><a class="q-link" href="#ts-keyof-typeof"><span class="q-num">9</span><span>What do keyof and typeof do in TypeScript?</span></a></li>
+<li><a class="q-link" href="#ts-enum-union"><span class="q-num">10</span><span>What is an enum? Would you use it, or a union of texts?</span></a></li>
+<li><a class="q-link" href="#ts-as-const"><span class="q-num">11</span><span>What does as const do?</span></a></li>
+<li><a class="q-link" href="#ts-discriminated-union"><span class="q-num">12</span><span>How do you type a state that is loading, has data, or has an error?</span></a></li>
+<li><a class="q-link" href="#ts-react-props"><span class="q-num">13</span><span>How do you type the props of a React component?</span></a></li>
+<li><a class="q-link" href="#ts-api-data"><span class="q-num">14</span><span>How do you use data from an API in a safe way?</span></a></li>
+<li><a class="q-link" href="#ts-strict"><span class="q-num">15</span><span>What does strict do in tsconfig?</span></a></li></ol>
+<h3 class="q-group">Hard <span>4</span></h3>
+<ol><li><a class="q-link" href="#ts-satisfies"><span class="q-num">16</span><span>What is satisfies, and how is it different from a type annotation and from as?</span></a></li>
+<li><a class="q-link" href="#ts-structural"><span class="q-num">17</span><span>TypeScript has a structural type system. What does that mean?</span></a></li>
+<li><a class="q-link" href="#ts-mapped-types"><span class="q-num">18</span><span>What is a mapped type?</span></a></li>
+<li><a class="q-link" href="#ts-conditional-types"><span class="q-num">19</span><span>What are conditional types, and what does infer do?</span></a></li></ol><p class="empty" hidden style="padding-inline:10px"><b>Nothing fits.</b> Try a shorter word or another level.</p></div>
+</nav>
+<div class="q-view">
+<article class="q" id="ts-why">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is TypeScript, and why do teams use it?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/basic-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-why"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You write the same code, with the same mistake.</li><li>TypeScript shows the mistake at once, in the editor.</li><li>In JavaScript, a user finds it first.</li><li>TypeScript finds the mistake before your users do.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">TypeScript is JavaScript with types. It checks the code before it runs, so many mistakes are found in the editor and not by the users. It also gives better suggestions and makes big changes safer. The price is more code to write and one more tool to set up.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> total(price: number, count: number) {
+  <b class="k">return</b> price * count;
+}
+total(100, 2);      <span class="c">// ok</span>
+total(100, <span class="s">&#39;two&#39;</span>);  <span class="c">// error in the editor, before you run it</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">TypeScript does not find every mistake. It checks types, not logic. You still need tests.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>JavaScript with types</li><li>Mistakes are found before the run</li><li>Better suggestions, safer changes</li><li>The price: more code, more setup</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-main btn-next push" href="#ts-runtime">Next</a></div>
+</article>
+<article class="q" id="ts-runtime">
+<h2 class="q-title" tabindex="-1" style="outline:0">What happens to types when the code runs? Can a browser run TypeScript?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/basic-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-runtime"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The type is removed. The value stays.</li><li>An interface leaves nothing behind.</li><li>&quot;as&quot; changes nothing and checks nothing.</li><li>Types are gone when the code runs. An enum is an exception.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Types are only for the check. A build tool removes them, and the browser gets normal JavaScript. A browser cannot run TypeScript. So types cannot check real data at run time, for example the answer of an API.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Node can run simple .ts files directly. It only removes the types and does not check them. You still need tsc for the check.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Types are removed</li><li>The browser gets JavaScript</li><li>No check of real data at run time</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-why">Previous</a><a class="btn btn-main btn-next" href="#ts-inference">Next</a></div>
+</article>
+<article class="q" id="ts-inference">
+<h2 class="q-title" tabindex="-1" style="outline:0">Do you have to write a type everywhere?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-inference"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The value 5 is enough. No type needed.</li><li>const cannot change, so the type is exact.</li><li>A mixed array gets a union.</li><li>Parameters have no value yet. Here you must help.</li><li>Values: it finds the type. Parameters: you write it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">No. TypeScript finds most types from the value. This is called inference. I write types for function parameters, because nothing else tells what they are. I also write them for empty arrays, for state that starts as null, and for data from outside.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> [count, setCount] = useState(0);              <span class="c">// number</span>
+<b class="k">const</b> [user, setUser] = useState&lt;User | null&gt;(null); <span class="c">// help it</span>
+<b class="k">const</b> ids: number[] = [];                           <span class="c">// help it</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The name: inference</li><li>Write types for parameters</li><li>And for null, empty or outside data</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-runtime">Previous</a><a class="btn btn-main btn-next" href="#ts-interface-type">Next</a></div>
+</article>
+<article class="q" id="ts-interface-type">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between an interface and a type?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-interface-type"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>For objects, both work.</li><li>Only type can say &quot;this or that&quot;.</li><li>Two interfaces with one name become one.</li><li>Both can add fields to another type.</li><li>You need a union: type. In other cases both are fine.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both can describe an object. Only a type can also name a union, such as A or B, or a tuple. Only an interface can be written twice, and then both parts are joined. The handbook says: use interface until you need something that only type can do.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">interface</b> User { name: string }
+<b class="k">interface</b> User { age: number }     <span class="c">// joined: name and age</span>
+<b class="k">type</b> Id = string | number;          <span class="c">// only with type</span>
+<b class="k">type</b> Point = [number, number];      <span class="c">// only with type</span>
+<b class="k">interface</b> Admin <b class="k">extends</b> User { role: string }
+<b class="k">type</b> Admin2 = User &amp; { role: string };</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not say that one is faster or better. Say: we choose one and use it everywhere in the project.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Both describe objects</li><li>Only type: unions</li><li>Only interface: written twice, joined</li><li>A clear rule</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-inference">Previous</a><a class="btn btn-main btn-next" href="#ts-any-unknown">Next</a></div>
+</article>
+<article class="q" id="ts-any-unknown">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between any, unknown and never?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/functions.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-any-unknown"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>any and unknown take everything. never takes nothing.</li><li>any lets you do all. unknown says: check first.</li><li>With any, the check is off.</li><li>Unsure about a value? Use unknown, not any.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">any turns the check off, so mistakes are not found. unknown also takes every value, but you must check it before you use it. That is why it is the safe choice. never means that no value is possible, for example after all cases are handled.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">let</b> a: any = <span class="s">&#39;hi&#39;</span>;
+a.foo.bar();            <span class="c">// no error here, crash at run time</span>
+
+<b class="k">let</b> b: unknown = <span class="s">&#39;hi&#39;</span>;
+b.toUpperCase();        <span class="c">// error: check it first</span>
+<b class="k">if</b> (<b class="k">typeof</b> b === <span class="s">&#39;string&#39;</span>) b.toUpperCase(); <span class="c">// ok</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">any spreads. If you read a field of an any value, the result is any too, and the check is off there as well.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>any turns the check off</li><li>unknown: check before use</li><li>never: no value possible</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-interface-type">Previous</a><a class="btn btn-main btn-next" href="#ts-narrowing">Next</a></div>
+</article>
+<article class="q" id="ts-narrowing">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a union type, and what is narrowing?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 6 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/narrowing.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-narrowing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>x has three possible types. You can use none of them yet.</li><li>After this line, null is not possible.</li><li>Inside the if, x is a string. toUpperCase is safe.</li><li>Only number is left, so toFixed is safe.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A union means that a value can have one of several types, such as string or number. Before I use it, I check it with typeof, an if, or in. After the check, TypeScript knows the exact type in that part of the code. This is narrowing.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">if (x) also removes 0 and empty text, not only null. Write x !== null, or x != null for null and undefined.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Union: one of several types</li><li>Check with typeof, if, in</li><li>Then the exact type is known</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-any-unknown">Previous</a><a class="btn btn-main btn-next" href="#ts-generics">Next</a></div>
+</article>
+<article class="q" id="ts-generics">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are generics? Write a function that returns the first item of an array.</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 7 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/generics.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-generics"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>T is an empty place for a type.</li><li>We give numbers. T becomes number.</li><li>We give text. T becomes string.</li><li>One function for all types. What goes in comes out.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A generic is a place for a type that is filled in later, at each call. We call it T. The function works with every type, and the connection between input and output is kept. With any, this connection would be lost.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// T must have an id</span>
+<b class="k">function</b> byId&lt;T <b class="k">extends</b> { id: number }&gt;(list: T[], id: number) {
+  <b class="k">return</b> list.find(item =&gt; item.id === id); <span class="c">// T | undefined</span>
+}
+<b class="k">const</b> [user, setUser] = useState&lt;User | null&gt;(null);</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Use a generic only when the type appears at least two times, for example in the input and in the output. If it appears once, you do not need it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A type that is filled in later</li><li>Works with every type</li><li>Input and output stay connected</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-narrowing">Previous</a><a class="btn btn-main btn-next" href="#ts-utility-types">Next</a></div>
+</article>
+<article class="q" id="ts-utility-types">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do Partial, Pick, Omit and Record do?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 8 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/utility-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-utility-types"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We start with a type that has three fields.</li><li>Partial: every field can be missing. Good for updates.</li><li>Pick: keep only these fields.</li><li>Omit: all fields without these.</li><li>Record: you give the keys and one type for all values.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Partial, Pick and Omit make a new type from another one, so a change in User changes them too. Partial makes all fields optional. Pick keeps the fields that you name, and Omit removes them. Record makes an object type from keys and one value type.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">type</b> User = { id: number; name: string; password: string };
+<b class="k">function</b> update(id: number, change: Partial&lt;User&gt;) {}
+<b class="k">type</b> PublicUser = Omit&lt;User, <span class="s">&#39;password&#39;</span>&gt;;
+
+<b class="k">type</b> Role = <span class="s">&#39;admin&#39;</span> | <span class="s">&#39;guest&#39;</span>;
+<b class="k">const</b> rights: Record&lt;Role, string[]&gt; = {
+  admin: [<span class="s">&#39;all&#39;</span>],
+  guest: [],        <span class="c">// error if you forget one</span>
+};</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Omit does not remove the password from the real data. It only hides it from TypeScript. The server must leave it out.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Partial: all optional</li><li>Pick: keep some</li><li>Omit: remove some</li><li>Record: keys and a value type</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-generics">Previous</a><a class="btn btn-main btn-next" href="#ts-keyof-typeof">Next</a></div>
+</article>
+<article class="q" id="ts-keyof-typeof">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do keyof and typeof do in TypeScript?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 9 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/keyof-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-keyof-typeof"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We start with a value in the code.</li><li>typeof makes a type from the value.</li><li>keyof gives the names of the fields.</li><li>Square brackets give the type of one field.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">typeof in a type takes the type of a real value, so I do not write it twice. keyof gives the names of all fields as a union. Together they make a function safe that reads a field by its name.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> user = { name: <span class="s">&#39;Asha&#39;</span>, age: 30 };
+<b class="k">type</b> User = <b class="k">typeof</b> user;
+<b class="k">type</b> Key = <b class="k">keyof</b> User;            <span class="c">// &#39;name&#39; | &#39;age&#39;</span>
+
+<b class="k">function</b> <b class="k">get</b>&lt;T, K <b class="k">extends</b> <b class="k">keyof</b> T&gt;(obj: T, key: K): T[K] {
+  <b class="k">return</b> obj[key];
+}
+get(user, <span class="s">&#39;age&#39;</span>);  <span class="c">// number</span>
+get(user, <span class="s">&#39;agee&#39;</span>); <span class="c">// error: no such field</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">There are two typeof. In a type, it gives a type. In normal code, typeof user gives the text &#39;object&#39;.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>typeof: from value to type</li><li>keyof: names of the fields</li><li>An example: safe get function</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-utility-types">Previous</a><a class="btn btn-main btn-next" href="#ts-enum-union">Next</a></div>
+</article>
+<article class="q" id="ts-enum-union">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is an enum? Would you use it, or a union of texts?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 10 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/enums.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-enum-union"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Both help you while you type.</li><li>Both stop a wrong value.</li><li>For an enum you must write Direction.Up.</li><li>An enum makes the file bigger.</li><li>Node runs .ts files with unions, but not with enums.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">An enum is a group of named values, and it becomes a real object in JavaScript. A union such as &#39;up&#39; | &#39;down&#39; leaves no code behind and is simpler. Today I use the union, because tools that only remove types cannot run an enum.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">enum</b> Direction { Up = <span class="s">&#39;up&#39;</span>, Down = <span class="s">&#39;down&#39;</span> }
+move(Direction.Up);
+
+<b class="k">type</b> Direction2 = <span class="s">&#39;up&#39;</span> | <span class="s">&#39;down&#39;</span>;
+move2(<span class="s">&#39;up&#39;</span>);
+
+<span class="c">// you need a list at run time too:</span>
+<b class="k">const</b> directions = [<span class="s">&#39;up&#39;</span>, <span class="s">&#39;down&#39;</span>] <b class="k">as</b> <b class="k">const</b>;
+<b class="k">type</b> Direction3 = (<b class="k">typeof</b> directions)[number];</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">An enum without texts uses numbers: 0, 1, 2. If you put a new name in the middle, saved numbers get another meaning.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Enum: a group of named values</li><li>Enum becomes a real object</li><li>The union leaves no code</li><li>A clear choice with a reason</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-keyof-typeof">Previous</a><a class="btn btn-main btn-next" href="#ts-as-const">Next</a></div>
+</article>
+<article class="q" id="ts-as-const">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does as const do?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 11 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-4.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-as-const"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Without it, the type is any list of strings.</li><li>Every text can come in later.</li><li>With as const, the type is exact and locked.</li><li>One list gives you the values and the type.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">as const makes a value read-only and keeps its exact type. [&#39;sm&#39;, &#39;md&#39;] is then not a list of any strings, but exactly &#39;sm&#39; and &#39;md&#39;. So I can make a union type from the list and write the values only once.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> sizes = [<span class="s">&#39;sm&#39;</span>, <span class="s">&#39;md&#39;</span>, <span class="s">&#39;lg&#39;</span>] <b class="k">as</b> <b class="k">const</b>;
+<b class="k">type</b> Size = (<b class="k">typeof</b> sizes)[number]; <span class="c">// &#39;sm&#39; | &#39;md&#39; | &#39;lg&#39;</span>
+
+sizes.map(size =&gt; size.toUpperCase()); <span class="c">// the list is real</span>
+<b class="k">const</b> size: Size = <span class="s">&#39;xl&#39;</span>;               <span class="c">// error</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">as const is only a check while you write. At run time the array is not frozen. For that you need Object.freeze.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Read-only</li><li>Keeps the exact type</li><li>Union from a list</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-enum-union">Previous</a><a class="btn btn-main btn-next" href="#ts-discriminated-union">Next</a></div>
+</article>
+<article class="q" id="ts-discriminated-union">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you type a state that is loading, has data, or has an error?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 12 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/narrowing.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-discriminated-union"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Every case has the field status.</li><li>status is &#39;success&#39;: now data exists.</li><li>status is &#39;error&#39;: now message exists, not data.</li><li>Check one field. Then TypeScript knows all the others.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I use a discriminated union. Each case has the same field, for example status, with a different fixed value. When I check status, TypeScript knows which other fields exist. So impossible states, such as data and error together, cannot be written.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">type</b> State =
+  | { status: <span class="s">&#39;loading&#39;</span> }
+  | { status: <span class="s">&#39;success&#39;</span>; data: User }
+  | { status: <span class="s">&#39;error&#39;</span>; message: string };
+
+<b class="k">function</b> view(s: State) {
+  <b class="k">switch</b> (s.status) {
+    <b class="k">case</b> <span class="s">&#39;loading&#39;</span>: <b class="k">return</b> <span class="s">&#39;Please wait&#39;</span>;
+    <b class="k">case</b> <span class="s">&#39;success&#39;</span>: <b class="k">return</b> s.data.name;
+    <b class="k">case</b> <span class="s">&#39;error&#39;</span>: <b class="k">return</b> s.message;
+    <b class="k">default</b>: <b class="k">return</b> s <b class="k">satisfies</b> never; <span class="c">// a case is missing?</span>
+  }
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Many people write { loading: boolean; data?: User; error?: string }. This allows wrong mixes, such as loading and error at the same time.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Same field in every case</li><li>The check tells the other fields</li><li>Impossible states cannot be written</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-as-const">Previous</a><a class="btn btn-main btn-next" href="#ts-react-props">Next</a></div>
+</article>
+<article class="q" id="ts-react-props">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you type the props of a React component?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 13 of 19</span><a class="src" href="https://react.dev/learn/typescript" rel="noopener noreferrer" target="_blank">react.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-react-props"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A normal prop: required.</li><li>The question mark makes it optional.</li><li>ReactNode is everything that React can show.</li><li>One type describes how others use your component.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I write a type for the props and use it in the parameter. A question mark makes a prop optional. For children I use ReactNode, and for functions I write their parameters. For a wrapper of a button I take all its props with ComponentProps.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> <b class="k">type</b> { ComponentProps, ChangeEvent } <b class="k">from</b> <span class="s">&#39;react&#39;</span>;
+
+<b class="k">type</b> ButtonProps = ComponentProps&lt;<span class="s">&#39;button&#39;</span>&gt; &amp; {
+  loading?: boolean;
+};
+<b class="k">function</b> Button({ loading, ...rest }: ButtonProps) {
+  <b class="k">const</b> off = loading || rest.disabled;
+  <b class="k">return</b> &lt;button {...rest} disabled={off} /&gt;; <span class="c">// last one wins</span>
+}
+
+<b class="k">const</b> onChange = (e: ChangeEvent&lt;HTMLInputElement&gt;) =&gt;
+  setName(e.target.value);</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Older code uses React.FC&lt;Props&gt;. You do not need it. A normal function with typed props is simpler.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A type for the props</li><li>? makes it optional</li><li>children: ReactNode</li><li>ComponentProps for wrappers</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-discriminated-union">Previous</a><a class="btn btn-main btn-next" href="#ts-api-data">Next</a></div>
+</article>
+<article class="q" id="ts-api-data">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you use data from an API in a safe way?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 14 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/narrowing.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-api-data"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>json() gives any. A wrong field is not found.</li><li>We call it unknown. Now a check is necessary.</li><li>The type guard looks at the real data.</li><li>Only checked data becomes a User.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The data can be different from my type, and TypeScript cannot see that at run time. So I treat it as unknown and check it with a type guard, a function that returns data is User. A library such as Zod can do this check.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> isUser(x: unknown): x <b class="k">is</b> User {
+  <b class="k">return</b> <b class="k">typeof</b> x === <span class="s">&#39;object&#39;</span> &amp;&amp; x !== null
+    &amp;&amp; <span class="s">&#39;name&#39;</span> <b class="k">in</b> x &amp;&amp; <b class="k">typeof</b> x.name === <span class="s">&#39;string&#39;</span>;
+}
+
+<b class="k">const</b> data: unknown = <b class="k">await</b> res.json();
+<b class="k">if</b> (!isUser(data)) <b class="k">throw</b> <b class="k">new</b> Error(<span class="s">&#39;Wrong data&#39;</span>);
+data.name; <span class="c">// string, really checked</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">const user = data as User is only a promise to TypeScript. It checks nothing. If the API changes, your page crashes later.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Types do not check at run time</li><li>Start with unknown</li><li>A type guard: x is User</li><li>Or a library, such as Zod</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-react-props">Previous</a><a class="btn btn-main btn-next" href="#ts-strict">Next</a></div>
+</article>
+<article class="q" id="ts-strict">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does strict do in tsconfig?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 15 of 19</span><a class="src" href="https://www.typescriptlang.org/tsconfig/strict.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-strict"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>find can fail. Only strict tells you.</li><li>Without strict, the user of the page finds the crash.</li><li>strict finds both mistakes before the code runs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">strict turns on a group of careful checks. Two important ones: null and undefined are not allowed where you do not expect them, and a parameter without a type is an error. Since TypeScript 6 it is on by default.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> user = users.find(u =&gt; u.id === 9);
+user?.name;                      <span class="c">// ask first</span>
+<b class="k">if</b> (!user) <b class="k">return</b> null;          <span class="c">// or leave early</span>
+user.name;                       <span class="c">// now it is safe</span>
+user!.name;                      <span class="c">// turns the check off: avoid</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The ! after a value does not check anything. It only tells TypeScript to be quiet.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A group of careful checks</li><li>null and undefined are checked</li><li>Parameters need a type</li><li>On by default since version 6</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-api-data">Previous</a><a class="btn btn-main btn-next" href="#ts-satisfies">Next</a></div>
+</article>
+<article class="q" id="ts-satisfies">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is satisfies, and how is it different from a type annotation and from as?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 16 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-9.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-satisfies"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>as does not find the wrong name.</li><li>as also accepts an object with a missing field.</li><li>Only satisfies does both: it checks, and keeps the detail.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">satisfies checks a value against a type, but keeps the exact type of the value. A normal annotation with a colon also checks, but then only the wide type is known. as does not really check. It can hide a mistake.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">type</b> Colours = Record&lt;string, string | number[]&gt;;
+
+<b class="k">const</b> a: Colours = { red: <span class="s">&#39;#f00&#39;</span>, blue: [0, 0, 255] };
+a.red.toUpperCase(); <span class="c">// error: maybe number[]</span>
+
+<b class="k">const</b> b = { red: <span class="s">&#39;#f00&#39;</span>, blue: [0, 0, 255] } <b class="k">satisfies</b> Colours;
+b.red.toUpperCase(); <span class="c">// ok: string</span>
+b.green;             <span class="c">// error: no such field</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Checks against a type</li><li>Keeps the exact type</li><li>The colon gives the wide type</li><li>as can hide mistakes</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-strict">Previous</a><a class="btn btn-main btn-next" href="#ts-structural">Next</a></div>
+</article>
+<article class="q" id="ts-structural">
+<h2 class="q-title" tabindex="-1" style="outline:0">TypeScript has a structural type system. What does that mean?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 17 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/type-compatibility.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-structural"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Point needs only x.</li><li>The name does not matter. x is there, so it fits.</li><li>The exception: a new object with an extra field.</li><li>The shape decides, not the name of the type.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">TypeScript compares the shape, not the name. If a value has all needed fields with the right types, it fits, even when it has more fields. There is one exception: when you write a new object directly, extra fields are an error, because this is often a typing mistake.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">So UserId and OrderId are the same for TypeScript when both are numbers. You can mix them by mistake and get no error.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Compares the shape, not the name</li><li>More fields are allowed</li><li>Exception: a new object written directly</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-satisfies">Previous</a><a class="btn btn-main btn-next" href="#ts-mapped-types">Next</a></div>
+</article>
+<article class="q" id="ts-mapped-types">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a mapped type?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 18 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/mapped-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-mapped-types"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>We start with a type with two fields.</li><li>The loop takes the first key.</li><li>It makes a new field. Then the next key.</li><li>Same keys, new types. A loop over types.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A mapped type is like a loop over the keys of a type. For each key it makes a field in a new type. So I can change all fields in one step, for example make them optional or boolean. Partial and Readonly are made this way.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">type</b> MyPartial&lt;T&gt; = { [K <b class="k">in</b> <b class="k">keyof</b> T]?: T[K] };
+<b class="k">type</b> MyReadonly&lt;T&gt; = { <b class="k">readonly</b> [K <b class="k">in</b> <b class="k">keyof</b> T]: T[K] };
+<b class="k">type</b> MyPick&lt;T, K <b class="k">extends</b> <b class="k">keyof</b> T&gt; = { [P <b class="k">in</b> K]: T[P] };
+
+<span class="c">// change the names too</span>
+<b class="k">type</b> Getters&lt;T&gt; = {
+  [K <b class="k">in</b> <b class="k">keyof</b> T &amp; string <b class="k">as</b> <span class="s">`get</span><b class="k">${</b>Capitalize&lt;K&gt;<b class="k">}</b><span class="s">`</span>]: () =&gt; T[K]
+};  <span class="c">// { getName: () =&gt; string; getAge: () =&gt; number }</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A loop over the keys</li><li>Makes a new type</li><li>Partial and Readonly use it</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-structural">Previous</a><a class="btn btn-main btn-next" href="#ts-conditional-types">Next</a></div>
+</article>
+<article class="q" id="ts-conditional-types">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are conditional types, and what does infer do?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 19 of 19</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/conditional-types.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="ts-conditional-types"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The type asks a question about T.</li><li>Promise&lt;string&gt;: yes. infer U takes the inside: string.</li><li>number: no. The result is number itself.</li><li>An if for types. infer gives the inner part a name.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A conditional type is an if for types: T extends X ? A : B. If T fits X, the result is A, else B. infer takes a part out of the type, for example the type inside a Promise. Awaited and ReturnType are made this way.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">type</b> Unwrap&lt;T&gt; = T <b class="k">extends</b> Promise&lt;<b class="k">infer</b> U&gt; ? U : T;
+<b class="k">type</b> A = Unwrap&lt;Promise&lt;string&gt;&gt;; <span class="c">// string</span>
+<b class="k">type</b> B = Unwrap&lt;number&gt;;          <span class="c">// number</span>
+
+<b class="k">type</b> NoNull&lt;T&gt; = T <b class="k">extends</b> null ? never : T;
+<b class="k">type</b> C = NoNull&lt;string | null&gt;;   <span class="c">// string</span>
+
+<span class="c">// ready to use</span>
+<b class="k">type</b> User = Awaited&lt;ReturnType&lt;<b class="k">typeof</b> loadUser&gt;&gt;;</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With a union, the question is asked for each part alone. NoNull&lt;string | null&gt; asks for string, then for null, and joins the results.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>An if for types</li><li>infer takes a part out</li><li>Known examples</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#ts-mapped-types">Previous</a></div>
+</article>
+</div>
+</div>
+</main>
+<footer class="foot"><p id="save-note">Your progress stays in this browser. Nothing is sent anywhere.</p><p class="maker"><span>Made by Nitesh Karki</span> <a href="https://nitesh-karki.com.np/" rel="noopener noreferrer" target="_blank">nitesh-karki.com.np<span class="sr"> (my website, opens a new tab)</span></a> <a href="https://github.com/Nitesh511" rel="noopener noreferrer" target="_blank">GitHub<span class="sr"> (opens a new tab)</span></a></p></footer>
+<script>window.SITE={"topic":"typescript","name":"TypeScript","pics":{"ts-why":{"kind":"time","end":10,"rows":[{"name":"JavaScript","bars":[[0,3,"you write","now"],[3,7.5,"users open it","wait"],[7.5,10,"it crashes","bad"]]},{"name":"TypeScript","bars":[[0,3,"you write","now"],[3,6,"editor: error","good"],[6,10,"you fix it","good"]]}],"marks":[[3,"A wrong type","bad"]],"steps":[{"at":2,"say":"You write the same code, with the same mistake."},{"at":5,"say":"TypeScript shows the mistake at once, in the editor."},{"at":8,"say":"In JavaScript, a user finds it first."},{"at":10,"say":"TypeScript finds the mistake before your users do."}]},"ts-runtime":{"kind":"lanes","lanes":["You write: app.ts","Browser gets: app.js"],"steps":[{"put":[["let n: number = 5"],["+let n = 5"]],"say":"The type is removed. The value stays."},{"put":[["let n: number = 5","interface User { … }"],["+let n = 5","!nothing"]],"say":"An interface leaves nothing behind."},{"put":[["let n: number = 5","interface User { … }","data as User"],["+let n = 5","!nothing","!data, not checked"]],"say":"\"as\" changes nothing and checks nothing."},{"put":[["let n: number = 5","interface User { … }","data as User","enum Size { … }"],["+let n = 5","!nothing","!data, not checked","a real object"]],"say":"Types are gone when the code runs. An enum is an exception."}]},"ts-inference":{"kind":"lanes","lanes":["Your code","TypeScript knows"],"code":"let age = 5;\nconst size = 'md';\nconst list = [1, 'a'];\nfunction add(a, b) { }\nfunction add2(a: number, b: number) { }","steps":[{"line":1,"put":[["let age"],["+number"]],"say":"The value 5 is enough. No type needed."},{"line":2,"put":[["let age","const size"],["+number","+only 'md'"]],"say":"const cannot change, so the type is exact."},{"line":3,"put":[["let age","const size","list"],["+number","+only 'md'","+(string | number)[ ]"]],"say":"A mixed array gets a union."},{"line":4,"put":[["let age","const size","list","parameters"],["+number","+only 'md'","+(string | number)[ ]","!error: no type"]],"say":"Parameters have no value yet. Here you must help."},{"line":5,"put":[["let age","const size","list","parameters"],["+number","+only 'md'","+(string | number)[ ]","+number: you write it"]],"say":"Values: it finds the type. Parameters: you write it."}],"lines":["\u003cb class=\"k\">let\u003c/b> age = 5;","\u003cb class=\"k\">const\u003c/b> size = \u003cspan class=\"s\">&#39;md&#39;\u003c/span>;","\u003cb class=\"k\">const\u003c/b> list = [1, \u003cspan class=\"s\">&#39;a&#39;\u003c/span>];","\u003cb class=\"k\">function\u003c/b> add(a, b) { }","\u003cb class=\"k\">function\u003c/b> add2(a: number, b: number) { }"]},"ts-interface-type":{"kind":"compare","heads":["interface","type"],"rows":[["Shape of an object","yes","yes"],["Union: A | B","no","yes"],["Same name twice","joined together","error"],["Build on another one","extends","&"],["A class can implement it","yes","yes"]],"say":["For objects, both work.","Only type can say \"this or that\".","Two interfaces with one name become one.","Both can add fields to another type.","You need a union: type. In other cases both are fine."]},"ts-any-unknown":{"kind":"compare","heads":["any","unknown","never"],"rows":[["Which values fit","all","all","none"],["You can use it at once","yes","no","no"],["TypeScript protects you","no","yes","yes"],["Use it for","old code only","data from outside","impossible cases"]],"say":["any and unknown take everything. never takes nothing.","any lets you do all. unknown says: check first.","With any, the check is off.","Unsure about a value? Use unknown, not any."]},"ts-narrowing":{"kind":"lanes","lanes":["x can still be","Not possible now"],"code":"function show(x: string | number | null) {\n  if (x === null) return '';\n  if (typeof x === 'string') {\n    return x.toUpperCase();\n  }\n  return x.toFixed(2);\n}","steps":[{"line":1,"put":[["string","number","null"],[]],"say":"x has three possible types. You can use none of them yet."},{"line":2,"put":[["string","number"],["null"]],"say":"After this line, null is not possible."},{"line":[3,4],"put":[["+string"],["null","number"]],"say":"Inside the if, x is a string. toUpperCase is safe."},{"line":6,"put":[["+number"],["null","string"]],"say":"Only number is left, so toFixed is safe."}],"lines":["\u003cb class=\"k\">function\u003c/b> show(x: string | number | null) {","  \u003cb class=\"k\">if\u003c/b> (x === null) \u003cb class=\"k\">return\u003c/b> \u003cspan class=\"s\">&#39;&#39;\u003c/span>;","  \u003cb class=\"k\">if\u003c/b> (\u003cb class=\"k\">typeof\u003c/b> x === \u003cspan class=\"s\">&#39;string&#39;\u003c/span>) {","    \u003cb class=\"k\">return\u003c/b> x.toUpperCase();","  }","  \u003cb class=\"k\">return\u003c/b> x.toFixed(2);","}"]},"ts-generics":{"kind":"lanes","lanes":["You give","T becomes","You get"],"code":"function first\u003cT>(list: T[]): T | undefined {\n  return list[0];\n}\nfirst([1, 2]);\nfirst(['a', 'b']);\nfirst([user]);","steps":[{"line":1,"put":[["T[ ]"],["T: open"],["T"]],"say":"T is an empty place for a type."},{"line":4,"put":[["[1, 2]"],["+number"],["+a number"]],"say":"We give numbers. T becomes number."},{"line":5,"put":[["[1, 2]","['a', 'b']"],["+number","+string"],["+a number","+a string"]],"say":"We give text. T becomes string."},{"line":6,"put":[["[1, 2]","['a', 'b']","[user]"],["+number","+string","+User"],["+a number","+a string","+a User"]],"say":"One function for all types. What goes in comes out."}],"lines":["\u003cb class=\"k\">function\u003c/b> first&lt;T&gt;(list: T[]): T | undefined {","  \u003cb class=\"k\">return\u003c/b> list[0];","}","first([1, 2]);","first([\u003cspan class=\"s\">&#39;a&#39;\u003c/span>, \u003cspan class=\"s\">&#39;b&#39;\u003c/span>]);","first([user]);"]},"ts-utility-types":{"kind":"compare","heads":["id","name","password"],"rows":[["User","yes","yes","yes"],["Partial\u003cUser>","optional","optional","optional"],["Pick\u003cUser, 'name'>","no","yes","no"],["Omit\u003cUser, 'password'>","yes","yes","no"],["Record\u003c'id' | 'name', string>","string","string","no"]],"say":["We start with a type that has three fields.","Partial: every field can be missing. Good for updates.","Pick: keep only these fields.","Omit: all fields without these.","Record: you give the keys and one type for all values."]},"ts-keyof-typeof":{"kind":"flow","boxes":[["const user = { … }","a real value: name 'Asha', age 30"],["typeof user","{ name: string; age: number }"],["keyof","'name' | 'age'"],["User['age']","number"]],"steps":[{"at":0,"say":"We start with a value in the code."},{"at":1,"say":"typeof makes a type from the value."},{"at":2,"say":"keyof gives the names of the fields."},{"at":3,"tone":"good","say":"Square brackets give the type of one field."}]},"ts-enum-union":{"kind":"compare","heads":["enum","'up' | 'down'"],"rows":[["Editor suggests the values","yes","yes"],["A wrong value is an error","yes","yes"],["You can write 'up' directly","no","yes"],["Code in the JavaScript file","an object","nothing"],["Works if types are only removed","no","yes"]],"say":["Both help you while you type.","Both stop a wrong value.","For an enum you must write Direction.Up.","An enum makes the file bigger.","Node runs .ts files with unions, but not with enums."]},"ts-as-const":{"kind":"lanes","lanes":["Normal array","With as const"],"code":"const a = ['sm', 'md'];\nconst b = ['sm', 'md'] as const;\ntype Size = (typeof b)[number];","steps":[{"line":1,"put":[["type: string[ ]"],[]],"say":"Without it, the type is any list of strings."},{"line":1,"put":[["type: string[ ]","!push('xl') works"],[]],"say":"Every text can come in later."},{"line":2,"put":[["type: string[ ]","!push('xl') works"],["+type: ['sm', 'md']","+push('xl') is an error"]],"say":"With as const, the type is exact and locked."},{"line":3,"put":[["type: string[ ]","!push('xl') works","!Size = string"],["+type: ['sm', 'md']","+push('xl') is an error","+Size = 'sm' | 'md'"]],"say":"One list gives you the values and the type."}],"lines":["\u003cb class=\"k\">const\u003c/b> a = [\u003cspan class=\"s\">&#39;sm&#39;\u003c/span>, \u003cspan class=\"s\">&#39;md&#39;\u003c/span>];","\u003cb class=\"k\">const\u003c/b> b = [\u003cspan class=\"s\">&#39;sm&#39;\u003c/span>, \u003cspan class=\"s\">&#39;md&#39;\u003c/span>] \u003cb class=\"k\">as\u003c/b> \u003cb class=\"k\">const\u003c/b>;","\u003cb class=\"k\">type\u003c/b> Size = (\u003cb class=\"k\">typeof\u003c/b> b)[number];"]},"ts-discriminated-union":{"kind":"tree","tree":"status('loading','success'(data: User),'error'(message: string))","steps":[{"now":["status"],"say":"Every case has the field status."},{"good":["status","'success'","data: User"],"off":["'loading'","'error'","message: string"],"say":"status is 'success': now data exists."},{"good":["status","'error'","message: string"],"off":["'loading'","'success'","data: User"],"say":"status is 'error': now message exists, not data."},{"now":["status"],"good":["'loading'","'success'","'error'","data: User","message: string"],"tag":{"status":"check this first"},"say":"Check one field. Then TypeScript knows all the others."}]},"ts-react-props":{"kind":"lanes","lanes":["In the type","What it means"],"code":"type Props = {\n  label: string;\n  size?: 'sm' | 'md';\n  children: ReactNode;\n  onSelect: (id: number) => void;\n};\nfunction Card({ label, size = 'md' }: Props) {}","steps":[{"line":2,"put":[["label: string"],["+you must give it"]],"say":"A normal prop: required."},{"line":3,"put":[["label: string","size?: 'sm' | 'md'"],["+you must give it","+can be left out"]],"say":"The question mark makes it optional."},{"line":4,"put":[["label: string","size?: 'sm' | 'md'","children: ReactNode"],["+you must give it","+can be left out","+text, JSX or null"]],"say":"ReactNode is everything that React can show."},{"line":5,"put":[["label: string","size?: 'sm' | 'md'","children: ReactNode","onSelect: (id) => void"],["+you must give it","+can be left out","+text, JSX or null","+a function, gets an id"]],"say":"One type describes how others use your component."}],"lines":["\u003cb class=\"k\">type\u003c/b> Props = {","  label: string;","  size?: \u003cspan class=\"s\">&#39;sm&#39;\u003c/span> | \u003cspan class=\"s\">&#39;md&#39;\u003c/span>;","  children: ReactNode;","  onSelect: (id: number) =&gt; \u003cb class=\"k\">void\u003c/b>;","};","\u003cb class=\"k\">function\u003c/b> Card({ label, size = \u003cspan class=\"s\">&#39;md&#39;\u003c/span> }: Props) {}"]},"ts-api-data":{"kind":"flow","boxes":[["await res.json( )","type: any, not checked"],["unknown","you cannot use it yet"],["isUser(data)","looks at the real value"],["User","safe to use"]],"steps":[{"at":0,"tone":"bad","say":"json() gives any. A wrong field is not found."},{"at":1,"tone":"wait","say":"We call it unknown. Now a check is necessary."},{"at":2,"say":"The type guard looks at the real data."},{"at":3,"tone":"good","say":"Only checked data becomes a User."}]},"ts-strict":{"kind":"lanes","lanes":["strict: false","strict: true"],"code":"const user = users.find(u => u.id === 9);\nuser.name;\n\nfunction save(data) {}","steps":[{"line":1,"put":[["user: User"],["user: User | undefined"]],"say":"find can fail. Only strict tells you."},{"line":2,"put":[["user: User","!no error, then a crash"],["user: User | undefined","+error: maybe undefined"]],"say":"Without strict, the user of the page finds the crash."},{"line":4,"put":[["user: User","!no error, then a crash","!data: any, no error"],["user: User | undefined","+error: maybe undefined","+error: write a type"]],"say":"strict finds both mistakes before the code runs."}],"lines":["\u003cb class=\"k\">const\u003c/b> user = users.find(u =&gt; u.id === 9);","user.name;","","\u003cb class=\"k\">function\u003c/b> save(data) {}"]},"ts-satisfies":{"kind":"compare","heads":[": Type","as Type","satisfies Type"],"rows":[["Finds a wrong field name","yes","no","yes"],["Finds a missing field","yes","no","yes"],["Keeps the exact type","no","no","yes"]],"say":["as does not find the wrong name.","as also accepts an object with a missing field.","Only satisfies does both: it checks, and keeps the detail."]},"ts-structural":{"kind":"lanes","lanes":["The value","Does it fit Point?"],"code":"type Point = { x: number };\n\nconst big = { x: 1, y: 2 };\nconst a: Point = big;\nconst b: Point = { x: 1, y: 2 };\nconst c: Point = {};","steps":[{"line":1,"put":[["type Point"],["needs x"]],"say":"Point needs only x."},{"line":4,"put":[["type Point","big has x and y"],["needs x","+a fits: x is there"]],"say":"The name does not matter. x is there, so it fits."},{"line":5,"put":[["type Point","big has x and y","new object, x and y"],["needs x","+a fits: x is there","!b: y is extra"]],"say":"The exception: a new object with an extra field."},{"line":6,"put":[["type Point","big has x and y","new object, x and y","empty object"],["needs x","+a fits: x is there","!b: y is extra","!c: x is missing"]],"say":"The shape decides, not the name of the type."}],"lines":["\u003cb class=\"k\">type\u003c/b> Point = { x: number };","","\u003cb class=\"k\">const\u003c/b> big = { x: 1, y: 2 };","\u003cb class=\"k\">const\u003c/b> a: Point = big;","\u003cb class=\"k\">const\u003c/b> b: Point = { x: 1, y: 2 };","\u003cb class=\"k\">const\u003c/b> c: Point = {};"]},"ts-mapped-types":{"kind":"lanes","lanes":["User","K is now","New type"],"code":"type User = { name: string; age: number };\n\ntype Flags\u003cT> = {\n  [K in keyof T]: boolean;\n};\ntype UserFlags = Flags\u003cUser>;","steps":[{"line":1,"put":[["name: string","age: number"],[],[]],"say":"We start with a type with two fields."},{"line":4,"put":[["name: string","age: number"],["name"],[]],"say":"The loop takes the first key."},{"line":4,"put":[["name: string","age: number"],["age"],["+name: boolean"]],"say":"It makes a new field. Then the next key."},{"line":6,"put":[["name: string","age: number"],[],["+name: boolean","+age: boolean"]],"say":"Same keys, new types. A loop over types."}],"lines":["\u003cb class=\"k\">type\u003c/b> User = { name: string; age: number };","","\u003cb class=\"k\">type\u003c/b> Flags&lt;T&gt; = {","  [K \u003cb class=\"k\">in\u003c/b> \u003cb class=\"k\">keyof\u003c/b> T]: boolean;","};","\u003cb class=\"k\">type\u003c/b> UserFlags = Flags&lt;User&gt;;"]},"ts-conditional-types":{"kind":"tree","tree":"T is a Promise?(yes: take U,no: keep T)","steps":[{"now":["T is a Promise?"],"tag":{"T is a Promise?":"Unwrap\u003cT>"},"say":"The type asks a question about T."},{"good":["T is a Promise?","yes: take U"],"off":["no: keep T"],"tag":{"T is a Promise?":"Promise\u003cstring>","yes: take U":"string"},"say":"Promise\u003cstring>: yes. infer U takes the inside: string."},{"good":["T is a Promise?","no: keep T"],"off":["yes: take U"],"tag":{"T is a Promise?":"number","no: keep T":"number"},"say":"number: no. The result is number itself."},{"now":["T is a Promise?"],"good":["yes: take U","no: keep T"],"tag":{"T is a Promise?":"an if for types","yes: take U":"Promise\u003cstring> → string","no: keep T":"number → number"},"say":"An if for types. infer gives the inner part a name."}]}}}</script>
+<script src="assets/board.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

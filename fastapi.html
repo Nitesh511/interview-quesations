@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>40 FastAPI interview questions with pictures | Interview Board</title>
+<meta name="description" content="FastAPI interview questions from basic to hard: Routes, validation, dependencies, tests. Every answer is a picture that plays step by step.">
+<meta name="author" content="Nitesh Karki">
+<meta property="og:title" content="40 FastAPI interview questions with pictures | Interview Board">
+<meta property="og:description" content="FastAPI interview questions from basic to hard: Routes, validation, dependencies, tests. Every answer is a picture that plays step by step.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('interview-board-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="topic">
+<a class="skip" href="#main">Go to the content</a>
+<header class="top">
+<a class="brand" href="index.html">Interview Board</a>
+<nav class="top-nav" id="top-nav" aria-label="Main">
+<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: FastAPI</button><noscript><a href="index.html#topics">Topics</a></noscript>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html" aria-current="page">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+</nav>
+<button class="theme" type="button" aria-label="Change to dark"></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
+</header>
+<main id="main" tabindex="-1" style="outline:0">
+<div class="learn">
+<div class="learn-head"><h1>FastAPI</h1><p data-known>40 questions</p><span class="known-line" style="--done:0"></span><button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All questions</button></div>
+<nav class="q-list" id="q-list" aria-label="FastAPI questions">
+<div class="q-find"><label class="find"><span class="sr">Search the questions</span><input class="field" type="search" placeholder="Search 40 questions" autocomplete="off"></label><fieldset class="seg"><legend class="sr">Level</legend><label><input type="radio" name="level" value="" checked><span>All</span></label><label><input type="radio" name="level" value="1"><span>Basic</span></label><label><input type="radio" name="level" value="2"><span>Medium</span></label><label><input type="radio" name="level" value="3"><span>Hard</span></label></fieldset></div>
+<div class="q-scroll"><h3 class="q-group">Basic <span>11</span></h3>
+<ol><li><a class="q-link" href="#fa-what"><span class="q-num">1</span><span>What is FastAPI, and why would you choose it?</span></a></li>
+<li><a class="q-link" href="#fa-vs-django-flask"><span class="q-num">2</span><span>FastAPI, Django or Flask: what is the difference, and when do you use which?</span></a></li>
+<li><a class="q-link" href="#fa-params"><span class="q-num">3</span><span>How does FastAPI know what is a path, a query and a body parameter?</span></a></li>
+<li><a class="q-link" href="#fa-pydantic"><span class="q-num">4</span><span>How does FastAPI check input data? What does Pydantic do?</span></a></li>
+<li><a class="q-link" href="#fa-response-model"><span class="q-num">5</span><span>What is a response model, and why is it important?</span></a></li>
+<li><a class="q-link" href="#fa-status-codes"><span class="q-num">6</span><span>Which status codes should your API return?</span></a></li>
+<li><a class="q-link" href="#fa-401-403"><span class="q-num">7</span><span>What is the difference between authentication and authorization, and between 401 and 403?</span></a></li>
+<li><a class="q-link" href="#fa-why-fast"><span class="q-num">8</span><span>Why is FastAPI fast? What is it built on?</span></a></li>
+<li><a class="q-link" href="#fa-asgi-wsgi"><span class="q-num">9</span><span>What is the difference between WSGI and ASGI?</span></a></li>
+<li><a class="q-link" href="#fa-routers"><span class="q-num">10</span><span>How do you organise a bigger FastAPI project?</span></a></li>
+<li><a class="q-link" href="#fa-settings"><span class="q-num">11</span><span>Where do you keep settings and secret keys?</span></a></li></ol>
+<h3 class="q-group">Medium <span>20</span></h3>
+<ol><li><a class="q-link" href="#fa-request-path"><span class="q-num">12</span><span>What happens with a request inside FastAPI, from start to answer?</span></a></li>
+<li><a class="q-link" href="#fa-pydantic-v2"><span class="q-num">13</span><span>What changed between Pydantic version 1 and version 2?</span></a></li>
+<li><a class="q-link" href="#fa-patch"><span class="q-num">14</span><span>What is the difference between PUT and PATCH? How do you update only some fields?</span></a></li>
+<li><a class="q-link" href="#fa-depends"><span class="q-num">15</span><span>How does dependency injection work in FastAPI? Why is it useful?</span></a></li>
+<li><a class="q-link" href="#fa-yield"><span class="q-num">16</span><span>What does a dependency with yield do? When does the code after yield run?</span></a></li>
+<li><a class="q-link" href="#fa-async-def"><span class="q-num">17</span><span>When do you write async def, and when a normal def?</span></a></li>
+<li><a class="q-link" href="#fa-background"><span class="q-num">18</span><span>How do you send an email without letting the user wait?</span></a></li>
+<li><a class="q-link" href="#fa-middleware"><span class="q-num">19</span><span>What is middleware, and in which order does it run?</span></a></li>
+<li><a class="q-link" href="#fa-cors"><span class="q-num">20</span><span>The front end gets a CORS error. What is it, and how do you fix it in FastAPI?</span></a></li>
+<li><a class="q-link" href="#fa-errors"><span class="q-num">21</span><span>How do you handle errors in FastAPI?</span></a></li>
+<li><a class="q-link" href="#fa-jwt"><span class="q-num">22</span><span>How does login with OAuth2 and JWT work in FastAPI?</span></a></li>
+<li><a class="q-link" href="#fa-db-session"><span class="q-num">23</span><span>How do you handle database connections when many people use the API?</span></a></li>
+<li><a class="q-link" href="#fa-migrations"><span class="q-num">24</span><span>What are database migrations? How do you add a column in production?</span></a></li>
+<li><a class="q-link" href="#fa-pagination"><span class="q-num">25</span><span>How do you return a long list page by page? What do you do with wrong values?</span></a></li>
+<li><a class="q-link" href="#fa-testing"><span class="q-num">26</span><span>How do you test a FastAPI app without the real database?</span></a></li>
+<li><a class="q-link" href="#fa-lifespan"><span class="q-num">27</span><span>What is the lifespan of an app? Where do you load an AI model or open a client?</span></a></li>
+<li><a class="q-link" href="#fa-upload"><span class="q-num">28</span><span>How do you accept a file upload? What is the difference between bytes and UploadFile?</span></a></li>
+<li><a class="q-link" href="#fa-stream"><span class="q-num">29</span><span>How do you send an answer piece by piece, for example text from an AI model?</span></a></li>
+<li><a class="q-link" href="#fa-websocket"><span class="q-num">30</span><span>When do you use WebSockets, and how do they work in FastAPI?</span></a></li>
+<li><a class="q-link" href="#fa-todo-api"><span class="q-num">31</span><span>How would you build a small to-do API with a login and tests in an interview?</span></a></li></ol>
+<h3 class="q-group">Hard <span>9</span></h3>
+<ol><li><a class="q-link" href="#fa-many-users"><span class="q-num">32</span><span>How do you keep an API fast and safe when many people use it?</span></a></li>
+<li><a class="q-link" href="#fa-n-plus-1"><span class="q-num">33</span><span>What is the N+1 query problem, and how do you fix it?</span></a></li>
+<li><a class="q-link" href="#fa-workers"><span class="q-num">34</span><span>How do you run FastAPI in production? How many workers do you need?</span></a></li>
+<li><a class="q-link" href="#fa-long-job"><span class="q-num">35</span><span>A request starts a job that needs five minutes. How do you build this?</span></a></li>
+<li><a class="q-link" href="#fa-call-services"><span class="q-num">36</span><span>Your endpoint calls two other services. How do you make it fast and safe?</span></a></li>
+<li><a class="q-link" href="#fa-rate-limit"><span class="q-num">37</span><span>How do you limit how many requests one user can send?</span></a></li>
+<li><a class="q-link" href="#fa-cache"><span class="q-num">38</span><span>A database query is slow, but the data does not change often. What do you do?</span></a></li>
+<li><a class="q-link" href="#fa-idempotency"><span class="q-num">39</span><span>A user presses &quot;Pay&quot; two times, or the network repeats the request. How do you avoid paying twice?</span></a></li>
+<li><a class="q-link" href="#fa-last-item"><span class="q-num">40</span><span>Two users buy the last item at the same moment. How do you prevent selling it twice?</span></a></li></ol><p class="empty" hidden style="padding-inline:10px"><b>Nothing fits.</b> Try a shorter word or another level.</p></div>
+</nav>
+<div class="q-view">
+<article class="q" id="fa-what">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is FastAPI, and why would you choose it?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 40</span><a class="src" href="https://fastapi.tiangolo.com/features/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-what"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One line connects the address with your function.</li><li>From the types FastAPI checks and converts the input.</li><li>The same types make the documentation.</li><li>You write types once. FastAPI does the rest.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">FastAPI is a Python framework for building APIs. I write a normal function with type hints. From these types FastAPI checks the input, converts it, turns the answer into JSON, and makes the documentation at /docs. So I write less code and get fewer bugs.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> fastapi <b class="k">import</b> FastAPI
+
+app = FastAPI()
+
+@app.get(<span class="s">&quot;/items/{item_id}&quot;</span>)
+<b class="k">def</b> read(item_id: int, q: str = <span class="s">&quot;&quot;</span>):
+    <b class="k">return</b> {<span class="s">&quot;id&quot;</span>: item_id, <span class="s">&quot;q&quot;</span>: q}
+
+<span class="c"># start it:   fastapi dev main.py</span>
+<span class="c"># open:       http://127.0.0.1:8000/docs</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">FastAPI is not a full website framework. It has no admin page and no database of its own. You choose these parts.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A Python framework for APIs</li><li>Types check the input</li><li>Automatic documentation</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-main btn-next push" href="#fa-vs-django-flask">Next</a></div>
+</article>
+<article class="q" id="fa-vs-django-flask">
+<h2 class="q-title" tabindex="-1" style="outline:0">FastAPI, Django or Flask: what is the difference, and when do you use which?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 40</span><a class="src" href="https://fastapi.tiangolo.com/alternatives/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-vs-django-flask"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Choose by what you build.</li><li>Django uses forms or serializers instead.</li><li>The others need an extra package for this.</li><li>With FastAPI you add SQLAlchemy or SQLModel.</li><li>The admin page is a big reason for Django.</li><li>FastAPI was built on async from the start.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">FastAPI is made for APIs: checks, docs and async are built in. Django is made for full websites and comes with a database layer, login and an admin page. Flask is small, and you add the parts yourself. For an API or an AI service I take FastAPI; for a shop with an admin page, Django.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not say &quot;FastAPI is always better, because it is fast&quot;. In most apps the database is the slow part. Choose by the needs of the project.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>FastAPI: APIs with checks, docs, async</li><li>Django: database layer, login, admin page</li><li>Flask: small, add parts yourself</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-what">Previous</a><a class="btn btn-main btn-next" href="#fa-params">Next</a></div>
+</article>
+<article class="q" id="fa-params">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does FastAPI know what is a path, a query and a body parameter?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body/#request-body-path-query-parameters" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-params"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One request brings three pieces of data.</li><li>item_id is also in the path, so it comes from the path.</li><li>q is a simple type and not in the path: query.</li><li>item is a Pydantic model: JSON body.</li><li>In the path: path. Simple type: query. Model: body.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It looks at the function. A name that is also in the path is a path parameter. A simple type such as int or str that is not in the path is a query parameter. A Pydantic model comes from the JSON body. A parameter with a default value is optional.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Item(BaseModel):
+    name: str
+
+@app.put(<span class="s">&quot;/items/{item_id}&quot;</span>)
+<b class="k">def</b> update(
+    item_id: int,                              <span class="c"># path</span>
+    item: Item,                                <span class="c"># body</span>
+    q: str | None = None,                      <span class="c"># query, optional</span>
+    limit: Annotated[int, Query(le=100)] = 20, <span class="c"># with a rule</span>
+):
+    <b class="k">return</b> {<span class="s">&quot;id&quot;</span>: item_id, <span class="s">&quot;name&quot;</span>: item.name, <span class="s">&quot;limit&quot;</span>: limit}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The order of routes matters. Put /users/me before /users/{user_id}, or &quot;me&quot; is taken as a user id.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Name in the path: path parameter</li><li>Simple type: query parameter</li><li>Pydantic model: body</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-vs-django-flask">Previous</a><a class="btn btn-main btn-next" href="#fa-pydantic">Next</a></div>
+</article>
+<article class="q" id="fa-pydantic">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does FastAPI check input data? What does Pydantic do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body-fields/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-pydantic"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The name fits the rule.</li><li>Text &quot;2.5&quot; is converted to a number.</li><li>Good data reaches your function. Bad data gets a 422 error.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I describe the data as a Pydantic model: a class with typed fields and rules. Before my function runs, Pydantic checks the JSON and converts values, for example &quot;2.5&quot; to a number. If something is wrong, the client gets a 422 answer that names the field, and my function does not run.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>Name = Annotated[str, StringConstraints(
+    strip_whitespace=True, min_length=2)]   <span class="c"># &quot;   &quot; is an error</span>
+
+<b class="k">class</b> Item(BaseModel):
+    name: Name
+    price: float = Field(gt=0)
+
+@app.post(<span class="s">&quot;/items&quot;</span>, status_code=201)
+<b class="k">def</b> create(item: Item):        <span class="c"># item is already checked</span>
+    <b class="k">return</b> item</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">By default Pydantic ignores unknown fields and converts &quot;5&quot; to 5. Use extra=&quot;forbid&quot; and strict=True in model_config if you do not want this.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A model with types and rules</li><li>It checks and converts</li><li>Wrong data gives 422</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-params">Previous</a><a class="btn btn-main btn-next" href="#fa-response-model">Next</a></div>
+</article>
+<article class="q" id="fa-response-model">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a response model, and why is it important?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/response-model/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-response-model"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The database object has everything, also the password hash.</li><li>id is in the model, so it goes out.</li><li>name too.</li><li>The password is not in the model, so it never leaves the server.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is a Pydantic model for the answer. FastAPI sends only the fields of this model. So a password hash that is in the database object does not go to the client by mistake. The model is also shown in the docs.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> UserIn(BaseModel):
+    name: str
+    password: str
+
+<b class="k">class</b> UserOut(BaseModel):
+    id: int
+    name: str
+
+@app.post(<span class="s">&quot;/users&quot;</span>, response_model=UserOut, status_code=201)
+<b class="k">def</b> create(user: UserIn):
+    saved = {<span class="s">&quot;id&quot;</span>: 1, <span class="s">&quot;name&quot;</span>: user.name, <span class="s">&quot;password&quot;</span>: <span class="s">&quot;x9f2&quot;</span>}
+    <b class="k">return</b> saved        <span class="c"># the client gets only id and name</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If your function returns data that does not fit the model, the client gets a 500, not a 422: it is a mistake of the server.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Only the fields of the model are sent</li><li>It protects secret fields</li><li>It is shown in the docs</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-pydantic">Previous</a><a class="btn btn-main btn-next" href="#fa-status-codes">Next</a></div>
+</article>
+<article class="q" id="fa-status-codes">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which status codes should your API return?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/response-status-code/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-status-codes"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>2xx: it worked.</li><li>204 has no body.</li><li>4xx: the client must change something.</li><li>You raise 404 yourself.</li><li>422 comes from FastAPI by itself.</li><li>5xx: you must fix something.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">200 for a normal answer, 201 when something was created, and 204 for success with no content. 4xx means the client made a mistake: 401 not logged in, 403 not allowed, 404 not found, 422 wrong data. 500 means my code has a bug.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>@app.get(<span class="s">&quot;/items/{item_id}&quot;</span>)
+<b class="k">def</b> read(item_id: int):
+    <b class="k">if</b> item_id <b class="k">not</b> <b class="k">in</b> items:
+        <b class="k">raise</b> HTTPException(404, <span class="s">&quot;No such item&quot;</span>)
+    <b class="k">return</b> items[item_id]
+
+@app.delete(<span class="s">&quot;/items/{item_id}&quot;</span>, status_code=204)
+<b class="k">def</b> remove(item_id: int):
+    items.pop(item_id, None)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not return 200 with {&quot;error&quot;: &quot;...&quot;} inside. Clients, caches and monitoring look at the code.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>2xx success, 201 created</li><li>4xx: mistake of the client</li><li>422: wrong data</li><li>5xx: mistake of the server</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-response-model">Previous</a><a class="btn btn-main btn-next" href="#fa-401-403">Next</a></div>
+</article>
+<article class="q" id="fa-401-403">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between authentication and authorization, and between 401 and 403?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 40</span><a class="src" href="https://fastapi.tiangolo.com/how-to/authentication-error-status-code/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-401-403"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A request to a protected address.</li><li>Authentication. No valid token: stop with 401.</li><li>Authorization. Known user without the right: stop with 403.</li><li>401: I do not know you. 403: I know you, but no.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Authentication asks: who are you? If the token is missing or wrong, the answer is 401. Authorization asks: may you do this? If I know the user but the user has no right, the answer is 403. In FastAPI both checks are usually dependencies.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> current_user(token: Annotated[str, Depends(oauth2)]):
+    user = users.get(token)
+    <b class="k">if</b> user <b class="k">is</b> None:
+        <b class="k">raise</b> HTTPException(401, <span class="s">&quot;Please log in&quot;</span>)
+    <b class="k">return</b> user
+
+<b class="k">def</b> admin(user: Annotated[dict, Depends(current_user)]):
+    <b class="k">if</b> user[<span class="s">&quot;role&quot;</span>] != <span class="s">&quot;admin&quot;</span>:
+        <b class="k">raise</b> HTTPException(403, <span class="s">&quot;Only for admins&quot;</span>)
+    <b class="k">return</b> user
+
+@app.delete(<span class="s">&quot;/users/{user_id}&quot;</span>, dependencies=[Depends(admin)])
+<b class="k">def</b> remove(user_id: int): ...</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Also check the owner. A logged-in user must not read /orders/8 when order 8 belongs to another person. This is one of the most common holes in APIs.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Authentication: who are you</li><li>401: token missing or wrong</li><li>Authorization: may you do this</li><li>403: known, but not allowed</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-status-codes">Previous</a><a class="btn btn-main btn-next" href="#fa-why-fast">Next</a></div>
+</article>
+<article class="q" id="fa-why-fast">
+<h2 class="q-title" tabindex="-1" style="outline:0">Why is FastAPI fast? What is it built on?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 40</span><a class="src" href="https://fastapi.tiangolo.com/benchmarks/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-why-fast"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Uvicorn is the server. It takes the request from the network.</li><li>Starlette does the web part: routes, middleware, WebSockets.</li><li>FastAPI adds types. Pydantic checks data, with a Rust core.</li><li>Then your function runs.</li><li>Light, async layers. Waiting requests do not block the others.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">FastAPI stands on Starlette, a light async web framework, and Pydantic, whose core is written in Rust. Uvicorn is the server. While one request waits for the database, the same process can handle other requests. This matters more than the pure speed of the code.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># development: starts again after each change</span>
+fastapi dev main.py
+
+<span class="c"># production</span>
+fastapi run main.py --workers 4
+
+<span class="c"># the same with the server directly</span>
+uvicorn main:app --workers 4</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">FastAPI does not make slow code fast. A slow query stays slow, and heavy calculation blocks the process.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Built on Starlette</li><li>Pydantic has a Rust core</li><li>Async: others run while one waits</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-401-403">Previous</a><a class="btn btn-main btn-next" href="#fa-asgi-wsgi">Next</a></div>
+</article>
+<article class="q" id="fa-asgi-wsgi">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between WSGI and ASGI?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/manually/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-asgi-wsgi"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Three requests come. Each one waits for the database.</li><li>ASGI starts the next one during the waiting. All are done.</li><li>WSGI: one after the other. ASGI: many at a time.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both are rules for how a Python server talks to a Python app. WSGI is the old one: one worker handles one request at a time, start to end. ASGI is async: one worker can handle many requests while they wait, and it supports WebSockets. FastAPI uses ASGI; Flask uses WSGI.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># the smallest ASGI app, without any framework</span>
+<b class="k">async</b> <b class="k">def</b> app(scope, receive, send):
+    <b class="k">if</b> scope[<span class="s">&quot;type&quot;</span>] != <span class="s">&quot;http&quot;</span>:
+        <b class="k">return</b>
+    <b class="k">await</b> send({<span class="s">&quot;type&quot;</span>: <span class="s">&quot;http.response.start&quot;</span>, <span class="s">&quot;status&quot;</span>: 200,
+                <span class="s">&quot;headers&quot;</span>: [(<span class="s">b&quot;content-type&quot;</span>, <span class="s">b&quot;text/plain&quot;</span>)]})
+    <b class="k">await</b> send({<span class="s">&quot;type&quot;</span>: <span class="s">&quot;http.response.body&quot;</span>, <span class="s">&quot;body&quot;</span>: <span class="s">b&quot;hi&quot;</span>})
+
+<span class="c"># start it:  uvicorn main:app</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">WSGI servers can also handle several requests, but with more threads or processes, not with one event loop.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Rules between server and app</li><li>WSGI: one request at a time</li><li>ASGI: many while they wait</li><li>ASGI supports WebSockets</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-why-fast">Previous</a><a class="btn btn-main btn-next" href="#fa-routers">Next</a></div>
+</article>
+<article class="q" id="fa-routers">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you organise a bigger FastAPI project?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/bigger-applications/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-routers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>main.py creates the app. It has almost no code.</li><li>One router for each subject, with its own prefix.</li><li>Each router has its own addresses.</li><li>main.py puts them together. A rule can protect a whole router.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I split it with APIRouter: one file for users, one for items, each with its own prefix and tags. The main file only includes the routers. Checks for a whole group, such as login, are dependencies of the router. Database code goes into its own files.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># routers/items.py</span>
+router = APIRouter(
+    prefix=<span class="s">&quot;/items&quot;</span>,
+    tags=[<span class="s">&quot;items&quot;</span>],
+    dependencies=[Depends(current_user)],   <span class="c"># login for all</span>
+)
+
+@router.get(<span class="s">&quot;&quot;</span>)
+<b class="k">def</b> list_items():
+    <b class="k">return</b> [<span class="s">&quot;pen&quot;</span>]
+
+<span class="c"># main.py</span>
+app = FastAPI()
+app.include_router(router)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A file must not import main.py to get the app. This makes a circular import. Routers know nothing about the app.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>APIRouter for each subject</li><li>Prefix and tags</li><li>The main file includes them</li><li>Dependencies for a whole router</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-asgi-wsgi">Previous</a><a class="btn btn-main btn-next" href="#fa-settings">Next</a></div>
+</article>
+<article class="q" id="fa-settings">
+<h2 class="q-title" tabindex="-1" style="outline:0">Where do you keep settings and secret keys?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/settings/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-settings"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The values live outside the code.</li><li>The class says which values you need, with types.</li><li>Text is converted: &quot;1&quot; becomes True.</li><li>Keys stay out of the code. A missing value stops the start.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">In environment variables, never in the code. pydantic-settings reads them into a class with types. I read them when the app starts, so a missing or wrong value stops it at once. On my computer I use a .env file that is not in git. The endpoint gets the settings as a dependency.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> functools <b class="k">import</b> lru_cache
+<b class="k">from</b> pydantic_settings <b class="k">import</b> BaseSettings, SettingsConfigDict
+
+<b class="k">class</b> Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=<span class="s">&quot;.env&quot;</span>)
+    db_url: str
+    debug: bool = False
+
+@lru_cache                <span class="c"># read only once</span>
+<b class="k">def</b> get_settings():
+    <b class="k">return</b> Settings()
+
+get_settings()            <span class="c"># now, not at the first request</span>
+SettingsDep = Annotated[Settings, Depends(get_settings)]</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A key that was in git once is not secret any more, also when you delete the line. Make a new key.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Environment variables, not code</li><li>pydantic-settings reads and checks them</li><li>.env is not in git</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-routers">Previous</a><a class="btn btn-main btn-next" href="#fa-request-path">Next</a></div>
+</article>
+<article class="q" id="fa-request-path">
+<h2 class="q-title" tabindex="-1" style="outline:0">What happens with a request inside FastAPI, from start to answer?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 12 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/middleware/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-request-path"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The server receives the request.</li><li>Middleware sees every request first.</li><li>The router looks for method and path. Nothing found: 404.</li><li>Dependencies run, input is checked. Wrong input: 422.</li><li>Only now your function runs.</li><li>The answer is filtered and becomes JSON.</li><li>In: all steps in this order. Out: back through the middleware.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Uvicorn receives it and calls the app. It goes through the middleware, then the router finds the right function. FastAPI runs the dependencies and checks the input. Then my function runs. The answer is filtered by the response model, turned into JSON, and goes back through the middleware.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With wrong input your function never runs. So a print in the function shows nothing when the client gets a 422.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Middleware first</li><li>The router finds the function</li><li>Dependencies and input checks</li><li>Response model and JSON at the end</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-settings">Previous</a><a class="btn btn-main btn-next" href="#fa-pydantic-v2">Next</a></div>
+</article>
+<article class="q" id="fa-pydantic-v2">
+<h2 class="q-title" tabindex="-1" style="outline:0">What changed between Pydantic version 1 and version 2?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 13 of 40</span><a class="src" href="https://docs.pydantic.dev/latest/migration/" rel="noopener noreferrer" target="_blank">docs.pydantic.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-pydantic-v2"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Methods of a model now start with model_.</li><li>The same for JSON.</li><li>validate instead of parse.</li><li>There is also @model_validator for several fields.</li><li>model_config = ConfigDict(...).</li><li>For objects from SQLAlchemy.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The core was written again in Rust, so it is much faster, and the methods got new names that start with model_. For example dict() is now model_dump(), and parse_obj() is model_validate(). @validator became @field_validator, and class Config became model_config. FastAPI now needs version 2.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> User(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    name: str
+    email: str
+
+    @field_validator(<span class="s">&quot;email&quot;</span>)
+    @classmethod
+    <b class="k">def</b> small(cls, value: str) -&gt; str:
+        <b class="k">return</b> value.lower()
+
+user = User.model_validate({<span class="s">&quot;name&quot;</span>: <span class="s">&quot;Ana&quot;</span>, <span class="s">&quot;email&quot;</span>: <span class="s">&quot;A@X.COM&quot;</span>})
+print(user.model_dump())
+<span class="c"># {&#39;name&#39;: &#39;Ana&#39;, &#39;email&#39;: &#39;a@x.com&#39;}</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In version 2, &quot;x: str | None&quot; without a default is required. Write &quot;= None&quot; to make it optional.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The core is in Rust and faster</li><li>model_dump, model_validate</li><li>field_validator and model_config</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-request-path">Previous</a><a class="btn btn-main btn-next" href="#fa-patch">Next</a></div>
+</article>
+<article class="q" id="fa-patch">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between PUT and PATCH? How do you update only some fields?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 14 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body-updates/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-patch"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The client sends only the new price.</li><li>PUT replaces everything. What was not sent is lost.</li><li>PATCH, but wrong: the name that was not sent becomes None.</li><li>PUT replaces everything. PATCH with exclude_unset changes only what was sent.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">PUT replaces the whole object. PATCH changes only the fields that were sent. In FastAPI all fields of the update model are optional, and I call model_dump(exclude_unset=True). It returns only the fields that the client really sent, so the others are not replaced by None.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> ItemPatch(BaseModel):
+    name: str | None = None
+    price: float | None = None
+
+@app.patch(<span class="s">&quot;/items/{item_id}&quot;</span>)
+<b class="k">def</b> change(item_id: int, patch: ItemPatch):
+    item = items[item_id]                       <span class="c"># a dict</span>
+    item.update(patch.model_dump(exclude_unset=True))
+    <b class="k">return</b> item</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">exclude_none is not the same. With it, a client can never set a field to null on purpose.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>PUT replaces everything</li><li>PATCH changes only some fields</li><li>exclude_unset=True</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-pydantic-v2">Previous</a><a class="btn btn-main btn-next" href="#fa-depends">Next</a></div>
+</article>
+<article class="q" id="fa-depends">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does dependency injection work in FastAPI? Why is it useful?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 15 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/dependencies/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-depends"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The endpoint says what it needs. It does not create it.</li><li>It needs a user, the settings and a database session.</li><li>get_user needs a token first. So that runs before it.</li><li>FastAPI runs all of them from the bottom to the top.</li><li>You ask, FastAPI delivers. In tests you replace any part.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I write a function that gives something, for example the current user, and ask for it with Depends. FastAPI runs it before the endpoint and passes the result in. A dependency can need other ones. The same one runs only once per request. In tests I can replace it.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>Limit = Annotated[int, Query(le=100)]
+
+<b class="k">def</b> page(skip: int = 0, limit: Limit = 20):
+    <b class="k">return</b> {<span class="s">&quot;skip&quot;</span>: skip, <span class="s">&quot;limit&quot;</span>: limit}
+
+Page = Annotated[dict, Depends(page)]
+
+@app.get(<span class="s">&quot;/items&quot;</span>)
+<b class="k">def</b> list_items(p: Page):       <span class="c"># the same rules</span>
+    <b class="k">return</b> p
+
+@app.get(<span class="s">&quot;/users&quot;</span>)
+<b class="k">def</b> list_users(p: Page):       <span class="c"># used again</span>
+    <b class="k">return</b> p</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Write Depends(get_db), not Depends(get_db()). FastAPI must call the function itself.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A function gives what the endpoint needs</li><li>Depends: FastAPI runs it first</li><li>Runs once per request</li><li>Easy to replace in tests</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-patch">Previous</a><a class="btn btn-main btn-next" href="#fa-yield">Next</a></div>
+</article>
+<article class="q" id="fa-yield">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does a dependency with yield do? When does the code after yield run?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 16 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/#early-exit-and-scope" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-yield"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Before yield: open the session.</li><li>The endpoint works with it.</li><li>function: closed before the answer is sent.</li><li>request, the normal way: closed after the answer was sent.</li><li>function: before the answer. request: after it. lifespan: when the app stops.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Code before yield prepares something, for example a database session. The endpoint uses it. Code after yield cleans up, also after an error. By default it runs after the answer was sent. With scope=&quot;function&quot; it runs before that, and with scope=&quot;lifespan&quot; only when the app stops.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> get_db():
+    db = SessionLocal()
+    <b class="k">try</b>:
+        <b class="k">yield</b> db              <span class="c"># the endpoint uses it</span>
+    <b class="k">except</b> Exception:
+        db.rollback()
+        <b class="k">raise</b>                 <span class="c"># always raise it again</span>
+    <b class="k">finally</b>:
+        db.close()            <span class="c"># always runs</span>
+
+DB = Annotated[Session, Depends(get_db)]</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If you catch an exception in the dependency and do not raise it again, the error is hidden. Always raise it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Before yield: prepare</li><li>After yield: clean up, also after errors</li><li>Normally after the answer was sent</li><li>The scope can change this</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-depends">Previous</a><a class="btn btn-main btn-next" href="#fa-async-def">Next</a></div>
+</article>
+<article class="q" id="fa-async-def">
+<h2 class="q-title" tabindex="-1" style="outline:0">When do you write async def, and when a normal def?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 17 of 40</span><a class="src" href="https://fastapi.tiangolo.com/async/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-async-def"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Three requests come. Each one needs 3 seconds of waiting.</li><li>def and await: all three are done.</li><li>Blocking code in async def: one after the other.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">async def runs in the event loop, so it must never block: I use it with libraries that have await. A normal def runs in a thread pool, so blocking code is safe there. The worst case is async def with blocking code: then all other requests have to wait.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>@app.get(<span class="s">&quot;/bad&quot;</span>)
+<b class="k">async</b> <b class="k">def</b> bad():
+    time.sleep(1)              <span class="c"># blocks the whole server!</span>
+
+@app.get(<span class="s">&quot;/ok&quot;</span>)
+<b class="k">def</b> ok():
+    time.sleep(1)              <span class="c"># runs in a thread</span>
+
+@app.get(<span class="s">&quot;/good&quot;</span>)
+<b class="k">async</b> <b class="k">def</b> good():
+    <b class="k">await</b> asyncio.sleep(1)     <span class="c"># the loop is free</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">requests.get() and a normal SQLAlchemy session block. Use them only in def. In async def use an async HTTP client and AsyncSession.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>async def runs in the event loop</li><li>def runs in a thread pool</li><li>Blocking code in async def stops everything</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-yield">Previous</a><a class="btn btn-main btn-next" href="#fa-background">Next</a></div>
+</article>
+<article class="q" id="fa-background">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you send an email without letting the user wait?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 18 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/background-tasks/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-background"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Both save the order first.</li><li>With a background task the user has the answer now.</li><li>The email is sent after the answer. The user does not wait.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With BackgroundTasks. I add the function to the background tasks and return the answer. FastAPI sends the answer first and then runs the task in the same process. It is only for small jobs. If the server stops, the task is lost. For important or long jobs I use a queue such as Celery.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> send_email(to: str):
+    print(<span class="s">&quot;email to&quot;</span>, to)
+
+@app.post(<span class="s">&quot;/orders&quot;</span>, status_code=201)
+<b class="k">def</b> order(email: str, tasks: BackgroundTasks):
+    <span class="c"># 1. save the order</span>
+    tasks.add_task(send_email, email)   <span class="c"># no brackets here</span>
+    <b class="k">return</b> {<span class="s">&quot;status&quot;</span>: <span class="s">&quot;saved&quot;</span>}          <span class="c"># 2. sent first</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A task gets only one try. If it fails, the user does not see it, so write errors to the log. A queue can try again.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>BackgroundTasks runs after the answer</li><li>Only for small jobs</li><li>Lost when the server stops</li><li>A queue for long or important jobs</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-async-def">Previous</a><a class="btn btn-main btn-next" href="#fa-middleware">Next</a></div>
+</article>
+<article class="q" id="fa-middleware">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is middleware, and in which order does it run?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/middleware/#multiple-middleware-execution-order" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-middleware"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>In: the outer one runs first. It was added last.</li><li>In: then the inner one.</li><li>Then your function makes the answer.</li><li>Out: the answer goes through A first.</li><li>In: B, A, function. Out: A, B. Like the layers of an onion.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Middleware is code around every request. It sees the request on the way in and the response on the way out. I use it for logging, timing and request ids. The middleware that was added last is the outer one: it runs first on the way in and last on the way out.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>@app.middleware(<span class="s">&quot;http&quot;</span>)
+<b class="k">async</b> <b class="k">def</b> timing(request: Request, call_next):
+    start = time.perf_counter()
+    response = <b class="k">await</b> call_next(request)      <span class="c"># go inside</span>
+    seconds = time.perf_counter() - start
+    response.headers[<span class="s">&quot;X-Process-Time&quot;</span>] = <span class="s">f&quot;{seconds:.4f}&quot;</span>
+    <b class="k">return</b> response</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Use a dependency, not middleware, for things that only some addresses need, such as login. Middleware runs for every request.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Runs around every request</li><li>Uses: logging, timing</li><li>The last added is the outer one</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-background">Previous</a><a class="btn btn-main btn-next" href="#fa-cors">Next</a></div>
+</article>
+<article class="q" id="fa-cors">
+<h2 class="q-title" tabindex="-1" style="outline:0">The front end gets a CORS error. What is it, and how do you fix it in FastAPI?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/cors/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-cors"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The page and the API have different addresses.</li><li>For PUT or JSON the browser asks first, with OPTIONS.</li><li>CORSMiddleware answers with the allowed address.</li><li>The server makes the list. The browser obeys it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A browser does not let a page read data from another origin, unless the server allows it. The origin is protocol, domain and port. I add CORSMiddleware with the exact address of the front end in allow_origins. The browser reads this from the response headers.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> fastapi.middleware.cors <b class="k">import</b> CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[<span class="s">&quot;https://shop.example&quot;</span>],  <span class="c"># no / at the end</span>
+    allow_methods=[<span class="s">&quot;GET&quot;</span>, <span class="s">&quot;POST&quot;</span>, <span class="s">&quot;PUT&quot;</span>, <span class="s">&quot;DELETE&quot;</span>],
+    allow_headers=[<span class="s">&quot;Authorization&quot;</span>, <span class="s">&quot;Content-Type&quot;</span>],
+    allow_credentials=True,                  <span class="c"># for cookies</span>
+)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">CORS protects users in a browser, not your server. curl and other programs ignore it, so you still need login checks.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The browser blocks other origins</li><li>The server must allow the origin</li><li>CORSMiddleware with exact addresses</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-middleware">Previous</a><a class="btn btn-main btn-next" href="#fa-errors">Next</a></div>
+</article>
+<article class="q" id="fa-errors">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you handle errors in FastAPI?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/handling-errors/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-errors"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You raise it, FastAPI makes the answer.</li><li>Wrong input: your function does not even run.</li><li>Your own error: one handler for the whole app.</li><li>Expected errors get a clear code. Bugs become 500.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">For expected errors I raise HTTPException with a status code. My business code raises its own exceptions, such as OutOfStock, and one exception handler turns them into an answer. FastAPI makes 422 for wrong input by itself. Everything else becomes a 500, which I write to the log.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> OutOfStock(Exception):
+    <b class="k">pass</b>
+
+@app.exception_handler(OutOfStock)
+<b class="k">async</b> <b class="k">def</b> sold_out(request: Request, exc: OutOfStock):
+    <b class="k">return</b> JSONResponse({<span class="s">&quot;detail&quot;</span>: <span class="s">&quot;Sold out&quot;</span>}, status_code=409)
+
+@app.post(<span class="s">&quot;/buy/{item_id}&quot;</span>)
+<b class="k">def</b> buy(item_id: int):
+    <b class="k">if</b> item_id == 1:
+        <b class="k">raise</b> OutOfStock      <span class="c"># no HTTP in the business code</span>
+    <b class="k">return</b> {<span class="s">&quot;ok&quot;</span>: True}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Never send the text of a real exception to the client. It can show table names, file paths or secrets.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>HTTPException with a status code</li><li>An exception handler for own errors</li><li>422 comes by itself</li><li>Bugs become 500 and go to the log</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-cors">Previous</a><a class="btn btn-main btn-next" href="#fa-jwt">Next</a></div>
+</article>
+<article class="q" id="fa-jwt">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does login with OAuth2 and JWT work in FastAPI?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-jwt"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The user logs in one time.</li><li>FastAPI compares the password with the Argon2 hash.</li><li>It signs a token with the user id and an end time.</li><li>Every request brings the token. FastAPI checks it.</li><li>One login, then a signed token. Wrong or old token: 401.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The user sends name and password once. I compare the password with the stored hash, then return a signed token with the user id and a short expiry time. The client sends this token with every request. A dependency checks signature and time, and gives the user to the endpoint.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>oauth2 = OAuth2PasswordBearer(tokenUrl=<span class="s">&quot;token&quot;</span>)
+
+<b class="k">def</b> make_token(user_id: int) -&gt; str:
+    end = datetime.now(UTC) + timedelta(minutes=15)
+    data = {<span class="s">&quot;sub&quot;</span>: str(user_id), <span class="s">&quot;exp&quot;</span>: end}
+    <b class="k">return</b> jwt.encode(data, KEY, <span class="s">&quot;HS256&quot;</span>)
+
+<b class="k">def</b> current_user(token: Annotated[str, Depends(oauth2)]) -&gt; int:
+    <b class="k">try</b>:
+        data = jwt.decode(token, KEY, algorithms=[<span class="s">&quot;HS256&quot;</span>])
+    <b class="k">except</b> jwt.InvalidTokenError:
+        <b class="k">raise</b> HTTPException(401, <span class="s">&quot;Please log in again&quot;</span>)
+    <b class="k">return</b> int(data[<span class="s">&quot;sub&quot;</span>])</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A JWT is signed, not encrypted: everyone can read it. Put no secrets in it. And you cannot easily take it back, so keep the time short.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Password is compared with a hash</li><li>The server returns a signed token</li><li>Sent with every request</li><li>A dependency checks signature and time</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-errors">Previous</a><a class="btn btn-main btn-next" href="#fa-db-session">Next</a></div>
+</article>
+<article class="q" id="fa-db-session">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you handle database connections when many people use the API?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/sql-databases/#create-a-session-dependency" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-db-session"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The app starts with one engine. It keeps connections open.</li><li>Request 1 opens a session and borrows a connection.</li><li>Request 2 takes the other one. Request 3 has to wait.</li><li>Request 1 ends and gives it back. Request 3 can start.</li><li>One pool for the app. One session for each request.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">One engine for the whole app. It holds a pool of open connections. Each request gets its own session from a dependency with yield, takes a connection from the pool, and gives it back at the end. I never share one session between requests.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>engine = create_engine(DB_URL, pool_size=5, max_overflow=10)
+
+<b class="k">def</b> get_session():
+    <b class="k">with</b> Session(engine) <b class="k">as</b> session:
+        <b class="k">yield</b> session              <span class="c"># closed after the request</span>
+
+SessionDep = Annotated[Session, Depends(get_session)]
+
+@app.get(<span class="s">&quot;/heroes/{hero_id}&quot;</span>)
+<b class="k">def</b> read_hero(hero_id: int, session: SessionDep):
+    hero = session.get(Hero, hero_id)
+    <b class="k">if</b> hero <b class="k">is</b> None:
+        <b class="k">raise</b> HTTPException(404, <span class="s">&quot;Hero not found&quot;</span>)
+    <b class="k">return</b> hero</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Each worker process has its own pool. 8 workers with 15 connections can open 120, and PostgreSQL allows 100 by default. Use small pools or PgBouncer.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One engine with a pool</li><li>One session for each request</li><li>A dependency with yield closes it</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-jwt">Previous</a><a class="btn btn-main btn-next" href="#fa-migrations">Next</a></div>
+</article>
+<article class="q" id="fa-migrations">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are database migrations? How do you add a column in production?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 40</span><a class="src" href="https://alembic.sqlalchemy.org/en/latest/tutorial.html" rel="noopener noreferrer" target="_blank">alembic.sqlalchemy.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-migrations"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Model and table are the same.</li><li>You add a field to the model. The table does not know it.</li><li>Alembic compares both and writes a file. You read it.</li><li>upgrade changes the table. The data stays.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A migration is a small file that changes the tables step by step, and it is in git. With Alembic I change the model, let it create the migration, read the file, and run upgrade before the new version of the app starts. create_all only creates missing tables; it never changes one.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># compare models and tables, write a migration file</span>
+alembic revision --autogenerate -m <span class="s">&quot;add phone&quot;</span>
+
+<span class="c"># read the file in migrations/versions, then</span>
+alembic upgrade head
+
+<span class="c"># go one step back</span>
+alembic downgrade -1</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">If you rename a column, Alembic sees &quot;one removed, one added&quot;, and the data is lost. Always read the file before you run it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A file that changes the tables</li><li>Alembic creates it from the models</li><li>Run it before the new version starts</li><li>create_all does not change tables</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-db-session">Previous</a><a class="btn btn-main btn-next" href="#fa-pagination">Next</a></div>
+</article>
+<article class="q" id="fa-pagination">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you return a long list page by page? What do you do with wrong values?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/query-params-str-validations/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-pagination"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The first page is fast in both ways.</li><li>A late page with offset: the database reads everything before it.</li><li>A cursor starts at the last id. Every page is fast.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With limit and offset as query parameters. Query(ge=1, le=100) stops wrong values with a 422, so nobody can ask for a million rows. Offset gets slow on late pages, because the database reads and drops all earlier rows. For big tables I use a cursor: give me 20 rows after id 5000.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>Limit = Annotated[int, Query(ge=1, le=100)]
+
+@app.get(<span class="s">&quot;/items&quot;</span>)
+<b class="k">def</b> list_items(db: DB, limit: Limit = 20, after: int = 0):
+    query = (
+        select(Item).limit(limit)
+        .where(Item.id &gt; after)      <span class="c"># the cursor</span>
+        .order_by(Item.id)           <span class="c"># always sort</span>
+    )
+    rows = db.scalars(query).all()
+    last = rows[-1].id <b class="k">if</b> rows <b class="k">else</b> None
+    <b class="k">return</b> {<span class="s">&quot;items&quot;</span>: rows, <span class="s">&quot;next&quot;</span>: last}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With a cursor you cannot jump to page 57. For an admin table with page numbers, offset is fine.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>limit and offset as query parameters</li><li>Rules stop wrong values</li><li>Offset is slow on late pages</li><li>A cursor is fast for big tables</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-migrations">Previous</a><a class="btn btn-main btn-next" href="#fa-testing">Next</a></div>
+</article>
+<article class="q" id="fa-testing">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you test a FastAPI app without the real database?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/testing-dependencies/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-testing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Normally the endpoint gets the real database.</li><li>The test writes a replacement into this dict.</li><li>Same endpoint, same code, but a test database.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With pytest and TestClient, which calls the app directly, without a running server. In app.dependency_overrides I replace get_db with a function that gives a test database. The endpoint does not notice it. After the test I clear the overrides.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> fastapi.testclient <b class="k">import</b> TestClient
+
+@pytest.fixture
+<b class="k">def</b> client():
+    app.dependency_overrides[get_db] = <b class="k">lambda</b>: {1: <span class="s">&quot;pen&quot;</span>}
+    <b class="k">with</b> TestClient(app) <b class="k">as</b> c:       <span class="c"># also runs the lifespan</span>
+        <b class="k">yield</b> c
+    app.dependency_overrides.clear()
+
+<b class="k">def</b> test_read(client):
+    answer = client.get(<span class="s">&quot;/items/1&quot;</span>)
+    <b class="k">assert</b> answer.status_code == 200
+    <b class="k">assert</b> client.get(<span class="s">&quot;/items/9&quot;</span>).status_code == 404</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">TestClient(app) without &quot;with&quot; does not run the startup part. TestClient uses the package httpx2; with the older httpx you get a warning.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>TestClient calls the app directly</li><li>dependency_overrides replaces parts</li><li>A test database, not the real one</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-pagination">Previous</a><a class="btn btn-main btn-next" href="#fa-lifespan">Next</a></div>
+</article>
+<article class="q" id="fa-lifespan">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the lifespan of an app? Where do you load an AI model or open a client?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 27 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/lifespan/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-lifespan"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Start: the slow work is done once, before the first request.</li><li>All requests use the same model. Nobody waits for loading.</li><li>Stop: code after yield closes everything.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Lifespan means: code that runs once at the start and once at the stop of the app. There I open connection pools or load an AI model, so requests do not wait for it. Today I use a dependency with scope=&quot;lifespan&quot;. Older code has a lifespan function, or on_event, which is deprecated.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> load_model():
+    model = {<span class="s">&quot;answer&quot;</span>: 42}       <span class="c"># slow: only once</span>
+    <b class="k">yield</b> model
+    model.clear()                <span class="c"># when the app stops</span>
+
+Model = Annotated[dict, Depends(load_model, scope=<span class="s">&quot;lifespan&quot;</span>)]
+
+@app.get(<span class="s">&quot;/predict&quot;</span>)
+<b class="k">def</b> predict(model: Model):
+    <b class="k">return</b> model[<span class="s">&quot;answer&quot;</span>]
+
+<span class="c"># older way, still works: FastAPI(lifespan=my_function)</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">It runs once in each worker process. With 4 workers, a model of 2 GB needs 8 GB of memory.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Runs once at start and once at stop</li><li>For pools, clients, AI models</li><li>Dependency with scope=&quot;lifespan&quot;</li><li>on_event is deprecated</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-testing">Previous</a><a class="btn btn-main btn-next" href="#fa-upload">Next</a></div>
+</article>
+<article class="q" id="fa-upload">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you accept a file upload? What is the difference between bytes and UploadFile?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/request-files/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-upload"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A user uploads a big file.</li><li>With bytes everything goes into memory. Ten users: 5 GB.</li><li>bytes: all in memory. UploadFile: the big part goes to disk.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With bytes the whole file is in memory. With UploadFile only the first megabyte stays in memory; the rest goes to a temporary file on disk, so big files are safe. UploadFile also gives name, type and size. I set a size limit and never trust the file name.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>app = FastAPI(max_body_size=20 * 1024 * 1024)   <span class="c"># 20 MB</span>
+
+@app.post(<span class="s">&quot;/photos&quot;</span>)
+<b class="k">async</b> <b class="k">def</b> upload(file: UploadFile):
+    <b class="k">if</b> file.content_type <b class="k">not</b> <b class="k">in</b> {<span class="s">&quot;image/png&quot;</span>, <span class="s">&quot;image/jpeg&quot;</span>}:
+        <b class="k">raise</b> HTTPException(415, <span class="s">&quot;Only PNG or JPEG&quot;</span>)
+    size = 0
+    <b class="k">while</b> chunk := <b class="k">await</b> file.read(64 * 1024):  <span class="c"># small pieces</span>
+        size += len(chunk)
+    <b class="k">return</b> {<span class="s">&quot;name&quot;</span>: <span class="s">f&quot;{uuid4()}&quot;</span>, <span class="s">&quot;size&quot;</span>: size} <span class="c"># own name</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The client can lie about content_type and file name. Check the real content, and make your own file name. A name like ../../app.py is an attack.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>bytes: all in memory</li><li>UploadFile: big part on disk</li><li>Limit the size</li><li>Do not trust the file name</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-lifespan">Previous</a><a class="btn btn-main btn-next" href="#fa-stream">Next</a></div>
+</article>
+<article class="q" id="fa-stream">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you send an answer piece by piece, for example text from an AI model?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/server-sent-events/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-stream"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>With streaming the user already reads the first words.</li><li>Each new part is sent at once.</li><li>Same total time, but the first words come much earlier.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With streaming. The endpoint uses yield instead of return, and each piece is sent at once. For a browser I use server-sent events with EventSourceResponse. The user sees the first words early, and the server does not keep the whole answer in memory.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> collections.abc <b class="k">import</b> AsyncIterable
+<b class="k">from</b> fastapi.sse <b class="k">import</b> EventSourceResponse
+
+<b class="k">class</b> Part(BaseModel):
+    text: str
+
+@app.get(<span class="s">&quot;/chat&quot;</span>, response_class=EventSourceResponse)
+<b class="k">async</b> <b class="k">def</b> chat() -&gt; AsyncIterable[Part]:
+    <b class="k">for</b> word <b class="k">in</b> [<span class="s">&quot;Hello&quot;</span>, <span class="s">&quot;from&quot;</span>, <span class="s">&quot;the&quot;</span>, <span class="s">&quot;model&quot;</span>]:
+        <b class="k">await</b> asyncio.sleep(0.1)
+        <b class="k">yield</b> Part(text=word)
+
+<span class="c"># in the browser:  new EventSource(&quot;/chat&quot;)</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">After the first piece is sent, the status code is fixed. If an error comes later, you cannot change it to 500. Send an error event instead.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>yield instead of return</li><li>Server-sent events for the browser</li><li>First words come early</li><li>Little memory</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-upload">Previous</a><a class="btn btn-main btn-next" href="#fa-websocket">Next</a></div>
+</article>
+<article class="q" id="fa-websocket">
+<h2 class="q-title" tabindex="-1" style="outline:0">When do you use WebSockets, and how do they work in FastAPI?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 30 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/websockets/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-websocket"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The browser asks once. The connection stays open.</li><li>The browser sends a message.</li><li>The server sends back, with no new request.</li><li>One open connection. Both sides send when they want.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A WebSocket is one connection that stays open, and both sides can send at any time. I use it for chat, games or live editing. In FastAPI I accept the connection, then receive and send in a loop. If only the server sends, server-sent events are simpler.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>@app.websocket(<span class="s">&quot;/ws&quot;</span>)
+<b class="k">async</b> <b class="k">def</b> chat(ws: WebSocket):
+    <b class="k">await</b> ws.accept()
+    <b class="k">try</b>:
+        <b class="k">while</b> True:
+            text = <b class="k">await</b> ws.receive_text()
+            <b class="k">await</b> ws.send_text(<span class="s">f&quot;got {text}&quot;</span>)
+    <b class="k">except</b> WebSocketDisconnect:
+        print(<span class="s">&quot;the user is gone&quot;</span>)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A list of connections in memory works only with one worker. With more workers, send the messages through Redis, so that everyone gets them.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One connection that stays open</li><li>Both sides can send</li><li>For chat, games, live editing</li><li>Only the server sends: SSE is simpler</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-stream">Previous</a><a class="btn btn-main btn-next" href="#fa-todo-api">Next</a></div>
+</article>
+<article class="q" id="fa-todo-api">
+<h2 class="q-title" tabindex="-1" style="outline:0">How would you build a small to-do API with a login and tests in an interview?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 31 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/sql-databases/#update-the-app-with-multiple-models" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-todo-api"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>First the login. It gives a signed token.</li><li>Create: check the title and save it for this user.</li><li>Read: only my own to-dos, and only with a token.</li><li>Change: another user gets 404, as if it does not exist.</li><li>Five endpoints. Each green box and each red box is one test.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I ask what is needed and write down the endpoints. Then I make three models: for the table, for the input and for the output. The login gives a signed token, and a dependency finds the user. Each user can use only their own to-dos. Then I test the good case and the errors of every endpoint.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">def</b> my_todo(todo_id: int, user: Me, db: DB) -&gt; Todo:
+    todo = db.get(Todo, todo_id)
+    <b class="k">if</b> todo <b class="k">is</b> None <b class="k">or</b> todo.user_id != user.id:
+        <b class="k">raise</b> HTTPException(404, <span class="s">&quot;No such to-do&quot;</span>)
+    <b class="k">return</b> todo
+
+Mine = Annotated[Todo, Depends(my_todo)]  <span class="c"># also for DELETE</span>
+@app.patch(<span class="s">&quot;/todos/{todo_id}&quot;</span>, response_model=TodoOut)
+<b class="k">def</b> change(todo: Mine, new: TodoChange, db: DB):
+    sent = new.model_dump(exclude_unset=True)
+    <b class="k">for</b> name <b class="k">in</b> sent:
+        setattr(todo, name, sent[name])
+    db.commit()
+    <b class="k">return</b> todo</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not forget the owner. If the endpoint looks only at the id, every user who is logged in can change the to-dos of all others.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Write down the endpoints first</li><li>Models for table, input and output</li><li>A dependency finds the user</li><li>Test the good case and the errors</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-websocket">Previous</a><a class="btn btn-main btn-next" href="#fa-many-users">Next</a></div>
+</article>
+<article class="q" id="fa-many-users">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you keep an API fast and safe when many people use it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 32 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/concepts/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-many-users"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Many users come. One worker, big queries, no checks.</li><li>Measure. Often the database is slow: add an index and small pages.</li><li>Redis: a cache, a queue for slow jobs, a limit for each user.</li><li>API: more workers. Each one checks the login and the input.</li><li>Every place does one thing for speed and one thing for safety.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I measure first and fix the slowest part. For speed: an index and small pages in the database, a cache, slow jobs in a queue, and then more workers. For safety: HTTPS, a login check on every private endpoint, checked input, queries with parameters, and a limit for each user.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> Order(Base):
+    __tablename__ = <span class="s">&quot;orders&quot;</span>
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(index=True)  <span class="c"># index</span>
+
+Size = Annotated[int, Query(ge=1, le=100)]     <span class="c"># checked input</span>
+
+@app.get(<span class="s">&quot;/orders&quot;</span>, dependencies=[Depends(limit)])  <span class="c"># user limit</span>
+<b class="k">def</b> my_orders(me: Me, db: DB, last: int = 0, size: Size = 20):
+    query = select(Order).where(Order.user_id == me.id)
+    query = query.where(Order.id &gt; last)
+    query = query.order_by(Order.id).limit(size)   <span class="c"># small page</span>
+    <b class="k">return</b> db.scalars(query).all()</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not start with more servers. If one query is slow, ten workers only send the same slow query ten times.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Measure first</li><li>Less work for the database</li><li>Slow jobs in a queue, more workers</li><li>Login, checked input and limits</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-todo-api">Previous</a><a class="btn btn-main btn-next" href="#fa-n-plus-1">Next</a></div>
+</article>
+<article class="q" id="fa-n-plus-1">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the N+1 query problem, and how do you fix it?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 33 of 40</span><a class="src" href="https://docs.sqlalchemy.org/en/21/orm/queryguide/relationships.html" rel="noopener noreferrer" target="_blank">docs.sqlalchemy.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-n-plus-1"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Query 1 loads the authors. Same in both ways.</li><li>selectinload gets all books with one more query. Done.</li><li>Lazy: one more query for each author. 100 authors, 101 queries.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I load a list with one query, and then the ORM runs one more query for each item to load related data. 100 authors make 101 queries. I fix it by loading the related data together: selectinload makes only two queries, joinedload makes one. I find the problem by logging the SQL.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># bad: 1 query, then 1 more for each author</span>
+<b class="k">for</b> author <b class="k">in</b> db.scalars(select(Author)):
+    print(author.name, len(author.books))
+
+<span class="c"># good: 2 queries, for any number of authors</span>
+query = select(Author).options(selectinload(Author.books))
+<b class="k">for</b> author <b class="k">in</b> db.scalars(query):
+    print(author.name, len(author.books))
+
+<span class="c"># show the SQL:  create_engine(url, echo=True)</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The response model can start it too: if UserOut has a list of orders, reading this list loads them one by one. With AsyncSession you get an error instead.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>One query more for each item</li><li>Load the related data together</li><li>Find it by logging the SQL</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-many-users">Previous</a><a class="btn btn-main btn-next" href="#fa-workers">Next</a></div>
+</article>
+<article class="q" id="fa-workers">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you run FastAPI in production? How many workers do you need?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 34 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/docker/#one-process-per-container" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-workers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Users reach only the proxy. It does HTTPS.</li><li>Each worker is a process of its own, on its own core.</li><li>A counter in memory is wrong: each worker has its own.</li><li>About one worker per core. Shared data lives outside.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With fastapi run behind a proxy that does HTTPS. One worker is one process and uses one CPU core, so on one server I start about one worker per core. In Kubernetes I run one process per container and add containers. Workers share no memory, so shared data goes to Redis or the database.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># one server, 4 cores</span>
+fastapi run app/main.py --workers 4
+
+<span class="c"># Dockerfile for Kubernetes: one process in each container</span>
+<span class="c"># FROM python:3.14-slim</span>
+<span class="c"># WORKDIR /code</span>
+<span class="c"># COPY requirements.txt .</span>
+<span class="c"># RUN pip install -r requirements.txt</span>
+<span class="c"># COPY app app</span>
+<span class="c"># CMD [&quot;fastapi&quot;, &quot;run&quot;, &quot;app/main.py&quot;, &quot;--port&quot;, &quot;80&quot;]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Never use fastapi dev or --reload in production. Run migrations once before the start, not in each worker.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A proxy does HTTPS</li><li>About one worker per core</li><li>Kubernetes: one process per container</li><li>Workers share no memory</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-n-plus-1">Previous</a><a class="btn btn-main btn-next" href="#fa-long-job">Next</a></div>
+</article>
+<article class="q" id="fa-long-job">
+<h2 class="q-title" tabindex="-1" style="outline:0">A request starts a job that needs five minutes. How do you build this?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 35 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/background-tasks/#caveat" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-long-job"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The client asks for a big report.</li><li>The API puts the job in a queue and answers at once.</li><li>A worker takes the job. The API is free.</li><li>The client asks how far it is.</li><li>Fast answer, slow work somewhere else.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I do not let the request wait. The API saves the job, puts it in a queue and answers 202 with a job id at once. A worker, which is a separate process, takes the job and does the work. The client asks for the status with the id, or gets a message at the end.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>@app.post(<span class="s">&quot;/reports&quot;</span>, status_code=202)
+<b class="k">def</b> start(db: DB):
+    job = Job(status=<span class="s">&quot;waiting&quot;</span>)
+    db.add(job)
+    db.commit()
+    queue.enqueue(<span class="s">&quot;make_report&quot;</span>, job.id)    <span class="c"># RQ, Celery, ...</span>
+    <b class="k">return</b> {<span class="s">&quot;job&quot;</span>: job.id, <span class="s">&quot;status&quot;</span>: <span class="s">f&quot;/reports/{job.id}&quot;</span>}
+
+@app.get(<span class="s">&quot;/reports/{job_id}&quot;</span>)
+<b class="k">def</b> status(job_id: int, db: DB):
+    <b class="k">if</b> (job := db.get(Job, job_id)) <b class="k">is</b> None:
+        <b class="k">raise</b> HTTPException(404)
+    <b class="k">return</b> {<span class="s">&quot;status&quot;</span>: job.status}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A queue can deliver the same job two times. The worker must handle this: check first if the job is already done.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Answer 202 at once with an id</li><li>Put the job in a queue</li><li>A separate worker does it</li><li>The client asks for the status</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-workers">Previous</a><a class="btn btn-main btn-next" href="#fa-call-services">Next</a></div>
+</article>
+<article class="q" id="fa-call-services">
+<h2 class="q-title" tabindex="-1" style="outline:0">Your endpoint calls two other services. How do you make it fast and safe?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 36 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/lifespan/#share-an-http-client-across-requests" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-call-services"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Together: finished after the slower call, not after both.</li><li>With a limit you stop, wait a little, and try again.</li><li>Together, with a limit, and a longer pause before each retry.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I call both at the same time with one shared async client, so the user waits only for the slower one. Each call has a time limit. If there is no answer or a 5xx error, I try again, with a longer pause each time. If it still fails, I answer without this part or with 503.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">async</b> <b class="k">def</b> get(client, url):
+    <b class="k">for</b> pause <b class="k">in</b> (0, 0.2, 0.4):         <span class="c"># 3 tries</span>
+        <b class="k">await</b> asyncio.sleep(pause)
+        <b class="k">try</b>:
+            r = <b class="k">await</b> client.get(url, timeout=2)
+            <b class="k">if</b> r.status_code &lt; 500:
+                <b class="k">return</b> r                <span class="c"># a 404 too: no retry</span>
+        <b class="k">except</b> httpx.TransportError:
+            <b class="k">pass</b>                        <span class="c"># no answer: try again</span>
+    <b class="k">raise</b> HTTPException(503, <span class="s">&quot;Please try later&quot;</span>)
+
+<span class="c"># in the endpoint, both at the same time:</span>
+<span class="c"># a, b = await asyncio.gather(get(c, &quot;/a&quot;), get(c, &quot;/b&quot;))</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Retry only what is safe to do twice. A GET is fine. A payment needs an idempotency key. Do not retry a 400 or 404: it will not change. httpx.HTTPError is too wide: with raise_for_status it catches a 404 too.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Call them at the same time</li><li>A time limit for each call</li><li>Try again with a longer pause</li><li>A plan for when it still fails</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-long-job">Previous</a><a class="btn btn-main btn-next" href="#fa-rate-limit">Next</a></div>
+</article>
+<article class="q" id="fa-rate-limit">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you limit how many requests one user can send?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 37 of 40</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-rate-limit"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The limit is 3 in one minute. Three requests are fine.</li><li>Request 4 and 5 are too many: 429, try later.</li><li>In the next minute the count starts again from 0.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I count the requests of each user in a time window, for example 100 per minute. Over the limit the answer is 429 with a Retry-After header. The counter must be in Redis, because every worker has its own memory. Often the proxy or API gateway does this before FastAPI.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">async</b> <b class="k">def</b> limit(me: Me, redis: Redis):  <span class="c"># Me: who is logged in</span>
+    now = int(time.time())
+    key = <span class="s">f&quot;limit:{me.id}:{now // 60}&quot;</span>  <span class="c"># user and minute</span>
+    count = <b class="k">await</b> redis.incr(key)        <span class="c"># one safe step</span>
+    <b class="k">if</b> count == 1:
+        <b class="k">await</b> redis.expire(key, 60)      <span class="c"># clean up</span>
+    <b class="k">if</b> count &gt; 100:
+        wait = 60 - now % 60             <span class="c"># until the next minute</span>
+        <b class="k">raise</b> HTTPException(429, <span class="s">&quot;Too many requests&quot;</span>,
+                            headers={<span class="s">&quot;Retry-After&quot;</span>: str(wait)})
+
+@app.get(<span class="s">&quot;/search&quot;</span>, dependencies=[Depends(limit)])
+<b class="k">async</b> <b class="k">def</b> search(q: str):
+    <b class="k">return</b> {<span class="s">&quot;q&quot;</span>: q}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Without a login, count by IP address. But behind a proxy, request.client.host can be the proxy, and all users share one limit. Then start with --forwarded-allow-ips and the address of the proxy. A fixed minute also allows 200 requests around its end.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Count requests in a time window</li><li>Answer 429 with Retry-After</li><li>The counter is in Redis</li><li>Often done in the proxy</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-call-services">Previous</a><a class="btn btn-main btn-next" href="#fa-cache">Next</a></div>
+</article>
+<article class="q" id="fa-cache">
+<h2 class="q-title" tabindex="-1" style="outline:0">A database query is slow, but the data does not change often. What do you do?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 38 of 40</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Cache" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-cache"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Request A looks in the cache first. Nothing there.</li><li>So it asks the database. This is slow.</li><li>The result is saved in the cache for 60 seconds.</li><li>Request B gets it from the cache. The database does nothing.</li><li>First look in the cache. Only if it is empty, ask the database.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I put the result in a cache such as Redis, with an end time. The endpoint looks in the cache first. If the data is there, it does not ask the database. If not, it reads the database and saves the result. When the data changes, I delete the key.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>@app.get(<span class="s">&quot;/top&quot;</span>)
+<b class="k">async</b> <b class="k">def</b> top(redis: Redis, db: AsyncDB):
+    <b class="k">if</b> saved := <b class="k">await</b> redis.get(<span class="s">&quot;top&quot;</span>):
+        <b class="k">return</b> json.loads(saved)                  <span class="c"># fast</span>
+    rows = <b class="k">await</b> load_top_products(db)            <span class="c"># slow</span>
+    <b class="k">await</b> redis.set(<span class="s">&quot;top&quot;</span>, json.dumps(rows), ex=60)
+    <b class="k">return</b> rows
+
+@app.post(<span class="s">&quot;/products&quot;</span>, status_code=201)
+<b class="k">async</b> <b class="k">def</b> add(redis: Redis, product: Product):
+    ...                                           <span class="c"># save it</span>
+    <b class="k">await</b> redis.delete(<span class="s">&quot;top&quot;</span>)                     <span class="c"># now old</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Try an index and a better query first. And put the user id in the key for personal data, or one user sees the data of another.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Look in the cache first</li><li>Save the result with an end time</li><li>Delete the key when data changes</li><li>Redis</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-rate-limit">Previous</a><a class="btn btn-main btn-next" href="#fa-idempotency">Next</a></div>
+</article>
+<article class="q" id="fa-idempotency">
+<h2 class="q-title" tabindex="-1" style="outline:0">A user presses &quot;Pay&quot; two times, or the network repeats the request. How do you avoid paying twice?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 39 of 40</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Idempotent" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-idempotency"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The client sends the payment with a random key.</li><li>The server pays and saves key and answer. The answer gets lost.</li><li>The client tries again with the same key.</li><li>Known key: no new payment, only the saved answer.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With an idempotency key. The client makes a random key for each payment and sends it in a header. The server saves the key with a unique rule in the database. If the same key comes again, it does not pay again; it returns the saved answer.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>Key = Annotated[str, Header(alias=<span class="s">&quot;Idempotency-Key&quot;</span>)]
+
+@app.post(<span class="s">&quot;/payments&quot;</span>, status_code=201)
+<b class="k">def</b> pay(amount: int, key: Key, db: DB):
+    new = Payment(key=key, amount=amount)     <span class="c"># key is unique</span>
+    db.add(new)
+    <b class="k">try</b>:
+        db.commit()
+        <b class="k">return</b> {<span class="s">&quot;id&quot;</span>: new.id}
+    <b class="k">except</b> IntegrityError:                    <span class="c"># key is known</span>
+        db.rollback()
+        same = select(Payment).where(Payment.key == key)
+        <b class="k">return</b> {<span class="s">&quot;id&quot;</span>: db.scalars(same).one().id}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">First &quot;is the key there?&quot;, then insert, is not safe: two requests at the same moment both see nothing. The unique rule in the database decides. Save the user id with the key, or one user can get the payment of another.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The client sends a key</li><li>The server saves it, unique</li><li>Same key: return the saved answer</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-cache">Previous</a><a class="btn btn-main btn-next" href="#fa-last-item">Next</a></div>
+</article>
+<article class="q" id="fa-last-item">
+<h2 class="q-title" tabindex="-1" style="outline:0">Two users buy the last item at the same moment. How do you prevent selling it twice?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 40 of 40</span><a class="src" href="https://docs.sqlalchemy.org/en/21/orm/queryguide/dml.html" rel="noopener noreferrer" target="_blank">docs.sqlalchemy.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="fa-last-item"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Wrong way: both read the stock first. Both see 1.</li><li>Both buy. One item is sold two times.</li><li>Right way: check and change in one step. A is first.</li><li>B changes no row, because stock &gt; 0 is false now.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Reading the stock and then writing it are two steps, and another request can come between them. I do it in one step: UPDATE stock minus one WHERE stock is more than zero. If no row was changed, the item is sold out. The other way is to lock the row with SELECT FOR UPDATE.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>@app.post(<span class="s">&quot;/buy/{item_id}&quot;</span>)
+<b class="k">def</b> buy(item_id: int, db: DB):
+    query = (
+        update(Item)
+        .where(Item.id == item_id, Item.stock &gt; 0)
+        .values(stock=Item.stock - 1)
+    )
+    result = db.execute(query)
+    db.commit()
+    <b class="k">if</b> result.rowcount == 0:
+        <b class="k">raise</b> HTTPException(409, <span class="s">&quot;Sold out&quot;</span>)
+    <b class="k">return</b> {<span class="s">&quot;status&quot;</span>: <span class="s">&quot;yours&quot;</span>}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A Python Lock does not help here. It works only inside one process, and you have several workers. The database must decide.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Read, then write is not safe</li><li>One UPDATE with a condition</li><li>No row changed: sold out</li><li>Or lock the row</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#fa-idempotency">Previous</a></div>
+</article>
+</div>
+</div>
+</main>
+<footer class="foot"><p id="save-note">Your progress stays in this browser. Nothing is sent anywhere.</p><p class="maker"><span>Made by Nitesh Karki</span> <a href="https://nitesh-karki.com.np/" rel="noopener noreferrer" target="_blank">nitesh-karki.com.np<span class="sr"> (my website, opens a new tab)</span></a> <a href="https://github.com/Nitesh511" rel="noopener noreferrer" target="_blank">GitHub<span class="sr"> (opens a new tab)</span></a></p></footer>
+<script>window.SITE={"topic":"fastapi","name":"FastAPI","pics":{"fa-what":{"kind":"lanes","lanes":["You write","FastAPI gives you"],"code":"@app.get(\"/items/{item_id}\")\ndef read(item_id: int, q: str = \"\"):\n    return {\"id\": item_id, \"q\": q}","steps":[{"line":1,"put":[["method and path"],["+a working address"]],"say":"One line connects the address with your function."},{"line":2,"put":[["method and path","types: int, str"],["+a working address","+input is checked"]],"say":"From the types FastAPI checks and converts the input."},{"line":2,"put":[["method and path","types: int, str"],["+a working address","+input is checked","+docs page at /docs"]],"say":"The same types make the documentation."},{"line":3,"put":[["method and path","types: int, str","return a dict"],["+a working address","+input is checked","+docs page at /docs","+JSON answer"]],"say":"You write types once. FastAPI does the rest."}],"lines":["@app.get(\u003cspan class=\"s\">&quot;/items/{item_id}&quot;\u003c/span>)","\u003cb class=\"k\">def\u003c/b> read(item_id: int, q: str = \u003cspan class=\"s\">&quot;&quot;\u003c/span>):","    \u003cb class=\"k\">return\u003c/b> {\u003cspan class=\"s\">&quot;id&quot;\u003c/span>: item_id, \u003cspan class=\"s\">&quot;q&quot;\u003c/span>: q}"]},"fa-vs-django-flask":{"kind":"compare","heads":["FastAPI","Django","Flask"],"rows":[["Best for","APIs","full websites","small apps"],["Input checks by types","yes","no","no"],["API docs by itself","yes","no","no"],["Database layer inside","no","yes","no"],["Admin page inside","no","yes","no"],["Async","from the start","partly","partly"]],"say":["Choose by what you build.","Django uses forms or serializers instead.","The others need an extra package for this.","With FastAPI you add SQLAlchemy or SQLModel.","The admin page is a big reason for Django.","FastAPI was built on async from the start."]},"fa-params":{"kind":"lanes","lanes":["The request","From the path","From the query","From the body"],"code":"# PUT /items/7?q=new  {\"name\": \"Pen\"}\n@app.put(\"/items/{item_id}\")\ndef update(item_id: int, q: str,\n           item: Item):\n    ...","steps":[{"line":1,"put":[["/items/7","?q=new","{\"name\": \"Pen\"}"],[],[],[]],"say":"One request brings three pieces of data."},{"line":[2,3],"put":[["?q=new","{\"name\": \"Pen\"}"],["/items/7"],[],[]],"say":"item_id is also in the path, so it comes from the path."},{"line":3,"put":[["{\"name\": \"Pen\"}"],["/items/7"],["?q=new"],[]],"say":"q is a simple type and not in the path: query."},{"line":4,"put":[[],["/items/7"],["?q=new"],["{\"name\": \"Pen\"}"]],"say":"item is a Pydantic model: JSON body."},{"line":[3,4],"put":[["PUT /items/7?q=new","with JSON"],["+item_id = 7"],["+q = \"new\""],["+item.name = \"Pen\""]],"say":"In the path: path. Simple type: query. Model: body."}],"lines":["\u003cspan class=\"c\"># PUT /items/7?q=new  {&quot;name&quot;: &quot;Pen&quot;}\u003c/span>","@app.put(\u003cspan class=\"s\">&quot;/items/{item_id}&quot;\u003c/span>)","\u003cb class=\"k\">def\u003c/b> update(item_id: int, q: str,","           item: Item):","    ..."]},"fa-pydantic":{"kind":"lanes","lanes":["JSON that comes in","Rule in the model","Result"],"code":"class Item(BaseModel):\n    name: Name        # 2 letters or more\n    price: float = Field(gt=0)","steps":[{"line":2,"put":[["\"name\": \"Pen\""],["str, 2 letters or more"],["+name = \"Pen\""]],"say":"The name fits the rule."},{"line":3,"put":[["\"name\": \"Pen\"","\"price\": \"2.5\""],["str, 2 letters or more","float, more than 0"],["+name = \"Pen\"","+price = 2.5"]],"say":"Text \"2.5\" is converted to a number."},{"line":3,"put":[["\"name\": \"Pen\"","\"price\": \"2.5\"","\"price\": -1"],["str, 2 letters or more","float, more than 0","not more than 0"],["+name = \"Pen\"","+price = 2.5","!error 422: price"]],"say":"Good data reaches your function. Bad data gets a 422 error."}],"lines":["\u003cb class=\"k\">class\u003c/b> Item(BaseModel):","    name: Name        \u003cspan class=\"c\"># 2 letters or more\u003c/span>","    price: float = Field(gt=0)"]},"fa-response-model":{"kind":"lanes","lanes":["Your function returns","UserOut has","The client gets"],"code":"class UserOut(BaseModel):\n    id: int\n    name: str\n\n@app.post(\"/users\", response_model=UserOut)","steps":[{"line":5,"put":[["id: 1","name: Ana","!password: x9f2"],["id","name"],[]],"say":"The database object has everything, also the password hash."},{"line":2,"put":[["name: Ana","!password: x9f2"],["id","name"],["id: 1"]],"say":"id is in the model, so it goes out."},{"line":3,"put":[["!password: x9f2"],["id","name"],["id: 1","name: Ana"]],"say":"name too."},{"line":5,"put":[["!password stays here"],["id","name"],["+id: 1","+name: Ana"]],"say":"The password is not in the model, so it never leaves the server."}],"lines":["\u003cb class=\"k\">class\u003c/b> UserOut(BaseModel):","    id: int","    name: str","","@app.post(\u003cspan class=\"s\">&quot;/users&quot;\u003c/span>, response_model=UserOut)"]},"fa-status-codes":{"kind":"compare","heads":["Code","Whose mistake?"],"rows":[["Created something","201","nobody"],["Deleted, nothing to send","204","nobody"],["Not logged in","401","the client"],["Does not exist","404","the client"],["Data breaks a rule","422","the client"],["Your code crashed","500","the server"]],"say":["2xx: it worked.","204 has no body.","4xx: the client must change something.","You raise 404 yourself.","422 comes from FastAPI by itself.","5xx: you must fix something."]},"fa-401-403":{"kind":"flow","boxes":[["Request","with a token"],["Who are you?","token missing or wrong: 401"],["May you do this?","no right: 403"],["Your function","answer: 200"]],"steps":[{"at":0,"say":"A request to a protected address."},{"at":1,"tone":"bad","say":"Authentication. No valid token: stop with 401."},{"at":2,"tone":"bad","say":"Authorization. Known user without the right: stop with 403."},{"at":[1,2],"tone":"bad","say":"401: I do not know you. 403: I know you, but no."}]},"fa-why-fast":{"kind":"nest","tree":"Uvicorn(Starlette(FastAPI and Pydantic(Your function)))","steps":[{"now":["Uvicorn"],"say":"Uvicorn is the server. It takes the request from the network."},{"now":["Starlette"],"say":"Starlette does the web part: routes, middleware, WebSockets."},{"now":["FastAPI and Pydantic"],"say":"FastAPI adds types. Pydantic checks data, with a Rust core."},{"good":["Your function"],"say":"Then your function runs."},{"good":["Uvicorn","Starlette","FastAPI and Pydantic","Your function"],"say":"Light, async layers. Waiting requests do not block the others."}]},"fa-asgi-wsgi":{"kind":"time","end":9,"rows":[{"name":"WSGI, one worker","bars":[[0,3,"request A","wait"],[3,6,"request B","bad"],[6,9,"request C","bad"]]},{"name":"ASGI, one worker","bars":[[0,3,"request A","good"],[0,3,"request B","good"],[0,3,"request C","good"]]}],"marks":[[3,"ASGI is done","good"]],"steps":[{"at":1.5,"say":"Three requests come. Each one waits for the database."},{"at":3,"say":"ASGI starts the next one during the waiting. All are done."},{"at":9,"say":"WSGI: one after the other. ASGI: many at a time."}]},"fa-routers":{"kind":"tree","tree":"main.py(routers/users.py(GET /users,POST /users),routers/items.py(GET /items,POST /items))","steps":[{"now":["main.py"],"say":"main.py creates the app. It has almost no code."},{"now":["routers/users.py","routers/items.py"],"tag":{"routers/users.py":"prefix /users","routers/items.py":"prefix /items"},"say":"One router for each subject, with its own prefix."},{"good":["GET /users","POST /users","GET /items","POST /items"],"tag":{"routers/users.py":"prefix /users","routers/items.py":"prefix /items"},"say":"Each router has its own addresses."},{"good":["main.py","routers/users.py","routers/items.py"],"now":["GET /items","POST /items"],"tag":{"main.py":"include_router","routers/items.py":"login for all of these"},"say":"main.py puts them together. A rule can protect a whole router."}]},"fa-settings":{"kind":"lanes","lanes":["Environment or .env","class Settings","Your app"],"code":"class Settings(BaseSettings):\n    db_url: str\n    debug: bool = False","steps":[{"line":1,"put":[["DB_URL=postgres…","DEBUG=1"],[],[]],"say":"The values live outside the code."},{"line":[2,3],"put":[["DB_URL=postgres…","DEBUG=1"],["db_url: str","debug: bool"],[]],"say":"The class says which values you need, with types."},{"line":[2,3],"put":[["DB_URL=postgres…","DEBUG=1"],["db_url: str","debug: bool"],["+settings.db_url","+settings.debug = True"]],"say":"Text is converted: \"1\" becomes True."},{"line":2,"put":[["DB_URL=postgres…","DEBUG=1","!DB_URL is missing"],["db_url: str","debug: bool"],["+settings.db_url","+settings.debug = True","!app does not start"]],"say":"Keys stay out of the code. A missing value stops the start."}],"lines":["\u003cb class=\"k\">class\u003c/b> Settings(BaseSettings):","    db_url: str","    debug: bool = False"]},"fa-request-path":{"kind":"flow","boxes":[["Uvicorn","takes it from the network"],["Middleware","on the way in and out"],["Router","finds the function, or 404"],["Check","dependencies, input, or 422"],["Your function"],["Response model","filter, then JSON"]],"steps":[{"at":0,"say":"The server receives the request."},{"at":1,"say":"Middleware sees every request first."},{"at":2,"say":"The router looks for method and path. Nothing found: 404."},{"at":3,"say":"Dependencies run, input is checked. Wrong input: 422."},{"at":4,"tone":"good","say":"Only now your function runs."},{"at":5,"say":"The answer is filtered and becomes JSON."},{"at":[0,1,2,3,4,5],"tone":"good","say":"In: all steps in this order. Out: back through the middleware."}]},"fa-pydantic-v2":{"kind":"compare","heads":["Old: version 1","Now: version 2"],"rows":[["Object to dict","dict","model_dump"],["Object to JSON","json","model_dump_json"],["Dict to object","parse_obj","model_validate"],["Check one field","@validator","@field_validator"],["Settings of the model","class Config","model_config"],["Read a database object","orm_mode","from_attributes"]],"say":["Methods of a model now start with model_.","The same for JSON.","validate instead of parse.","There is also @model_validator for several fields.","model_config = ConfigDict(...).","For objects from SQLAlchemy."]},"fa-patch":{"kind":"lanes","lanes":["In the database","The client sends","Result"],"code":"data = patch.model_dump()\ndata = patch.model_dump(\n    exclude_unset=True)","steps":[{"put":[["name is \"Pen\"","price is 5"],["only: price 7"],[]],"say":"The client sends only the new price."},{"put":[["name is \"Pen\"","price is 5"],["only: price 7"],["!PUT: name is lost"]],"say":"PUT replaces everything. What was not sent is lost."},{"line":1,"put":[["name is \"Pen\"","price is 5"],["only: price 7"],["!PUT: name is lost","!PATCH: name is None"]],"say":"PATCH, but wrong: the name that was not sent becomes None."},{"line":[2,3],"put":[["name is \"Pen\"","price is 5"],["only: price 7"],["!PUT: name is lost","+PATCH: Pen, price 7"]],"say":"PUT replaces everything. PATCH with exclude_unset changes only what was sent."}],"lines":["data = patch.model_dump()","data = patch.model_dump(","    exclude_unset=True)"]},"fa-depends":{"kind":"tree","tree":"endpoint(get_user(read_token),get_settings,get_db)","steps":[{"now":["endpoint"],"say":"The endpoint says what it needs. It does not create it."},{"now":["get_user","get_settings","get_db"],"say":"It needs a user, the settings and a database session."},{"now":["read_token"],"tag":{"get_user":"needs a token"},"say":"get_user needs a token first. So that runs before it."},{"good":["read_token","get_user","get_settings","get_db"],"tag":{"get_db":"1 time per request"},"say":"FastAPI runs all of them from the bottom to the top."},{"good":["endpoint","read_token","get_user","get_settings","get_db"],"tag":{"endpoint":"gets all results","get_db":"1 time per request"},"say":"You ask, FastAPI delivers. In tests you replace any part."}]},"fa-yield":{"kind":"time","end":10,"rows":[{"name":"function","bars":[[0,2,"open","now"],[2,4,"work","now"],[4,6,"close","good"],[6,8,"send","now"]]},{"name":"request (normal)","bars":[[0,2,"open","now"],[2,4,"work","now"],[4,6,"send","now"],[6,8,"close","good"]]},{"name":"lifespan","bars":[[0,8,"open for all requests","now"],[8,10,"close","good"]]}],"steps":[{"at":2,"say":"Before yield: open the session."},{"at":4,"say":"The endpoint works with it."},{"at":6,"say":"function: closed before the answer is sent."},{"at":8,"say":"request, the normal way: closed after the answer was sent."},{"at":10,"say":"function: before the answer. request: after it. lifespan: when the app stops."}]},"fa-async-def":{"kind":"time","end":9,"rows":[{"name":"async def + sleep","bars":[[0,3,"A blocks","bad"],[3,6,"B blocks","bad"],[6,9,"C blocks","bad"]]},{"name":"def + sleep","bars":[[0,3,"A in a thread","good"],[0,3,"B in a thread","good"],[0,3,"C in a thread","good"]]},{"name":"async def + await","bars":[[0,3,"A waits","good"],[0,3,"B waits","good"],[0,3,"C waits","good"]]}],"steps":[{"at":1.5,"say":"Three requests come. Each one needs 3 seconds of waiting."},{"at":3,"say":"def and await: all three are done."},{"at":9,"say":"Blocking code in async def: one after the other."}]},"fa-background":{"kind":"time","end":8,"rows":[{"name":"Without","bars":[[0,2,"save","now"],[2,6,"send email","bad"],[6,8,"answer","now"]]},{"name":"BackgroundTasks","bars":[[0,2,"save","now"],[2,4,"answer","good"],[4,8,"send email","wait"]]}],"steps":[{"at":2,"say":"Both save the order first."},{"at":4,"say":"With a background task the user has the answer now."},{"at":8,"say":"The email is sent after the answer. The user does not wait."}]},"fa-middleware":{"kind":"nest","tree":"B: added last(A: added first(Your function))","steps":[{"now":["B: added last"],"say":"In: the outer one runs first. It was added last."},{"now":["A: added first"],"say":"In: then the inner one."},{"good":["Your function"],"say":"Then your function makes the answer."},{"now":["A: added first"],"say":"Out: the answer goes through A first."},{"now":["B: added last","A: added first"],"good":["Your function"],"say":"In: B, A, function. Out: A, B. Like the layers of an onion."}]},"fa-cors":{"kind":"lanes","lanes":["Web page","Browser","FastAPI"],"steps":[{"put":[["shop.com wants data"],[],["api.com"]],"say":"The page and the API have different addresses."},{"put":[["shop.com wants data"],["asks: may shop.com?"],["api.com"]],"say":"For PUT or JSON the browser asks first, with OPTIONS."},{"put":[["shop.com wants data"],["asks: may shop.com?"],["+allowed: shop.com"]],"say":"CORSMiddleware answers with the allowed address."},{"put":[["+shop.com gets the data","!evil.com gets nothing"],["compares the address"],["+allowed: shop.com"]],"say":"The server makes the list. The browser obeys it."}]},"fa-errors":{"kind":"lanes","lanes":["Your code raises","Who catches it","The client gets"],"steps":[{"put":[["HTTPException"],["FastAPI"],["+404 with your text"]],"say":"You raise it, FastAPI makes the answer."},{"put":[["HTTPException","wrong input"],["FastAPI","FastAPI, by itself"],["+404 with your text","+422 with the field"]],"say":"Wrong input: your function does not even run."},{"put":[["HTTPException","wrong input","OutOfStock"],["FastAPI","FastAPI, by itself","your handler"],["+404 with your text","+422 with the field","+409 sold out"]],"say":"Your own error: one handler for the whole app."},{"put":[["HTTPException","wrong input","OutOfStock","!a bug: KeyError"],["FastAPI","FastAPI, by itself","your handler","!nobody"],["+404 with your text","+422 with the field","+409 sold out","!500, no details"]],"say":"Expected errors get a clear code. Bugs become 500."}]},"fa-jwt":{"kind":"lanes","lanes":["Browser","FastAPI","Database"],"steps":[{"put":[["name and password"],[],["password hash"]],"say":"The user logs in one time."},{"put":[[],["name and password","compare with the hash"],["password hash"]],"say":"FastAPI compares the password with the Argon2 hash."},{"put":[["+token: user 7, 15 min"],["signs with secret key"],["password hash"]],"say":"It signs a token with the user id and an end time."},{"put":[["Bearer token"],["signature right?","still in time?"],["password hash"]],"say":"Every request brings the token. FastAPI checks it."},{"put":[["+password sent 1 time","+token sent every time"],["+signature is right","+time is not over","+user = 7"],["only a hash is stored"]],"say":"One login, then a signed token. Wrong or old token: 401."}]},"fa-db-session":{"kind":"lanes","lanes":["Pool in the engine","Request 1","Request 2","Request 3"],"steps":[{"put":[["connection 1","connection 2"],[],[],[]],"say":"The app starts with one engine. It keeps connections open."},{"put":[["connection 2"],["connection 1"],[],[]],"say":"Request 1 opens a session and borrows a connection."},{"put":[[],["connection 1"],["connection 2"],["waits"]],"say":"Request 2 takes the other one. Request 3 has to wait."},{"put":[[],["+finished"],["connection 2"],["connection 1"]],"say":"Request 1 ends and gives it back. Request 3 can start."},{"put":[["+connection 1","+connection 2"],["+own session"],["+own session, too"],["+own session as well"]],"say":"One pool for the app. One session for each request."}]},"fa-migrations":{"kind":"lanes","lanes":["Python model","Migration file","Table in the database"],"steps":[{"put":[["id, name"],[],["id, name, 5000 rows"]],"say":"Model and table are the same."},{"put":[["+id, name, phone"],[],["!no phone column"]],"say":"You add a field to the model. The table does not know it."},{"put":[["+id, name, phone"],["+003: add phone"],["!no phone column"]],"say":"Alembic compares both and writes a file. You read it."},{"put":[["+id, name, phone"],["+003: add phone","+upgrade head"],["+phone added","+5000 rows are kept"]],"say":"upgrade changes the table. The data stays."}]},"fa-pagination":{"kind":"time","end":10,"rows":[{"name":"offset, page 1","bars":[[0,1,"20 rows","good"]]},{"name":"offset, page 5000","bars":[[0,9,"reads 100,000 rows, drops them","bad"],[9,10,"20","now"]]},{"name":"cursor, page 1","bars":[[0,1,"20 rows","good"]]},{"name":"cursor, page 5000","bars":[[0,1,"20 rows","good"]]}],"steps":[{"at":1,"say":"The first page is fast in both ways."},{"at":9,"say":"A late page with offset: the database reads everything before it."},{"at":10,"say":"A cursor starts at the last id. Every page is fast."}]},"fa-testing":{"kind":"lanes","lanes":["Endpoint asks for","Overrides","Endpoint gets"],"code":"app.dependency_overrides[get_db] = \\\n    test_db","steps":[{"put":[["Depends(get_db)"],["empty"],["!the real database"]],"say":"Normally the endpoint gets the real database."},{"line":[1,2],"put":[["Depends(get_db)"],["+get_db → test_db"],[]],"say":"The test writes a replacement into this dict."},{"line":[1,2],"put":[["Depends(get_db)"],["+get_db → test_db"],["+the test database"]],"say":"Same endpoint, same code, but a test database."}],"lines":["app.dependency_overrides[get_db] = \\","    test_db"]},"fa-lifespan":{"kind":"time","end":12,"rows":[{"name":"Lifespan","bars":[[0,3,"load","now"],[11,12,"close","now"]]},{"name":"Model in memory","bars":[[3,11,"one for all requests","good"]]},{"name":"Requests","bars":[[3.5,5,"A","good"],[5.5,7,"B","good"],[7.5,9,"C","good"]]}],"marks":[[3,"App is ready","good"]],"steps":[{"at":3,"say":"Start: the slow work is done once, before the first request."},{"at":9,"say":"All requests use the same model. Nobody waits for loading."},{"at":12,"say":"Stop: code after yield closes everything."}]},"fa-upload":{"kind":"lanes","lanes":["You use","In memory","On the disk"],"steps":[{"put":[["video, 500 MB"],[],[]],"say":"A user uploads a big file."},{"put":[["bytes"],["!all 500 MB"],["nothing"]],"say":"With bytes everything goes into memory. Ten users: 5 GB."},{"put":[["bytes","UploadFile"],["!all 500 MB","+only 1 MB"],["nothing","+the other 499 MB"]],"say":"bytes: all in memory. UploadFile: the big part goes to disk."}]},"fa-stream":{"kind":"time","end":10,"rows":[{"name":"Normal answer","bars":[[0,8,"make the whole text","wait"],[8,10,"show","bad"]]},{"name":"Streaming","bars":[[0,2,"part 1","good"],[2,4,"part 2","good"],[4,6,"part 3","good"],[6,8,"part 4","good"]]}],"marks":[[2,"first words","good"]],"steps":[{"at":2,"say":"With streaming the user already reads the first words."},{"at":6,"say":"Each new part is sent at once."},{"at":10,"say":"Same total time, but the first words come much earlier."}]},"fa-websocket":{"kind":"lanes","lanes":["Browser","Open connection","FastAPI"],"code":"await ws.accept()\nwhile True:\n    text = await ws.receive_text()\n    await ws.send_text(\"got \" + text)","steps":[{"line":1,"put":[["new WebSocket(…)"],["+stays open"],["accept()"]],"say":"The browser asks once. The connection stays open."},{"line":3,"put":[[],["+stays open","hi →"],["receive_text()"]],"say":"The browser sends a message."},{"line":4,"put":[[],["+stays open","← got hi"],["send_text()"]],"say":"The server sends back, with no new request."},{"line":4,"put":[["+can send any time"],["+stays open","↔ both ways"],["+can send at any time"]],"say":"One open connection. Both sides send when they want."}],"lines":["\u003cb class=\"k\">await\u003c/b> ws.accept()","\u003cb class=\"k\">while\u003c/b> True:","    text = \u003cb class=\"k\">await\u003c/b> ws.receive_text()","    \u003cb class=\"k\">await\u003c/b> ws.send_text(\u003cspan class=\"s\">&quot;got &quot;\u003c/span> + text)"]},"fa-todo-api":{"kind":"lanes","lanes":["Endpoint","Good answer","Error"],"steps":[{"put":[["POST /token"],["+200, a token"],["!bad login: 401"]],"say":"First the login. It gives a signed token."},{"put":[["POST /token","POST /todos"],["+200, a token","+201, created"],["!bad login: 401","!empty title: 422"]],"say":"Create: check the title and save it for this user."},{"put":[["POST /token","POST /todos","GET /todos"],["+200, a token","+201, created","+200, my list"],["!bad login: 401","!empty title: 422","!no token: 401"]],"say":"Read: only my own to-dos, and only with a token."},{"put":[["POST /token","POST /todos","GET /todos","PATCH /todos/1"],["+200, a token","+201, created","+200, my list","+200, changed"],["!bad login: 401","!empty title: 422","!no token: 401","!not mine: 404"]],"say":"Change: another user gets 404, as if it does not exist."},{"put":[["POST /token","POST /todos","GET /todos","PATCH /todos/1","DELETE /todos/1"],["+200, a token","+201, created","+200, my list","+200, changed","+204, deleted"],["!bad login: 401","!empty title: 422","!no token: 401","!not mine: 404","!again: 404"]],"say":"Five endpoints. Each green box and each red box is one test."}]},"fa-many-users":{"kind":"lanes","lanes":["Place","Fast","Safe"],"steps":[{"put":[["API","Database"],["!1 worker, full","!reads all rows"],["!no checks","!SQL as text"]],"say":"Many users come. One worker, big queries, no checks."},{"put":[["API","Database"],["!1 worker, full","+index, pages"],["!no checks","+SQL parameters"]],"say":"Measure. Often the database is slow: add an index and small pages."},{"put":[["API","Redis","Database"],["!1 worker, full","+cache, queue","+index, pages"],["!no checks","+user limit","+SQL parameters"]],"say":"Redis: a cache, a queue for slow jobs, a limit for each user."},{"put":[["API","Redis","Database"],["+more workers","+cache, queue","+index, pages"],["+login, checks","+user limit","+SQL parameters"]],"say":"API: more workers. Each one checks the login and the input."},{"put":[["Proxy","API","Redis","Database"],["+shares load","+more workers","+cache, queue","+index, pages"],["+HTTPS","+login, checks","+user limit","+SQL parameters"]],"say":"Every place does one thing for speed and one thing for safety."}]},"fa-n-plus-1":{"kind":"time","end":12,"rows":[{"name":"Lazy: 1 + N","bars":[[0,3.2,"authors","now"],[3.2,6.4,"books 1","bad"],[6.4,9.6,"books 2","bad"],[9.6,12,"… 100","bad"]]},{"name":"selectinload","bars":[[0,3.2,"authors","now"],[3.2,6.8,"all books","good"]]}],"marks":[[6.8,"done","good"]],"steps":[{"at":3.2,"say":"Query 1 loads the authors. Same in both ways."},{"at":6.8,"say":"selectinload gets all books with one more query. Done."},{"at":12,"say":"Lazy: one more query for each author. 100 authors, 101 queries."}]},"fa-workers":{"kind":"tree","tree":"HTTPS proxy(Worker 1,Worker 2,Worker 3)","steps":[{"now":["HTTPS proxy"],"say":"Users reach only the proxy. It does HTTPS."},{"good":["Worker 1","Worker 2","Worker 3"],"tag":{"Worker 1":"core 1","Worker 2":"core 2","Worker 3":"core 3"},"say":"Each worker is a process of its own, on its own core."},{"bad":["Worker 1","Worker 2","Worker 3"],"tag":{"Worker 1":"visits = 5","Worker 2":"visits = 2","Worker 3":"visits = 9"},"say":"A counter in memory is wrong: each worker has its own."},{"now":["HTTPS proxy"],"good":["Worker 1","Worker 2","Worker 3"],"tag":{"HTTPS proxy":"shares out requests","Worker 1":"no shared memory","Worker 2":"use Redis for that","Worker 3":"one for each core"},"say":"About one worker per core. Shared data lives outside."}]},"fa-long-job":{"kind":"lanes","lanes":["Client","API","Queue","Worker"],"steps":[{"put":[["make a report"],[],[],[]],"say":"The client asks for a big report."},{"put":[["+202, job 7"],[],["job 7"],[]],"say":"The API puts the job in a queue and answers at once."},{"put":[["+202, job 7"],["+free for others"],[],["job 7"]],"say":"A worker takes the job. The API is free."},{"put":[["GET /reports/7"],["status: \"running\""],[],["job 7"]],"say":"The client asks how far it is."},{"put":[["+gets the report"],["+answers fast: 202"],["+keeps the jobs"],["+does the slow work"]],"say":"Fast answer, slow work somewhere else."}]},"fa-call-services":{"kind":"time","end":10,"rows":[{"name":"One by one","bars":[[0,3,"prices","now"],[3,7,"stock","bad"]]},{"name":"Together","bars":[[0,3,"prices","good"],[0,4,"stock","good"]]},{"name":"No time limit","bars":[[0,10,"stock does not answer: user waits","bad"]]},{"name":"Limit and retry","bars":[[0,2,"stop","bad"],[3,5,"stop","bad"],[7,8.5,"ok","good"]]}],"steps":[{"at":4,"say":"Together: finished after the slower call, not after both."},{"at":7,"say":"With a limit you stop, wait a little, and try again."},{"at":10,"say":"Together, with a limit, and a longer pause before each retry."}]},"fa-rate-limit":{"kind":"time","end":10,"rows":[{"name":"Requests","bars":[[0,1,"1","good"],[1,2,"2","good"],[2,3,"3","good"],[3.1,4.4,"429","bad"],[4.5,5.8,"429","bad"],[6.5,7.5,"1","good"],[7.5,8.5,"2","good"]]},{"name":"Limit: 3","bars":[[0,6,"minute 1","now"],[6,10,"minute 2","now"]]}],"marks":[[6,"new minute","now"]],"steps":[{"at":3,"say":"The limit is 3 in one minute. Three requests are fine."},{"at":5.8,"say":"Request 4 and 5 are too many: 429, try later."},{"at":10,"say":"In the next minute the count starts again from 0."}]},"fa-cache":{"kind":"lanes","lanes":["Request","Redis (fast)","Database (slow)"],"steps":[{"put":[["A: top products"],["empty"],["has the data"]],"say":"Request A looks in the cache first. Nothing there."},{"put":[["A: top products"],["empty"],["!A waits 800 ms"]],"say":"So it asks the database. This is slow."},{"put":[["A gets the answer"],["+top products, 60 s"],["has the data"]],"say":"The result is saved in the cache for 60 seconds."},{"put":[["+B gets it in 2 ms"],["+top products, 60 s"],["has a rest"]],"say":"Request B gets it from the cache. The database does nothing."},{"put":[["A: first time","B: later"],["A: not here","+B: found, 2 ms"],["!A: slow, 800 ms","+B: no work"]],"say":"First look in the cache. Only if it is empty, ask the database."}]},"fa-idempotency":{"kind":"lanes","lanes":["Client","Saved keys","Payments"],"steps":[{"put":[["Pay, key abc"],[],[]],"say":"The client sends the payment with a random key."},{"put":[["no answer: network"],["abc: paid, answer 1"],["+payment of 500"]],"say":"The server pays and saves key and answer. The answer gets lost."},{"put":[["Pay again, key abc"],["abc: paid, answer 1"],["+payment of 500"]],"say":"The client tries again with the same key."},{"put":[["+gets answer 1"],["+abc is known: stop"],["+only one payment"]],"say":"Known key: no new payment, only the saved answer."}]},"fa-last-item":{"kind":"lanes","lanes":["User A","Stock in database","User B"],"code":"UPDATE items\nSET stock = stock - 1\nWHERE id = 1 AND stock > 0","steps":[{"put":[["A reads: 1"],["stock: 1"],["B reads: 1"]],"say":"Wrong way: both read the stock first. Both see 1."},{"put":[["A buys"],["!stock: -1"],["!B buys too"]],"say":"Both buy. One item is sold two times."},{"line":[1,2,3],"put":[["A: UPDATE"],["stock is 1, then 0"],["B has to wait"]],"say":"Right way: check and change in one step. A is first."},{"line":3,"put":[["+A: 1 row changed"],["+stock: 0"],["+B: 0 rows, sold out"]],"say":"B changes no row, because stock > 0 is false now."}],"lines":["\u003cb class=\"k\">UPDATE\u003c/b> items","\u003cb class=\"k\">SET\u003c/b> stock = stock - 1","\u003cb class=\"k\">WHERE\u003c/b> id = 1 \u003cb class=\"k\">AND\u003c/b> stock &gt; 0"]}}}</script>
+<script src="assets/board.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

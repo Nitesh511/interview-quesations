@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype of the interview practice site</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/icon.svg">
+<script>/* In the head of every page, before the CSS: no flash of the wrong theme */
+document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Go to the content</a>
+<!-- Open this file with ?only=home, topic, kinds, setup, ask, check, result, code, asked to see one page. Add &wide=1 to see the pictures at full width, &theme=dark for dark. -->
+<header class="top">
+  <a class="brand" href="index.html">Interview Board</a>
+  <nav class="top-nav" id="top-nav" aria-label="Main">
+    <div><h2>Topics</h2><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html" aria-current="page">React</a></li><li><a href="nextjs.html">Next.js</a></li><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li><li><a href="general.html">General</a></li></ul></div>
+    <div><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Real questions</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+  </nav>
+  <button class="theme" type="button" aria-label="Change to dark"></button>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
+</header>
+<main id="main">
+
+<!-- ================= home ================= -->
+<div class="page" data-page="home">
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>See the answer. Then say it.</h1>
+    <p>Interview questions from basic to hard. Every answer is a picture that plays, so you understand it before you read.</p>
+  </div>
+  <div class="hero-q"><h2>How does the event loop work?</h2><a href="javascript.html#event-loop">Open this question</a></div>
+<figure class="board" data-kind="lanes" data-state="playing" tabindex="0" aria-label="Picture" data-run style="--step-ms:2600ms">
+  <div class="board-stage">
+    <pre class="lane-code" tabindex="0"><span class="ln">console.log(<span class="s">&#39;start&#39;</span>)</span><span class="ln">setTimeout(() =&gt; console.log(<span class="s">&#39;timer&#39;</span>))</span><span class="ln">Promise.resolve()</span><span class="ln" data-on>  .then(() =&gt; console.log(<span class="s">&#39;promise&#39;</span>))</span><span class="ln">console.log(<span class="s">&#39;end&#39;</span>)</span></pre>
+    <div class="lanes" data-cols="4" >
+      <section class="lane"><h4>Call stack</h4><ul><li class="token">script</li></ul></section>
+      <section class="lane"><h4>Microtasks</h4><ul><li class="token" data-tone="now">promise callback</li></ul></section>
+      <section class="lane"><h4>Tasks</h4><ul><li class="token" data-tone="wait">timer callback</li></ul></section>
+      <section class="lane"><h4>Console</h4><ul style="min-height:194px"><li class="token">start</li></ul></section>
+    </div>
+  </div>
+  <figcaption class="board-say">The promise callback waits as a microtask.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 3</button><button class="bar-dot" type="button">Step 4</button><button class="bar-dot" type="button">Step 5</button><button class="bar-dot" type="button">Step 6</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</section>
+
+<section class="home-part wrap">
+  <h2>Choose a topic</h2>
+  <div class="topic-groups">
+    <section><h3>Front end</h3><ul class="topics">
+          <li><a class="topic" href="html.html" style="--done:0.7"><b>HTML</b><span>Semantic tags, forms, accessibility, loading</span><small>21 of 30 known</small></a></li>
+          <li><a class="topic" href="css.html" style="--done:0.45"><b>CSS</b><span>Box model, flex and grid, position, cascade</span><small>19 of 42 known</small></a></li>
+          <li><a class="topic" href="javascript.html" style="--done:0.62"><b>JavaScript</b><span>Closures, this, promises, event loop</span><small>31 of 50 known</small></a></li>
+          <li><a class="topic" href="typescript.html" style="--done:0.1"><b>TypeScript</b><span>Types, generics, narrowing</span><small>3 of 32 known</small></a></li>
+          <li><a class="topic" href="react.html" style="--done:0.35"><b>React</b><span>Rendering, hooks, state, performance</span><small>17 of 48 known</small></a></li>
+          <li><a class="topic" href="nextjs.html" style="--done:0"><b>Next.js</b><span>Server Components, caching, routing</span><small>0 of 36 known</small></a></li>
+    </ul></section>
+    <section><h3>Back end</h3><ul class="topics">
+          <li><a class="topic" href="python.html" style="--done:0.2"><b>Python</b><span>Data types, functions, classes, async</span><small>9 of 46 known</small></a></li>
+          <li><a class="topic" href="fastapi.html" style="--done:0"><b>FastAPI</b><span>Routes, validation, dependencies, tests</span><small>0 of 34 known</small></a></li>
+    </ul></section>
+    <section><h3>Every interview</h3><ul class="topics">
+          <li><a class="topic" href="general.html" style="--done:0.1"><b>General</b><span>SQL, HTTP, login, Git, system design</span><small>3 of 30 known</small></a></li>
+    </ul></section>
+  </div>
+</section>
+
+<section class="home-part wrap">
+  <h2>Practise like in the interview</h2>
+  <div class="ways">
+    <div class="way-main">
+      <h3>Mock interview</h3>
+      <p>Read a question and write your own answer. Then the picture plays, and you see which points you said and which you forgot.</p>
+      <a class="btn btn-main btn-next" href="practice.html">Start a mock interview</a>
+    </div>
+    <ul class="way-list">
+      <li><a class="way" href="code.html"><b>Code exercises</b><span>What does it print? Write the code and run the tests.</span></a></li>
+      <li><a class="way" href="asked.html"><b>Real questions</b><span>Questions people reported from interviews in Nepal and other countries.</span></a></li>
+      <li><a class="way" href="pictures.html"><b>All pictures</b><span>Play them one after the other, without questions.</span></a></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<!-- ================= topic ================= -->
+<div class="page" data-page="topic">
+<div class="learn">
+  <div class="learn-head">
+    <h1>React</h1>
+    <p>9 of 42 known</p>
+    <span class="known-line" style="--done:.214"></span>
+    <button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All questions</button>
+  </div>
+  <nav class="q-list" id="q-list" aria-label="React questions">
+    <div class="q-find">
+      <label class="find"><span class="sr">Search the questions</span><input class="field" type="search" placeholder="Search 42 questions"></label>
+      <fieldset class="seg"><legend class="sr">Level</legend><label><input type="radio" name="level" checked><span>All</span></label><label><input type="radio" name="level"><span>Basic</span></label><label><input type="radio" name="level"><span>Medium</span></label><label><input type="radio" name="level"><span>Hard</span></label></fieldset>
+    </div>
+    <div class="q-scroll">
+    <h3 class="q-group">Basic <span>12</span></h3>
+    <ol>
+      <li><a class="q-link" href="#q1" data-mark="known"><span class="q-num">1</span>What is React?</a></li>
+      <li><a class="q-link" href="#q2" data-mark="known"><span class="q-num">2</span>What is JSX?</a></li>
+      <li><a class="q-link" href="#q3" data-mark="known"><span class="q-num">3</span>What is a component?</a></li>
+      <li><a class="q-link" href="#q4" data-mark="known"><span class="q-num">4</span>What is the difference between props and state?</a></li>
+      <li><a class="q-link" href="#q5" data-mark="again"><span class="q-num">5</span>Why does a list need a key?</a></li>
+      <li><a class="q-link" href="#q6" data-mark="known"><span class="q-num">6</span>What does useState do?</a></li>
+      <li><a class="q-link" href="#q7" data-mark="known"><span class="q-num">7</span>How do you show something only sometimes?</a></li>
+      <li><a class="q-link" href="#q8"><span class="q-num">8</span>What is a controlled input?</a></li>
+      <li><a class="q-link" href="#q9" data-mark="known"><span class="q-num">9</span>How do you pass data from a child to its parent?</a></li>
+      <li><a class="q-link" href="#q10" data-mark="known"><span class="q-num">10</span>What is a fragment?</a></li>
+      <li><a class="q-link" href="#q11"><span class="q-num">11</span>How do you handle a click?</a></li>
+      <li><a class="q-link" href="#q12" data-mark="again"><span class="q-num">12</span>What is the virtual DOM?</a></li>
+    </ol>
+    <h3 class="q-group">Medium <span>18</span></h3>
+    <ol>
+      <li><a class="q-link" href="#q13" data-mark="known" aria-current="true"><span class="q-num">13</span>What happens when you call setState?</a></li>
+      <li><a class="q-link" href="#q14"><span class="q-num">14</span>Why is state not changed at once?</a></li>
+      <li><a class="q-link" href="#q15"><span class="q-num">15</span>When does useEffect run?</a></li>
+      <li><a class="q-link" href="#q16"><span class="q-num">16</span>What does the cleanup function do?</a></li>
+      <li><a class="q-link" href="#q17"><span class="q-num">17</span>What is the difference between useRef and useState?</a></li>
+      <li><a class="q-link" href="#q18"><span class="q-num">18</span>What does "lift state up" mean?</a></li>
+      <li><a class="q-link" href="#q19"><span class="q-num">19</span>What is context, and when is it a bad idea?</a></li>
+      <li><a class="q-link" href="#q20"><span class="q-num">20</span>What are the rules of hooks?</a></li>
+      <li><a class="q-link" href="#q21"><span class="q-num">21</span>How do you write your own hook?</a></li>
+      <li><a class="q-link" href="#q22"><span class="q-num">22</span>When does a component render again?</a></li>
+      <li><a class="q-link" href="#q23"><span class="q-num">23</span>What does React.memo do?</a></li>
+      <li><a class="q-link" href="#q24"><span class="q-num">24</span>What is the difference between useMemo and useCallback?</a></li>
+      <li><a class="q-link" href="#q25"><span class="q-num">25</span>How do you load data in a component?</a></li>
+      <li><a class="q-link" href="#q26"><span class="q-num">26</span>How do you stop a race between two requests?</a></li>
+      <li><a class="q-link" href="#q27"><span class="q-num">27</span>What is an error boundary?</a></li>
+      <li><a class="q-link" href="#q28"><span class="q-num">28</span>What does Suspense do?</a></li>
+      <li><a class="q-link" href="#q29"><span class="q-num">29</span>What is a portal?</a></li>
+      <li><a class="q-link" href="#q30"><span class="q-num">30</span>How do forms work with actions in React 19?</a></li>
+    </ol>
+    <h3 class="q-group">Hard <span>12</span></h3>
+    <ol>
+      <li><a class="q-link" href="#q31"><span class="q-num">31</span>How does React compare two trees?</a></li>
+      <li><a class="q-link" href="#q32"><span class="q-num">32</span>What is concurrent rendering?</a></li>
+      <li><a class="q-link" href="#q33"><span class="q-num">33</span>What does useTransition do, and when would you use it instead of a debounce?</a></li>
+      <li><a class="q-link" href="#q34"><span class="q-num">34</span>What is hydration, and why does a mismatch happen?</a></li>
+      <li><a class="q-link" href="#q35"><span class="q-num">35</span>What does the React Compiler do for you?</a></li>
+      <li><a class="q-link" href="#q36"><span class="q-num">36</span>What is the difference between Server Components and Client Components?</a></li>
+      <li><a class="q-link" href="#q37"><span class="q-num">37</span>How do you find a slow component?</a></li>
+      <li><a class="q-link" href="#q38"><span class="q-num">38</span>How would you show a list with ten thousand rows?</a></li>
+      <li><a class="q-link" href="#q39"><span class="q-num">39</span>What does useSyncExternalStore solve?</a></li>
+      <li><a class="q-link" href="#q40"><span class="q-num">40</span>What is tearing?</a></li>
+      <li><a class="q-link" href="#q41"><span class="q-num">41</span>How does useOptimistic work?</a></li>
+      <li><a class="q-link" href="#q42"><span class="q-num">42</span>How do you design a component library for many teams?</a></li>
+    </ol>
+    </div>
+  </nav>
+  <div class="q-view">
+    <article class="q" id="q13">
+      <h2 class="q-title">What happens when you call setState?</h2>
+      <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 13 of 42</span><a class="src" href="https://react.dev/learn/render-and-commit">react.dev</a></p>
+<figure class="board" data-kind="flow" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <ol class="flow">
+      <li class="flow-box" data-tone="done"><b>Trigger</b><small>setCount(1)</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Render</b><small>React calls your component</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Compare</b><small>What is different?</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="good"><b>Commit</b><small>The DOM changes</small></li>
+    </ol>
+  </div>
+  <figcaption class="board-say">Only the changed part of the DOM is updated.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+      <div class="q-body">
+        <section class="q-part part-say"><h3>Say this</h3><p class="q-say">React plans a new render. It calls the component again, compares the new result with the old one, and then changes only the different parts of the DOM. The browser paints after that.</p></section>
+        <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> Counter() {
+  <b class="k">const</b> [count, setCount] = useState(0)
+
+  <b class="k">function</b> add() {
+    setCount(count + 1)   <span class="c">// asks for a new render</span>
+    console.log(count)    <span class="c">// still the old value</span>
+  }
+
+  <b class="k">return</b> &lt;button onClick={add}&gt;Clicked {count} times&lt;/button&gt;
+}</code></pre></section>
+        <section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The value does not change on the next line. The new value comes with the next render.</p></section>
+        <section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It asks for a new render</li><li>React compares old and new</li><li>Only the changed DOM is updated</li></ul></section>
+      </div>
+      <div class="q-actions">
+        <button class="btn btn-known" type="button" aria-pressed="true">I know it</button>
+        <button class="btn btn-again" type="button" aria-pressed="false">Practise again</button>
+        <a class="btn btn-prev push" href="#q12">Previous</a>
+        <a class="btn btn-main btn-next" href="#q14">Next</a>
+      </div>
+    </article>
+  </div>
+</div>
+</div>
+
+<!-- ================= kinds ================= -->
+<div class="page" data-page="kinds">
+<div class="wrap">
+<div class="page-head"><h1>All pictures</h1><p>Each kind of picture, in the middle of playing and at the end.</p></div>
+<section class="wall-topic"><h2>flow</h2><div class="wall-grid">
+<article><h3><a href="#">Middle</a></h3>
+<figure class="board" data-kind="flow" data-state="playing" tabindex="0" aria-label="Picture" data-run>
+  <div class="board-stage">
+    <ol class="flow">
+      <li class="flow-box" data-tone="done"><b>Trigger</b><small>setCount(1)</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Render</b><small>React calls your component</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="now"><b>Compare</b><small>What is different?</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true"><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box"><b>Commit</b><small>The DOM changes</small></li>
+    </ol>
+  </div>
+  <figcaption class="board-say">React compares the new result with the old one.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">End</a></h3>
+<figure class="board" data-kind="flow" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <ol class="flow">
+      <li class="flow-box" data-tone="done"><b>Trigger</b><small>setCount(1)</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Render</b><small>React calls your component</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Compare</b><small>What is different?</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="good"><b>Commit</b><small>The DOM changes</small></li>
+    </ol>
+  </div>
+  <figcaption class="board-say">Only the changed part of the DOM is updated.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">Five boxes</a></h3>
+<figure class="board" data-kind="flow" data-state="paused" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <ol class="flow">
+      <li class="flow-box" data-tone="done"><b>Trigger</b><small>setCount(1)</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Render</b><small>React calls your component</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Compare</b><small>What is different?</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Commit</b><small>The DOM changes</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="now"><b>Paint</b><small>The browser draws</small></li>
+    </ol>
+  </div>
+  <figcaption class="board-say">The browser paints after the DOM has changed.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="done">Step 4</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 5</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">Six boxes, with a way back</a></h3>
+<figure class="board" data-kind="flow" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <ol class="flow" data-loop="on">
+      <li class="flow-box" data-tone="done"><b>Write a test</b><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="bad"><b>Run it</b><small>It must fail</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="done"><b>Write code</b><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="good"><b>Run it again</b><small>It passes</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="wait"><b>Clean the code</b><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="now"><b>Next test</b></li>
+    </ol>
+  </div>
+  <figcaption class="board-say">The loop starts again. A failed test stops it.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="done">Step 4</button><button class="bar-dot" type="button" data-tone="done">Step 5</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 6</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">Three boxes, the way back is not used yet</a></h3>
+<figure class="board" data-kind="flow" data-state="paused" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <ol class="flow" data-loop="off">
+      <li class="flow-box" data-tone="done"><b>Render</b><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true" data-on><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box" data-tone="now"><b>Effect runs</b><small>after paint</small><svg class="flow-arrow" viewBox="0 0 34 20" aria-hidden="true"><path d="M1 10h31M24 3l8 7-8 7"/><path class="ink" pathLength="1" d="M1 10h31M24 3l8 7-8 7"/></svg></li>
+      <li class="flow-box"><b>Cleanup</b><small>before the next run</small></li>
+    </ol>
+  </div>
+  <figcaption class="board-say">A new effect run first cleans up the old one.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+<section class="wall-topic"><h2>compare</h2><div class="wall-grid">
+<article><h3><a href="#">Middle</a></h3>
+<figure class="board" data-kind="compare" data-state="playing" tabindex="0" aria-label="Picture" data-run>
+  <div class="board-stage">
+    <table class="cmp">
+      <thead><tr><th></th><th scope="col">var</th><th scope="col">let</th><th scope="col">const</th></tr></thead>
+      <tbody>
+        <tr data-on><th scope="row">Can get a new value</th><td class="yes">yes</td><td class="yes">yes</td><td class="no">no</td></tr>
+        <tr data-on><th scope="row">Lives in</th><td>function</td><td>block</td><td>block</td></tr>
+        <tr><th scope="row">Can use before the line</th><td>undefined</td><td class="no">no</td><td class="no">no</td></tr>
+        <tr><th scope="row">Declare it twice</th><td class="yes">yes</td><td class="no">no</td><td class="no">no</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="board-say">var ignores the block. let and const stay inside it.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">End</a></h3>
+<figure class="board" data-kind="compare" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <table class="cmp">
+      <thead><tr><th></th><th scope="col">var</th><th scope="col">let</th><th scope="col">const</th></tr></thead>
+      <tbody>
+        <tr data-on><th scope="row">Can get a new value</th><td class="yes">yes</td><td class="yes">yes</td><td class="no">no</td></tr>
+        <tr data-on><th scope="row">Lives in</th><td>function</td><td>block</td><td>block</td></tr>
+        <tr data-on><th scope="row">Can use before the line</th><td>undefined</td><td class="no">no</td><td class="no">no</td></tr>
+        <tr data-on><th scope="row">Declare it twice</th><td class="yes">yes</td><td class="no">no</td><td class="no">no</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="board-say">Use const first, let when the value changes, never var.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">Two heads</a></h3>
+<figure class="board" data-kind="compare" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <table class="cmp">
+      <thead><tr><th></th><th scope="col">useState</th><th scope="col">useRef</th></tr></thead>
+      <tbody>
+        <tr data-on><th scope="row">New value renders again</th><td class="yes">yes</td><td class="no">no</td></tr>
+        <tr data-on><th scope="row">Value stays between renders</th><td class="yes">yes</td><td class="yes">yes</td></tr>
+        <tr data-on><th scope="row">Read it while rendering</th><td class="yes">yes</td><td class="no">no</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="board-say">Use state when the screen must show the value.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 3</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">Four heads</a></h3>
+<figure class="board" data-kind="compare" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <table class="cmp">
+      <thead><tr><th></th><th scope="col">Array</th><th scope="col">Object</th><th scope="col">Set</th><th scope="col">Map</th></tr></thead>
+      <tbody>
+        <tr data-on><th scope="row">Keeps order</th><td class="yes">yes</td><td>mostly</td><td class="yes">yes</td><td class="yes">yes</td></tr>
+        <tr data-on><th scope="row">Any type as key</th><td class="no">no</td><td class="no">no</td><td class="yes">yes</td><td class="yes">yes</td></tr>
+        <tr data-on><th scope="row">Knows its size</th><td>length</td><td class="no">no</td><td>size</td><td>size</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="board-say">Set and Map are made for fast search and unique keys.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 3</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+<section class="wall-topic"><h2>tree</h2><div class="wall-grid">
+<article><h3><a href="#">Middle</a></h3>
+<figure class="board" data-kind="tree" data-state="playing" tabindex="0" aria-label="Picture" data-run>
+  <div class="board-stage">
+    <svg class="tree" width="436" height="334" viewBox="-14 0 436 334" role="img" aria-label="Tree">
+      <path class="edge" data-tone="done" d="M211 239C211 272 155 256 155 289"/>
+      <path class="edge" data-tone="done" d="M211 239C211 272 267 256 267 289"/>
+      <path class="edge" data-tone="done" d="M291.5 147C291.5 180 211 164 211 197"/>
+      <path class="edge" data-tone="now" d="M291.5 147C291.5 180 372 164 372 197"/>
+      <path class="edge" data-tone="done" d="M167.25 55C167.25 88 43 72 43 105"/>
+      <path class="edge" data-tone="done" d="M167.25 55C167.25 88 291.5 72 291.5 105"/>
+      <g class="node" data-tone="done" transform="translate(43 126)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Header</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="done" transform="translate(155 310)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 1</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="done" transform="translate(267 310)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 2</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="done" transform="translate(211 218)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>List</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="now" transform="translate(372 218)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Form</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="done" transform="translate(291.5 126)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Main</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="done" transform="translate(167.25 34)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>App</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="tag" transform="translate(372 254)"><rect x="-41.5" y="-12" width="83" height="24" rx="5"/><text>state: 2</text></g>
+    </svg>
+  </div>
+  <figcaption class="board-say">Form gets new state, so Form renders again.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">End</a></h3>
+<figure class="board" data-kind="tree" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <svg class="tree" width="436" height="334" viewBox="-14 0 436 334" role="img" aria-label="Tree">
+      <path class="edge" data-tone="off" d="M211 239C211 272 155 256 155 289"/>
+      <path class="edge" data-tone="off" d="M211 239C211 272 267 256 267 289"/>
+      <path class="edge" data-tone="off" d="M291.5 147C291.5 180 211 164 211 197"/>
+      <path class="edge" data-tone="good" d="M291.5 147C291.5 180 372 164 372 197"/>
+      <path class="edge" data-tone="off" d="M167.25 55C167.25 88 43 72 43 105"/>
+      <path class="edge" data-tone="off" d="M167.25 55C167.25 88 291.5 72 291.5 105"/>
+      <g class="node" data-tone="off" transform="translate(43 126)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Header</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="off" transform="translate(155 310)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 1</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="off" transform="translate(267 310)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 2</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="off" transform="translate(211 218)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>List</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="good" transform="translate(372 218)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Form</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="off" transform="translate(291.5 126)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Main</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="off" transform="translate(167.25 34)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>App</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="tag" transform="translate(372 254)"><rect x="-41.5" y="-12" width="83" height="24" rx="5"/><text>state: 2</text></g>
+    </svg>
+  </div>
+  <figcaption class="board-say">Put state low. Then only a small part renders again.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">All tones</a></h3>
+<figure class="board" data-kind="tree" data-state="paused" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <svg class="tree" width="436" height="334" viewBox="-14 0 436 334" role="img" aria-label="Tree">
+      <path class="edge" data-tone="bad" d="M211 239C211 272 155 256 155 289"/>
+      <path class="edge" data-tone="bad" d="M211 239C211 272 267 256 267 289"/>
+      <path class="edge" data-tone="bad" d="M291.5 147C291.5 180 211 164 211 197"/>
+      <path class="edge" data-tone="wait" d="M291.5 147C291.5 180 372 164 372 197"/>
+      <path class="edge" data-tone="done" d="M167.25 55C167.25 88 43 72 43 105"/>
+      <path class="edge" data-tone="now" d="M167.25 55C167.25 88 291.5 72 291.5 105"/>
+      <g class="node" data-tone="done" transform="translate(43 126)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Header</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="bad" transform="translate(155 310)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 1</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="bad" transform="translate(267 310)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 2</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="bad" transform="translate(211 218)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>List</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="wait" transform="translate(372 218)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Form</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="now" transform="translate(291.5 126)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Main</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="done" transform="translate(167.25 34)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>App</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="tag" transform="translate(291.5 162)"><rect x="-41.5" y="-12" width="83" height="24" rx="5"/><text>state: 2</text></g>
+    </svg>
+  </div>
+  <figcaption class="board-say">Main and all parts below it render again.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">On a narrow board</a></h3>
+<figure class="board" data-kind="tree" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <svg class="tree" width="239" height="371" viewBox="-13 0 239 371" role="img" aria-label="Tree">
+      <path class="edge" data-tone="off" d="M16.5 43.5V66.5q0 10 10 10H31.5"/>
+      <path class="edge" data-tone="done" d="M16.5 43.5V120.5q0 10 10 10H31.5"/>
+      <path class="edge" data-tone="good" d="M46.5 151.5V174.5q0 10 10 10H61.5"/>
+      <path class="edge" data-tone="good" d="M76.5 205.5V228.5q0 10 10 10H91.5"/>
+      <path class="edge" data-tone="bad" d="M76.5 205.5V282.5q0 10 10 10H91.5"/>
+      <path class="edge" data-tone="now" d="M46.5 151.5V336.5q0 10 10 10H61.5"/>
+      <g class="node" data-tone="off" transform="translate(37.5 22.5)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>App</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="off" transform="translate(74.5 76.5)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Header</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="done" transform="translate(67.5 130.5)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Main</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="good" transform="translate(97.5 184.5)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>List</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="good" transform="translate(134.5 238.5)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 1</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="bad" transform="translate(134.5 292.5)"><rect x="-43" y="-21" width="86" height="42" rx="8"/><text>Item 2</text><g class="badge" transform="translate(41 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="node" data-tone="now" transform="translate(97.5 346.5)"><rect x="-36" y="-21" width="72" height="42" rx="8"/><text>Form</text><g class="badge" transform="translate(34 -20)"><circle r="11"/><path class="b-yes" d="M-4.5 0.5l3 3 6-7"/><path class="b-no" d="M-3.5-3.5l7 7M3.5-3.5l-7 7"/><path class="b-wait" d="M0-5v5l3 2"/></g></g>
+      <g class="tag" transform="translate(185 346.5)"><rect x="-41.5" y="-12" width="83" height="24" rx="5"/><text>state: 2</text></g>
+    </svg>
+  </div>
+  <figcaption class="board-say">Narrow board: the same tree, one name on each line.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+<section class="wall-topic"><h2>nest</h2><div class="wall-grid">
+<article><h3><a href="#">Middle</a></h3>
+<figure class="board" data-kind="nest" data-state="playing" tabindex="0" aria-label="Picture" data-run>
+  <div class="board-stage">
+    <div class="nest"><span class="nest-name">document</span><div class="nest-in">
+      <div class="nest" data-tone="now"><span class="nest-name">form</span><div class="nest-in">
+        <div class="nest"><span class="nest-name">label</span><div class="nest-in"></div></div>
+        <div class="nest" data-tone="done"><span class="nest-name">button</span><div class="nest-in"></div></div>
+      </div></div>
+    </div></div>
+  </div>
+  <figcaption class="board-say">The event goes up to the form.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">End</a></h3>
+<figure class="board" data-kind="nest" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="nest" data-tone="good"><span class="nest-name">document</span><span class="nest-tag">3rd</span><div class="nest-in">
+      <div class="nest" data-tone="good"><span class="nest-name">form</span><span class="nest-tag">2nd</span><div class="nest-in">
+        <div class="nest" data-tone="off"><span class="nest-name">label</span><div class="nest-in"></div></div>
+        <div class="nest" data-tone="good"><span class="nest-name">button</span><span class="nest-tag">1st</span><div class="nest-in"></div></div>
+      </div></div>
+    </div></div>
+  </div>
+  <figcaption class="board-say">The event goes up through every parent.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+<section class="wall-topic"><h2>lanes with code</h2><div class="wall-grid">
+<article><h3><a href="#">Middle</a></h3>
+<figure class="board" data-kind="lanes" data-state="playing" tabindex="0" aria-label="Picture" data-run style="--step-ms:2600ms">
+  <div class="board-stage">
+    <pre class="lane-code" tabindex="0"><span class="ln">console.log(<span class="s">&#39;start&#39;</span>)</span><span class="ln">setTimeout(() =&gt; console.log(<span class="s">&#39;timer&#39;</span>))</span><span class="ln">Promise.resolve()</span><span class="ln" data-on>  .then(() =&gt; console.log(<span class="s">&#39;promise&#39;</span>))</span><span class="ln">console.log(<span class="s">&#39;end&#39;</span>)</span></pre>
+    <div class="lanes" data-cols="4" >
+      <section class="lane"><h4>Call stack</h4><ul><li class="token">script</li></ul></section>
+      <section class="lane"><h4>Microtasks</h4><ul><li class="token" data-tone="now">promise callback</li></ul></section>
+      <section class="lane"><h4>Tasks</h4><ul><li class="token" data-tone="wait">timer callback</li></ul></section>
+      <section class="lane"><h4>Console</h4><ul style="min-height:194px"><li class="token">start</li></ul></section>
+    </div>
+  </div>
+  <figcaption class="board-say">The promise callback waits as a microtask.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 3</button><button class="bar-dot" type="button">Step 4</button><button class="bar-dot" type="button">Step 5</button><button class="bar-dot" type="button">Step 6</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">End</a></h3>
+<figure class="board" data-kind="lanes" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <pre class="lane-code" tabindex="0"><span class="ln">console.log(<span class="s">&#39;start&#39;</span>)</span><span class="ln">setTimeout(() =&gt; console.log(<span class="s">&#39;timer&#39;</span>))</span><span class="ln">Promise.resolve()</span><span class="ln">  .then(() =&gt; console.log(<span class="s">&#39;promise&#39;</span>))</span><span class="ln">console.log(<span class="s">&#39;end&#39;</span>)</span></pre>
+    <div class="lanes" data-cols="4" >
+      <section class="lane"><h4>Call stack</h4><ul></ul></section>
+      <section class="lane"><h4>Microtasks</h4><ul></ul></section>
+      <section class="lane"><h4>Tasks</h4><ul></ul></section>
+      <section class="lane"><h4>Console</h4><ul style="min-height:194px"><li class="token">1. start</li><li class="token">2. end</li><li class="token" data-tone="good">3. promise</li><li class="token" data-tone="wait">4. timer</li></ul></section>
+    </div>
+  </div>
+  <figcaption class="board-say">All microtasks run first. Then the timer runs.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="done">Step 4</button><button class="bar-dot" type="button" data-tone="done">Step 5</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 6</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+<section class="wall-topic"><h2>time</h2><div class="wall-grid">
+<article><h3><a href="#">Middle</a></h3>
+<figure class="board" data-kind="time" data-state="playing" tabindex="0" aria-label="Picture" data-run>
+  <div class="board-stage">
+    <div class="time" style="--at:0.4">
+      <div class="time-row"><span class="time-name">One by one</span><div class="time-track"><span class="time-bar" data-tone="now" style="--from:0;--to:0.3">user</span><span class="time-bar" data-tone="now" style="--from:0.3;--to:0.6">posts</span><span class="time-bar" data-tone="now" style="--from:0.6;--to:0.8">photos</span></div></div>
+      <div class="time-row"><span class="time-name">Together</span><div class="time-track" style="--lanes:3"><span class="time-bar" data-tone="good" style="--from:0;--to:0.3">user</span><span class="time-bar" data-tone="good" style="--from:0;--to:0.3;--lane:1">posts</span><span class="time-bar" data-tone="good" style="--from:0;--to:0.2;--lane:2">photos</span></div></div>
+      <span class="time-mark" data-tone="good" style="--x:0.3;--drop:204px">all here</span>
+      <span class="time-mark" data-tone="bad" style="--x:0.8;--drop:204px">all here</span>
+      <span class="time-head"></span>
+    </div>
+  </div>
+  <figcaption class="board-say">Together: everything has arrived after 3 seconds.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">End</a></h3>
+<figure class="board" data-kind="time" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="time" style="--at:1">
+      <div class="time-row"><span class="time-name">One by one</span><div class="time-track"><span class="time-bar" data-tone="now" style="--from:0;--to:0.3">user</span><span class="time-bar" data-tone="now" style="--from:0.3;--to:0.6">posts</span><span class="time-bar" data-tone="now" style="--from:0.6;--to:0.8">photos</span></div></div>
+      <div class="time-row"><span class="time-name">Together</span><div class="time-track" style="--lanes:3"><span class="time-bar" data-tone="good" style="--from:0;--to:0.3">user</span><span class="time-bar" data-tone="good" style="--from:0;--to:0.3;--lane:1">posts</span><span class="time-bar" data-tone="good" style="--from:0;--to:0.2;--lane:2">photos</span></div></div>
+      <span class="time-mark" data-tone="good" style="--x:0.3;--drop:204px">all here</span>
+      <span class="time-mark" data-tone="bad" style="--x:0.8;--drop:204px">all here</span>
+      <span class="time-head"></span>
+    </div>
+  </div>
+  <figcaption class="board-say">Promise.all takes as long as the slowest request.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 3</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">All tones</a></h3>
+<figure class="board" data-kind="time" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="time" style="--at:1">
+      <div class="time-row"><span class="time-name">HTML arrives</span><div class="time-track"><span class="time-bar" data-tone="wait" style="--from:0;--to:0.2">wait</span><span class="time-bar" data-tone="good" style="--from:0.2;--to:0.4">show text</span></div></div>
+      <div class="time-row"><span class="time-name">JavaScript</span><div class="time-track"><span class="time-bar" data-tone="off" style="--from:0.2;--to:0.6">download</span><span class="time-bar" data-tone="bad" style="--from:0.6;--to:0.8">hydrate</span></div></div>
+      <span class="time-mark" data-tone="good" style="--x:0.8;--drop:124px">works</span>
+      <span class="time-head"></span>
+    </div>
+  </div>
+  <figcaption class="board-say">The page can be used only after hydration.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 3</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+<section class="wall-topic"><h2>live</h2><div class="wall-grid">
+<article><h3><a href="#">Middle</a></h3>
+<figure class="board" data-kind="live" data-state="playing" tabindex="0" aria-label="Picture" data-run>
+  <div class="board-stage">
+    <div class="live-names"><button type="button" aria-pressed="false">position: static</button><button type="button" aria-pressed="true">position: relative</button><button type="button" aria-pressed="false">position: absolute</button></div>
+    <div class="live-host" data-css=".area{display:flex;align-items:start;min-height:170px;position:relative}.hot{position:relative;left:30px;top:30px}"><template><div class="area"><div class="box">1</div><div class="box hot">2</div><div class="box">3</div></div><p class="note">Box 2 changes. The dashed line is its parent.</p></template></div>
+  </div>
+  <figcaption class="board-say">It moves, but its old space stays.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">End</a></h3>
+<figure class="board" data-kind="live" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="live-names"><button type="button" aria-pressed="false">position: static</button><button type="button" aria-pressed="false">position: relative</button><button type="button" aria-pressed="true">position: absolute</button></div>
+    <div class="live-host" data-css=".area{display:flex;align-items:start;min-height:170px;position:relative}.hot{position:absolute;right:12px;bottom:12px}"><template><div class="area"><div class="box">1</div><div class="box hot">2</div><div class="box">3</div></div><p class="note">Box 2 changes. The dashed line is its parent.</p></template></div>
+  </div>
+  <figcaption class="board-say">It leaves the flow. Box 3 takes its place.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 3</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+<section class="wall-topic"><h2>widget</h2><div class="wall-grid">
+<article><h3><a href="#">flex</a></h3>
+<figure class="board" data-kind="widget" data-state="paused" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="widget" data-name="flex">
+      <div class="widget-stage"><div class="area" style="display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:190px"><div class="box hot">1</div><div class="box">2</div><div class="box">3</div></div><p class="widget-css" style="margin-top:14px"><code>display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 8px;</code></p></div>
+      <div class="widget-controls" role="group" aria-label="Try it yourself"><label>flex-direction<span class="pick"><select class="field"><option selected>row</option><option>column</option></select></span></label><label>justify-content<span class="pick"><select class="field"><option>flex-start</option><option>center</option><option>flex-end</option><option selected>space-between</option><option>space-evenly</option></select></span></label><label>align-items<span class="pick"><select class="field"><option>stretch</option><option>flex-start</option><option selected>center</option><option>flex-end</option></select></span></label><label><span>gap: <output>8px</output></span><input type="range" min="0" max="40" value="8"></label></div>
+    </div>
+  </div>
+  <figcaption class="board-say">The free space goes between the boxes.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">box-model</a></h3>
+<figure class="board" data-kind="widget" data-state="paused" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="widget" data-name="box-model">
+      <div class="widget-stage"><div class="bm bm-margin" style="--pad:22px;width:max-content;margin-inline:auto"><span class="bm-label">margin 22</span><div class="bm bm-border" style="--pad:20px"><span class="bm-label">border 20</span><div class="bm bm-padding" style="--pad:24px"><span class="bm-label">padding 24</span><div class="bm-content" style="width:92px">content</div></div></div></div><p style="margin-top:14px;text-align:center"><b>Box on the screen: 180px wide.</b> Content gets 92.</p></div>
+      <div class="widget-controls" role="group" aria-label="Try it yourself"><fieldset><legend>box-sizing</legend><div class="seg"><label><input type="radio" name="bs"><span>content-box</span></label><label><input type="radio" name="bs" checked><span>border-box</span></label></div></fieldset><label><span>width: <output>180px</output></span><input type="range" min="0" max="220" value="180"></label><label><span>padding: <output>24px</output></span><input type="range" min="0" max="32" value="24"></label><label><span>border: <output>20px</output></span><input type="range" min="0" max="24" value="20"></label><label><span>margin: <output>22px</output></span><input type="range" min="0" max="32" value="22"></label></div>
+    </div>
+  </div>
+  <figcaption class="board-say">With border-box, padding and border are inside the width.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">debounce</a></h3>
+<figure class="board" data-kind="widget" data-state="paused" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="widget" data-name="debounce">
+      <div class="widget-stage"><div class="ticks"><span>Your calls</span><div><i style="--x:0.05"></i><i style="--x:0.085"></i><i style="--x:0.12"></i><i style="--x:0.155"></i><i style="--x:0.19"></i><i style="--x:0.225"></i><i style="--x:0.26"></i><i style="--x:0.295"></i></div><span>Debounce</span><div><i data-tone="good" style="--x:.395"></i></div><span>Throttle</span><div><i data-tone="good" style="--x:.05"></i><i data-tone="good" style="--x:.155"></i><i data-tone="good" style="--x:.26"></i></div></div></div>
+      <div class="widget-controls" role="group" aria-label="Try it yourself"><button class="btn btn-main" type="button">Press many times</button><label><span>Wait: <output>400ms</output></span><input type="range" min="0" max="1000" value="400"></label></div>
+    </div>
+  </div>
+  <figcaption class="board-say">Typing stops. Debounce waits, then runs one time.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article><h3><a href="#">rerender</a></h3>
+<figure class="board" data-kind="widget" data-state="paused" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <div class="widget" data-name="rerender">
+      <div class="widget-stage"><div class="nest"><span class="nest-name"><button type="button" class="comp">App <span class="count">1</span></button></span><div class="nest-in"><div class="nest"><span class="nest-name"><button type="button" class="comp">Header <span class="count">1</span></button></span><div class="nest-in"></div></div><div class="nest"><span class="nest-name"><button type="button" class="comp" data-tone="now">Shop <span class="count">2</span></button></span><div class="nest-in"><div class="nest"><span class="nest-name"><button type="button" class="comp" data-tone="bad">Filters <span class="count">2</span></button></span><div class="nest-in"></div></div><div class="nest"><span class="nest-name"><button type="button" class="comp" data-tone="bad">List <span class="count">2</span></button></span><div class="nest-in"></div></div></div></div></div></div></div>
+      <div class="widget-controls" role="group" aria-label="Try it yourself"><fieldset><legend>memo</legend><div class="seg"><label><input type="radio" name="memo" checked><span>off</span></label><label><input type="radio" name="memo"><span>on</span></label></div></fieldset><p>Press a component to change its state.</p></div>
+    </div>
+  </div>
+  <figcaption class="board-say">State changes in Shop. All of its children render too.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+</div></section>
+</div>
+</div>
+
+<!-- ================= setup ================= -->
+<div class="page" data-page="setup">
+<div class="wrap">
+<div class="page-head"><h1>Mock interview</h1><p>Answer in your own words. Then compare your answer with the picture.</p></div>
+<form class="setup">
+  <fieldset><legend>Topics</legend><div class="chips"><label class="chip"><input type="checkbox"><span>HTML</span></label><label class="chip"><input type="checkbox"><span>CSS</span></label><label class="chip"><input type="checkbox" checked><span>JavaScript</span></label><label class="chip"><input type="checkbox"><span>TypeScript</span></label><label class="chip"><input type="checkbox" checked><span>React</span></label><label class="chip"><input type="checkbox"><span>Next.js</span></label><label class="chip"><input type="checkbox"><span>Python</span></label><label class="chip"><input type="checkbox"><span>FastAPI</span></label><label class="chip"><input type="checkbox"><span>General</span></label></div></fieldset>
+  <fieldset><legend>Level</legend><div class="seg"><label><input type="radio" name="level" value="All levels" checked><span>All levels</span></label><label><input type="radio" name="level" value="Basic"><span>Basic</span></label><label><input type="radio" name="level" value="Medium"><span>Medium</span></label><label><input type="radio" name="level" value="Hard"><span>Hard</span></label></div></fieldset>
+  <fieldset><legend>Number of questions</legend><div class="seg"><label><input type="radio" name="count" value="5"><span>5</span></label><label><input type="radio" name="count" value="10" checked><span>10</span></label><label><input type="radio" name="count" value="20"><span>20</span></label></div></fieldset>
+  <div class="ask-bar"><button class="btn btn-main btn-next" type="submit">Start</button><p>98 questions fit your choice.</p></div>
+</form>
+</div>
+</div>
+
+<!-- ================= ask ================= -->
+<div class="page" data-page="ask">
+<div class="wrap practice">
+<div class="count-line"><p>Question 4 of 10</p><span class="mark" data-mark="known"></span><span class="mark" data-mark="again"></span><span class="mark" data-mark="known"></span><span class="mark" aria-current="step"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span></div>
+<section class="ask">
+  <h2 class="q-title">Why is state not changed at once?</h2>
+  <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>React</span></p>
+  <label class="answer-label" for="answer">Your answer</label>
+  <textarea class="answer" id="answer" placeholder="Write it as you would say it.">React waits. It puts the change in a queue and renders again after my function has finished</textarea>
+  <div class="ask-bar"><button class="btn btn-main" type="button">Check my answer</button><button class="btn" type="button">I do not know</button><p>Ctrl and Enter also checks.</p></div>
+</section>
+</div>
+</div>
+
+<!-- ================= check ================= -->
+<div class="page" data-page="check">
+<div class="wrap practice">
+<div class="count-line"><p>Question 4 of 10</p><span class="mark" data-mark="known"></span><span class="mark" data-mark="again"></span><span class="mark" data-mark="known"></span><span class="mark" aria-current="step"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span></div>
+<section class="check">
+  <h2 class="q-title">Why is state not changed at once?</h2>
+<figure class="board" data-kind="lanes" data-state="playing" tabindex="0" aria-label="Picture" data-run style="--step-ms:2600ms">
+  <div class="board-stage">
+    <pre class="lane-code" tabindex="0"><span class="ln"><b class="k">function</b> add() {</span><span class="ln">  setCount(1)</span><span class="ln" data-on>  setCount(2)</span><span class="ln">}</span></pre>
+    <div class="lanes" data-cols="3" >
+      <section class="lane"><h4>Your function</h4><ul><li class="token" data-tone="now">add() runs</li></ul></section>
+      <section class="lane"><h4>Queue</h4><ul style="min-height:102px"><li class="token" data-tone="now">set 1</li><li class="token" data-tone="wait">set 2</li></ul></section>
+      <section class="lane"><h4>Screen</h4><ul><li class="token">count: 0</li></ul></section>
+    </div>
+  </div>
+  <figcaption class="board-say">React puts each change in a queue.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Pause</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button">Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="now" aria-current="step">Step 2</button><button class="bar-dot" type="button">Step 3</button><button class="bar-dot" type="button">Step 4</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+  <div class="check-side">
+    <section><h3>You said 2 of 3 points</h3><ul class="q-points"><li data-hit>State is fixed for one render</li><li data-hit>The change goes into a queue</li><li>Many changes make one render<small>Not found in your answer</small></li></ul></section>
+    <section><h3>Your answer</h3><p class="your-answer">React waits. It puts the change in a queue and renders again after my function has finished</p></section>
+  </div>
+  <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Each render has its own fixed state. When I call the setter, React puts the change in a queue. After my function has finished, it does all changes in one new render.</p></section>
+  <div class="q-actions"><button class="btn btn-known" type="button">I knew it</button><button class="btn btn-again" type="button">Practise again</button></div>
+</section>
+</div>
+</div>
+
+<!-- ================= result ================= -->
+<div class="page" data-page="result">
+<div class="wrap practice">
+<section class="result">
+  <h2>You knew 7 of 10</h2>
+  <div class="count-line"><span class="mark" data-mark="known"></span><span class="mark" data-mark="again"></span><span class="mark" data-mark="known"></span><span class="mark" data-mark="known"></span><span class="mark" data-mark="again"></span><span class="mark" data-mark="known"></span><span class="mark" data-mark="known"></span><span class="mark" data-mark="again"></span><span class="mark" data-mark="known"></span><span class="mark" data-mark="known"></span></div>
+  <h3>Practise these again</h3>
+  <ul class="weak"><li><a href="#">When does useEffect run?<span>React</span></a></li><li><a href="#">What is a closure?<span>JavaScript</span></a></li><li><a href="#">What does useTransition do, and when would you use it instead of a debounce?<span>React</span></a></li></ul>
+  <div class="ask-bar"><button class="btn btn-main" type="button">Practise these 3</button><button class="btn" type="button">New interview</button></div>
+</section>
+</div>
+</div>
+
+<!-- ================= code ================= -->
+<div class="page" data-page="code">
+<div class="wrap">
+<div class="page-head"><h1>Code exercises</h1><p>First say what the code prints. Then write your own.</p></div>
+<div class="exercises">
+<article class="print">
+  <h2>What does it print?</h2>
+  <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>JavaScript</span></p>
+  <pre class="code" tabindex="0"><code>console.log(<span class="s">&#39;start&#39;</span>)
+setTimeout(() =&gt; console.log(<span class="s">&#39;timer&#39;</span>))
+Promise.resolve()
+  .then(() =&gt; console.log(<span class="s">&#39;promise&#39;</span>))
+console.log(<span class="s">&#39;end&#39;</span>)</code></pre>
+  <div class="choices">
+    <button class="choice" type="button" disabled data-wrong>start timer promise end</button>
+    <button class="choice" type="button" disabled data-right>start end promise timer</button>
+    <button class="choice" type="button" disabled>start end timer promise</button>
+  </div>
+  <p class="why">The normal lines run first. Then all microtasks run, so the promise comes before the timer.</p>
+<figure class="board" data-kind="lanes" data-state="ended" tabindex="0" aria-label="Picture">
+  <div class="board-stage">
+    <pre class="lane-code" tabindex="0"><span class="ln">console.log(<span class="s">&#39;start&#39;</span>)</span><span class="ln">setTimeout(() =&gt; console.log(<span class="s">&#39;timer&#39;</span>))</span><span class="ln">Promise.resolve()</span><span class="ln">  .then(() =&gt; console.log(<span class="s">&#39;promise&#39;</span>))</span><span class="ln">console.log(<span class="s">&#39;end&#39;</span>)</span></pre>
+    <div class="lanes" data-cols="4" >
+      <section class="lane"><h4>Call stack</h4><ul></ul></section>
+      <section class="lane"><h4>Microtasks</h4><ul></ul></section>
+      <section class="lane"><h4>Tasks</h4><ul></ul></section>
+      <section class="lane"><h4>Console</h4><ul style="min-height:194px"><li class="token">1. start</li><li class="token">2. end</li><li class="token" data-tone="good">3. promise</li><li class="token" data-tone="wait">4. timer</li></ul></section>
+    </div>
+  </div>
+  <figcaption class="board-say">All microtasks run first. Then the timer runs.</figcaption>
+  <div class="board-bar">
+    <button class="bar-play" type="button">Play again</button>
+    <button class="bar-prev" type="button">Step back</button>
+    <button class="bar-next" type="button" disabled>Step forward</button>
+    <div class="bar-steps"><button class="bar-dot" type="button" data-tone="done">Step 1</button><button class="bar-dot" type="button" data-tone="done">Step 2</button><button class="bar-dot" type="button" data-tone="done">Step 3</button><button class="bar-dot" type="button" data-tone="done">Step 4</button><button class="bar-dot" type="button" data-tone="done">Step 5</button><button class="bar-dot" type="button" data-tone="good" aria-current="step">Step 6</button></div>
+    <button class="bar-speed" type="button" aria-label="Speed: normal">1×</button>
+  </div>
+</figure>
+</article>
+<article class="print">
+  <h2>What does it print?</h2>
+  <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>JavaScript</span></p>
+  <pre class="code" tabindex="0"><code><b class="k">for</b> (<b class="k">var</b> i = 0; i &lt; 3; i++) {
+  setTimeout(() =&gt; console.log(i))
+}</code></pre>
+  <div class="choices"><button class="choice" type="button">0 1 2</button><button class="choice" type="button">3 3 3</button><button class="choice" type="button">undefined undefined undefined</button></div>
+</article>
+<article class="task">
+  <h2>Write debounce</h2>
+  <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>JavaScript</span></p>
+  <div class="task-ask">
+    <p>Write a function that waits until the calls stop. It runs <code>fn</code> once, with the last arguments, after <code>ms</code> milliseconds without a new call.</p>
+    <ul class="must"><li>A new call starts the wait again</li><li>The last arguments are used</li></ul>
+    <details class="fold"><summary>Show a hint</summary><p>Keep the timer id in a variable outside the function that you return.</p></details>
+    <details class="fold" open><summary>Show the solution</summary><pre class="code" tabindex="0"><code><b class="k">function</b> debounce(fn, ms) {
+  <b class="k">let</b> id
+  <b class="k">return</b> (...args) =&gt; {
+    clearTimeout(id)
+    id = setTimeout(() =&gt; fn(...args), ms)
+  }
+}</code></pre></details>
+  </div>
+  <div class="task-work">
+    <label class="sr" for="ed">Your code</label>
+    <textarea class="editor" id="ed" spellcheck="false" autocapitalize="off" autocomplete="off">function debounce(fn, ms) {
+  let id
+  return (...args) => {
+    id = setTimeout(() => fn(...args), ms)
+  }
+}</textarea>
+    <div class="ask-bar" style="margin-top:0"><button class="run" type="button">Run tests</button><button class="btn" type="button">Start again</button><p class="tests-sum" role="status">2 of 4 tests pass</p></div>
+    <ol class="tests"><li data-pass>Waits before it calls</li><li data-fail>Calls only once<small>Called 3 times</small></li><li data-fail>A new call starts the wait again<small>Called too early</small></li><li data-pass>Uses the last arguments</li></ol>
+  </div>
+</article>
+</div>
+</div>
+</div>
+
+<!-- ================= asked ================= -->
+<div class="page" data-page="asked">
+<div class="wrap">
+<div class="page-head"><h1>Questions from real interviews</h1><p>People and companies reported these. Each one has a link to its source.</p></div>
+<section class="asked">
+  <div class="filters"><fieldset class="seg"><legend class="sr">Country</legend><label><input type="radio" name="country" checked><span>Everywhere</span></label><label><input type="radio" name="country"><span>Nepal</span></label><label><input type="radio" name="country"><span>Other countries</span></label></fieldset>
+    <label class="pick"><span class="sr">Topic</span><select class="field"><option>All topics</option><option>HTML</option><option>CSS</option><option>JavaScript</option><option>TypeScript</option><option>React</option><option>Next.js</option><option>Python</option><option>FastAPI</option><option>General</option></select></label>
+    <label class="find"><span class="sr">Search</span><input class="field" type="search" placeholder="Search"></label><p role="status">6 questions</p></div>
+  <table>
+    <thead><tr><th scope="col">Question</th><th scope="col">Topic</th><th scope="col">Where</th><th scope="col">Year</th><th scope="col">Our answer</th><th scope="col">Source</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">What is the difference between == and ===?</th><td>JavaScript</td><td>Nepal</td><td>2025</td><td><a href="#">See the picture</a></td><td><a class="src" href="#">Source</a></td></tr>
+      <tr><th scope="row">Explain the event loop with an example.</th><td>JavaScript</td><td>Nepal<small>Company in Kathmandu</small></td><td>2024</td><td><a href="#">See the picture</a></td><td><a class="src" href="#">Source</a></td></tr>
+      <tr><th scope="row">When would you choose a Server Component?</th><td>Next.js</td><td>Germany</td><td>2026</td><td><a href="#">See the picture</a></td><td><a class="src" href="#">Source</a></td></tr>
+      <tr><th scope="row">How do you stop a component from rendering again and again when its parent has a timer?</th><td>React</td><td>India</td><td>2025</td><td><a href="#">See the picture</a></td><td><a class="src" href="#">Source</a></td></tr>
+      <tr><th scope="row">What is a decorator? Write one that measures time.</th><td>Python</td><td>United States<small>Large online shop</small></td><td>2025</td><td></td><td><a class="src" href="#">Source</a></td></tr>
+      <tr><th scope="row">How does Depends work in FastAPI?</th><td>FastAPI</td><td>Nepal</td><td>2026</td><td><a href="#">See the picture</a></td><td><a class="src" href="#">Source</a></td></tr>
+    </tbody>
+  </table>
+  <p class="empty" hidden><b>No question fits your search.</b> Choose another topic, or search for a shorter word.</p>
+</section>
+</div>
+</div>
+</main>
+<footer class="foot"><p>Your progress stays in this browser. Nothing is sent anywhere.</p></footer>
+
+<script>
+// Only for this prototype. The real site uses assets/app.js and assets/board.js.
+var p=new URLSearchParams(location.search),$=function(s){return [].slice.call(document.querySelectorAll(s))};
+if(p.get('theme'))document.documentElement.dataset.theme=p.get('theme');
+if(p.get('only'))$('.page').forEach(function(x){x.hidden=x.dataset.page!==p.get('only')});
+if(p.get('wide'))$('.wall-grid').forEach(function(x){x.style.gridTemplateColumns='minmax(0,1fr)'});
+document.querySelector('.theme').onclick=function(){var d=document.documentElement,dark=getComputedStyle(d).colorScheme==='dark'||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);d.dataset.theme=dark?'light':'dark'};
+document.querySelector('.menu').onclick=function(){var n=document.querySelector('.top-nav');this.setAttribute('aria-expanded',n.toggleAttribute('data-open'))};
+document.querySelector('.q-toggle').onclick=function(){var n=document.querySelector('.q-list');this.setAttribute('aria-expanded',n.toggleAttribute('data-open'))};
+// The base style inside the shadow root of a live picture. Copy it into board.js.
+var LIVE=':host{display:block}.root{display:flow-root;position:relative;font:var(--live-font);color:var(--live-ink)}.box{padding:10px 14px;min-width:20px;margin:var(--live-gap);border:2.5px solid var(--live-box-line);border-radius:var(--live-radius);background:var(--live-paper);color:var(--live-box-ink);text-align:center}.hot{background:var(--live-hot);border-color:var(--live-hot);color:var(--live-hot-ink)}.area{padding:8px;border:2px dashed var(--live-line);border-radius:var(--live-radius)}.note{font-size:.9375em;font-weight:400;color:var(--live-note);margin:8px 0 0}';
+$('.live-host').forEach(function(h){h.attachShadow({mode:'open'}).innerHTML='<style>'+LIVE+h.dataset.css+'</style><div class="root">'+h.querySelector('template').innerHTML+'</div>'});
+</script>
+</body>
+</html>

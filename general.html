@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>38 general interview questions with pictures | Interview Board</title>
+<meta name="description" content="General interview questions from basic to hard: HTTP, Git, system design, security, how to talk about your work. Every answer is a picture that plays step by step.">
+<meta name="author" content="Nitesh Karki">
+<meta property="og:title" content="38 general interview questions with pictures | Interview Board">
+<meta property="og:description" content="General interview questions from basic to hard: HTTP, Git, system design, security, how to talk about your work. Every answer is a picture that plays step by step.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('interview-board-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="topic">
+<a class="skip" href="#main">Go to the content</a>
+<header class="top">
+<a class="brand" href="index.html">Interview Board</a>
+<nav class="top-nav" id="top-nav" aria-label="Main">
+<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: General</button><noscript><a href="index.html#topics">Topics</a></noscript>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html" aria-current="page">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+</nav>
+<button class="theme" type="button" aria-label="Change to dark"></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
+</header>
+<main id="main" tabindex="-1" style="outline:0">
+<div class="learn">
+<div class="learn-head"><h1>General</h1><p data-known>38 questions</p><span class="known-line" style="--done:0"></span><button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All questions</button></div>
+<nav class="q-list" id="q-list" aria-label="General questions">
+<div class="q-find"><label class="find"><span class="sr">Search the questions</span><input class="field" type="search" placeholder="Search 38 questions" autocomplete="off"></label><fieldset class="seg"><legend class="sr">Level</legend><label><input type="radio" name="level" value="" checked><span>All</span></label><label><input type="radio" name="level" value="1"><span>Basic</span></label><label><input type="radio" name="level" value="2"><span>Medium</span></label><label><input type="radio" name="level" value="3"><span>Hard</span></label></fieldset></div>
+<div class="q-scroll"><h3 class="q-group">Basic <span>13</span></h3>
+<ol><li><a class="q-link" href="#gen-class-object"><span class="q-num">1</span><span>What is a class, and what is an object?</span></a></li>
+<li><a class="q-link" href="#gen-oop-four"><span class="q-num">2</span><span>What are the four main ideas of object-oriented programming?</span></a></li>
+<li><a class="q-link" href="#gen-abstract-interface"><span class="q-num">3</span><span>What is the difference between an abstract class and an interface?</span></a></li>
+<li><a class="q-link" href="#gen-stack-queue"><span class="q-num">4</span><span>What is the difference between a stack and a queue?</span></a></li>
+<li><a class="q-link" href="#gen-big-o"><span class="q-num">5</span><span>What are time complexity and space complexity (Big O)?</span></a></li>
+<li><a class="q-link" href="#gen-http-methods"><span class="q-num">6</span><span>What do GET, POST, PUT, PATCH and DELETE do?</span></a></li>
+<li><a class="q-link" href="#gen-status-codes"><span class="q-num">7</span><span>What do the HTTP status codes mean?</span></a></li>
+<li><a class="q-link" href="#gen-rest"><span class="q-num">8</span><span>What is a REST API?</span></a></li>
+<li><a class="q-link" href="#gen-auth-authz"><span class="q-num">9</span><span>What is the difference between authentication and authorization?</span></a></li>
+<li><a class="q-link" href="#gen-pull-request"><span class="q-num">10</span><span>How do you work with branches and pull requests in Git?</span></a></li>
+<li><a class="q-link" href="#gen-build-website"><span class="q-num">11</span><span>How do you plan and build a website from zero?</span></a></li>
+<li><a class="q-link" href="#gen-cloud"><span class="q-num">12</span><span>Which cloud services do you know, and what does each one do?</span></a></li>
+<li><a class="q-link" href="#gen-explain-project"><span class="q-num">13</span><span>Tell me about a project that you built.</span></a></li></ol>
+<h3 class="q-group">Medium <span>20</span></h3>
+<ol><li><a class="q-link" href="#gen-type-url"><span class="q-num">14</span><span>What happens when you type a URL and press Enter?</span></a></li>
+<li><a class="q-link" href="#gen-solid"><span class="q-num">15</span><span>What are the SOLID principles?</span></a></li>
+<li><a class="q-link" href="#gen-rest-graphql"><span class="q-num">16</span><span>What is the difference between REST and GraphQL? When do you use which?</span></a></li>
+<li><a class="q-link" href="#gen-idempotency"><span class="q-num">17</span><span>What does idempotent mean, and why is it important for an API?</span></a></li>
+<li><a class="q-link" href="#gen-jwt-login"><span class="q-num">18</span><span>How does login with a JWT work?</span></a></li>
+<li><a class="q-link" href="#gen-session-jwt"><span class="q-num">19</span><span>Session or JWT: which one do you choose for login?</span></a></li>
+<li><a class="q-link" href="#gen-encrypt-hash"><span class="q-num">20</span><span>What is the difference between encoding, encryption and hashing?</span></a></li>
+<li><a class="q-link" href="#gen-cors-server"><span class="q-num">21</span><span>Your front end and your API are on different domains. What must the server send?</span></a></li>
+<li><a class="q-link" href="#gen-merge-rebase"><span class="q-num">22</span><span>What is the difference between git merge and git rebase?</span></a></li>
+<li><a class="q-link" href="#gen-merge-conflict"><span class="q-num">23</span><span>What is a merge conflict, and how do you solve it?</span></a></li>
+<li><a class="q-link" href="#gen-code-review"><span class="q-num">24</span><span>What do you look for when you review the code of another person?</span></a></li>
+<li><a class="q-link" href="#gen-test-kinds"><span class="q-num">25</span><span>What is the difference between unit, integration and end-to-end tests?</span></a></li>
+<li><a class="q-link" href="#gen-cache"><span class="q-num">26</span><span>What is a cache, and what is the hard part about it?</span></a></li>
+<li><a class="q-link" href="#gen-load-balancer"><span class="q-num">27</span><span>What does a load balancer do?</span></a></li>
+<li><a class="q-link" href="#gen-scaling"><span class="q-num">28</span><span>Your app suddenly has ten times more users. What do you do?</span></a></li>
+<li><a class="q-link" href="#gen-pagination"><span class="q-num">29</span><span>What is the difference between pagination in the browser and on the server?</span></a></li>
+<li><a class="q-link" href="#gen-realtime"><span class="q-num">30</span><span>How do you show new data to all users at once, without a reload?</span></a></li>
+<li><a class="q-link" href="#gen-ci-cd"><span class="q-num">31</span><span>What is CI/CD?</span></a></li>
+<li><a class="q-link" href="#gen-hard-bug"><span class="q-num">32</span><span>Tell me about a hard bug that you fixed.</span></a></li>
+<li><a class="q-link" href="#gen-team-conflict"><span class="q-num">33</span><span>Tell me about a time when you did not agree with a person in your team.</span></a></li></ol>
+<h3 class="q-group">Hard <span>5</span></h3>
+<ol><li><a class="q-link" href="#gen-design-steps"><span class="q-num">34</span><span>How do you start when they ask you to design a system?</span></a></li>
+<li><a class="q-link" href="#gen-link-shortener"><span class="q-num">35</span><span>Design a link shortener, such as bit.ly.</span></a></li>
+<li><a class="q-link" href="#gen-design-chat"><span class="q-num">36</span><span>Design the front end of a chat app, such as WhatsApp Web.</span></a></li>
+<li><a class="q-link" href="#gen-design-shop"><span class="q-num">37</span><span>Design the front end of an online shop.</span></a></li>
+<li><a class="q-link" href="#gen-micro-frontends"><span class="q-num">38</span><span>What are micro front ends, and when are they useful?</span></a></li></ol><p class="empty" hidden style="padding-inline:10px"><b>Nothing fits.</b> Try a shorter word or another level.</p></div>
+</nav>
+<div class="q-view">
+<article class="q" id="gen-class-object">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a class, and what is an object?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Object-oriented_programming" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-class-object"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A class is a plan: which data and which actions.</li><li>new User makes one object from the plan.</li><li>The next object has its own data.</li><li>One class, many objects. All of them can use login().</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A class is a plan. It says which data and which actions a thing has. An object is one real thing made from that plan, with its own data. From one class you can make many objects.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">class</b> User {
+  constructor(name) { <b class="k">this</b>.name = name }
+  login() { <b class="k">return</b> <b class="k">this</b>.name + <span class="s">&#39; is in&#39;</span> }
+}
+<b class="k">const</b> asha = <b class="k">new</b> User(<span class="s">&#39;Asha&#39;</span>)
+<b class="k">const</b> bibek = <b class="k">new</b> User(<span class="s">&#39;Bibek&#39;</span>)
+asha.login()    <span class="c">// &#39;Asha is in&#39;</span>
+bibek.login()   <span class="c">// &#39;Bibek is in&#39;</span></code></pre></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A class is a plan</li><li>An object is made from the class</li><li>Each object has its own data</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-main btn-next push" href="#gen-oop-four">Next</a></div>
+</article>
+<article class="q" id="gen-oop-four">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are the four main ideas of object-oriented programming?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 38</span><a class="src" href="https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop" rel="noopener noreferrer" target="_blank">learn.microsoft.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-oop-four"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Encapsulation: only the object can change its own balance.</li><li>Abstraction: you call pay(). You do not see how it works.</li><li>Inheritance: Dog extends Animal and gets its code.</li><li>Polymorphism: speak() gives woof for a dog, meow for a cat.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Encapsulation keeps the data safe inside the object. Abstraction shows what you can do and hides how it works. Inheritance gives a child class the code of its parent. Polymorphism means the same call works on different classes, and each one answers in its own way.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">abstract</b> <b class="k">class</b> Animal {
+  constructor(<b class="k">private</b> name: string) {}     <span class="c">// encapsulation</span>
+  intro() { <b class="k">return</b> <b class="k">this</b>.name + <span class="s">&#39;: &#39;</span> + <b class="k">this</b>.speak() }
+  <b class="k">abstract</b> speak(): string                 <span class="c">// abstraction</span>
+}
+<b class="k">class</b> Dog <b class="k">extends</b> Animal {                 <span class="c">// inheritance</span>
+  speak() { <b class="k">return</b> <span class="s">&#39;woof&#39;</span> }
+}
+<b class="k">class</b> Cat <b class="k">extends</b> Animal {
+  speak() { <b class="k">return</b> <span class="s">&#39;meow&#39;</span> }                <span class="c">// polymorphism</span>
+}
+<b class="k">const</b> all = [<b class="k">new</b> Dog(<span class="s">&#39;Rex&#39;</span>), <b class="k">new</b> Cat(<span class="s">&#39;Mia&#39;</span>)]
+all.map(a =&gt; a.intro())   <span class="c">// [&#39;Rex: woof&#39;, &#39;Mia: meow&#39;]</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not only say the four names. Give one small example for each. The next question is almost always &quot;Can you show it in code?&quot;</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Encapsulation: data is safe inside</li><li>Abstraction: hide how it works</li><li>Inheritance: reuse the parent</li><li>Polymorphism: same call, own answer</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-class-object">Previous</a><a class="btn btn-main btn-next" href="#gen-abstract-interface">Next</a></div>
+</article>
+<article class="q" id="gen-abstract-interface">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between an abstract class and an interface?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 38</span><a class="src" href="https://www.typescriptlang.org/docs/handbook/2/classes.html" rel="noopener noreferrer" target="_blank">typescriptlang.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-abstract-interface"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>An abstract class can have finished methods. An interface only lists them.</li><li>An abstract class has fields with values. An interface only names them.</li><li>A class extends one class, but implements many interfaces.</li><li>You cannot make an object from either of them.</li><li>Share code: abstract class. Share only the shape: interface.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">An abstract class is a half-finished class. It can have real code and data, and a class can extend only one. An interface is only a promise: it lists what a class must have, with no code. A class can implement many interfaces.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">interface</b> CanPay { pay(amount: number): string }
+
+<b class="k">abstract</b> <b class="k">class</b> Account {
+  <b class="k">protected</b> money = 0
+  add(n: number) { <b class="k">this</b>.money += n }   <span class="c">// shared code</span>
+  <b class="k">abstract</b> kind(): string              <span class="c">// the child must write it</span>
+}
+<b class="k">class</b> Wallet <b class="k">extends</b> Account <b class="k">implements</b> CanPay {
+  kind() { <b class="k">return</b> <span class="s">&#39;wallet&#39;</span> }
+  pay(n: number) { <b class="k">this</b>.money -= n; <b class="k">return</b> <span class="s">&#39;left: &#39;</span> + <b class="k">this</b>.money }
+}
+<b class="k">const</b> w = <b class="k">new</b> Wallet(); w.add(100)
+w.pay(30)   <span class="c">// &#39;left: 70&#39;</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">This is the answer for TypeScript. In newer Java and C#, an interface can also have methods with code.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>An abstract class can have real code</li><li>An interface is only a promise, no code</li><li>Extend one, implement many</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-oop-four">Previous</a><a class="btn btn-main btn-next" href="#gen-stack-queue">Next</a></div>
+</article>
+<article class="q" id="gen-stack-queue">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between a stack and a queue?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 38</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-stack-queue"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Put one thing in each.</li><li>A new plate goes on top. A new person goes to the end.</li><li>Stack: the last one in comes out first.</li><li>Stack: the last one in leaves first. Queue: the first one in.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">In a stack, the last thing in is the first thing out, like a pile of plates. In a queue, the first thing in is the first thing out, like people at a shop. Undo uses a stack. Waiting jobs use a queue.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">from</b> collections <b class="k">import</b> deque
+
+stack = [1, 2, 3]
+print(stack.pop())       <span class="c"># 3, the last one</span>
+
+queue = deque([1, 2, 3])
+print(queue.popleft())   <span class="c"># 1, the first one</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">In Python, do not use a list as a queue. list.pop(0) must move all the other items. Use collections.deque.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Stack: last in, first out</li><li>Queue: first in, first out</li><li>An example of each</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-abstract-interface">Previous</a><a class="btn btn-main btn-next" href="#gen-big-o">Next</a></div>
+</article>
+<article class="q" id="gen-big-o">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are time complexity and space complexity (Big O)?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 38</span><a class="src" href="https://xlinux.nist.gov/dads/HTML/bigOnotation.html" rel="noopener noreferrer" target="_blank">xlinux.nist.gov<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-big-o"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>O(1): the size does not matter.</li><li>O(log n): each step throws away half.</li><li>O(n): 100 times more data, 100 times more steps.</li><li>O(n log n): a little more than one loop.</li><li>O(n²): 100 times more data, 10,000 times more steps.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Time complexity says how the number of steps grows when the data grows. Space complexity says the same about the extra memory. O(1) stays the same. O(n) grows with the data. O(n²), a loop inside a loop, soon gets very slow. Often we use more memory to save time.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c"># time O(n * n), extra space O(1)</span>
+<b class="k">def</b> slow(items):
+    <b class="k">return</b> any(items[i] == items[j]
+               <b class="k">for</b> i <b class="k">in</b> range(len(items))
+               <b class="k">for</b> j <b class="k">in</b> range(i))
+
+<span class="c"># time O(n), extra space O(n)</span>
+<b class="k">def</b> fast(items):
+    <b class="k">return</b> len(set(items)) &lt; len(items)
+
+print(slow([3, 5, 3]), fast([3, 5, 3]))
+<span class="c"># True True</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Big O is about growth, not about seconds. For 10 items, an O(n²) loop can be faster than a clever O(n) way. Say if you mean the worst case or the average.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Time: how the steps grow with the data</li><li>Space: how much extra memory</li><li>Examples: O(1), O(n), O(n²)</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-stack-queue">Previous</a><a class="btn btn-main btn-next" href="#gen-http-methods">Next</a></div>
+</article>
+<article class="q" id="gen-http-methods">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do GET, POST, PUT, PATCH and DELETE do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-http-methods"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>GET only reads. It must not change anything.</li><li>POST two times can make two orders.</li><li>PUT sends the whole new version. Again gives the same result.</li><li>PATCH sends only the fields that change.</li><li>DELETE again: it is still gone. The answer may be 404.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">GET reads, POST creates, PUT replaces the whole thing, PATCH changes a part of it, and DELETE removes it. If you send GET, PUT or DELETE again, the result on the server stays the same. With POST you can get two new things.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>PUT   = { name: <span class="s">&#39;Asha&#39;</span>, city: <span class="s">&#39;Patan&#39;</span> }   <span class="c">// the whole user</span>
+PATCH = { city: <span class="s">&#39;Patan&#39;</span> }                 <span class="c">// only the change</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">With PUT, a field that you do not send should be gone, because PUT replaces the whole thing. To change one field, use PATCH.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>GET reads, POST creates</li><li>PUT replaces all, PATCH changes a part</li><li>Which are safe to send again</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-big-o">Previous</a><a class="btn btn-main btn-next" href="#gen-status-codes">Next</a></div>
+</article>
+<article class="q" id="gen-status-codes">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do the HTTP status codes mean?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-status-codes"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>2 means it worked.</li><li>3 means: look at another place.</li><li>4 means the client must change the request.</li><li>5 means the server failed. The first number tells you the kind.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The first number tells the kind. 2 means it worked. 3 means look at another place. 4 means the request is wrong, such as 401 not logged in, 403 not allowed or 404 not found. 5 means the server failed.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not answer 200 with an error inside the text. Browsers, caches and other programs look at the code first.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>2: it worked</li><li>4: the request is wrong</li><li>5: the server failed</li><li>Knows 401, 403 or 404</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-http-methods">Previous</a><a class="btn btn-main btn-next" href="#gen-rest">Next</a></div>
+</article>
+<article class="q" id="gen-rest">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a REST API?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 38</span><a class="src" href="https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design" rel="noopener noreferrer" target="_blank">learn.microsoft.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-rest"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The address is the thing. The method is the action.</li><li>Same address, other method: now it creates.</li><li>One user has its own address.</li><li>Address = the thing. Method = the action. Each request stands alone.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">REST is a common style for APIs. Each thing has its own address, such as /users/8, and the HTTP method says what to do with it. The server does not remember earlier requests, so each request must carry everything it needs.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">/getUser?id=8 and /deleteUser are not REST style. Use a noun in the address, and let the method be the verb.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Each thing has its own address</li><li>The HTTP method says what to do</li><li>The server does not remember requests</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-status-codes">Previous</a><a class="btn btn-main btn-next" href="#gen-auth-authz">Next</a></div>
+</article>
+<article class="q" id="gen-auth-authz">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between authentication and authorization?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 38</span><a class="src" href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html" rel="noopener noreferrer" target="_blank">cheatsheetseries.owasp.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-auth-authz"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Authentication fails: the server does not know you.</li><li>Authorization fails: known user, but not allowed.</li><li>First: who are you? Then: may you do this?</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Authentication asks: who are you? For example, with a password. Authorization asks: may you do this? For example, only an admin may delete a user. If the first check fails, the answer is 401. If the second one fails, it is 403.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">To hide the Delete button is not authorization. The server must check every request, because anyone can send one without your page.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Authentication: who are you</li><li>Authorization: what may you do</li><li>401 for the first, 403 for the second</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-rest">Previous</a><a class="btn btn-main btn-next" href="#gen-pull-request">Next</a></div>
+</article>
+<article class="q" id="gen-pull-request">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you work with branches and pull requests in Git?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 38</span><a class="src" href="https://docs.github.com/en/pull-requests/reference/pull-requests" rel="noopener noreferrer" target="_blank">docs.github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-pull-request"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Start from main. Work in your own branch.</li><li>Save small steps, then send the branch to GitHub.</li><li>Ask to put your branch into main.</li><li>The tests run, and a person reads the code.</li><li>Now main has your change, and main never broke.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I make a new branch from main, so main always works. I make small commits, push the branch and open a pull request that says what I changed and why. After the tests pass and a person has reviewed it, it is merged into main.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>git switch main
+git pull
+git switch -c fix-login
+git add .
+git commit -m <span class="s">&quot;Fix login on a slow network&quot;</span>
+git push -u origin fix-login
+<span class="c"># then open the pull request on GitHub</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Older guides use git checkout -b. It does the same as git switch -c.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A new branch from main</li><li>Push, and open a pull request</li><li>Tests and a review before the merge</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-auth-authz">Previous</a><a class="btn btn-main btn-next" href="#gen-build-website">Next</a></div>
+</article>
+<article class="q" id="gen-build-website">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you plan and build a website from zero?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Design_and_accessibility/Thinking_before_coding" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-build-website"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Before any code: what must the site do, and for whom?</li><li>Write down every page and what stands on it.</li><li>Draw boxes and show them. A change is still cheap now.</li><li>Now choose the tools. Build one page at a time.</li><li>Try it on a real phone, on a slow network, without a mouse.</li><li>Goal, pages, sketch, build, test, publish. Then measure, and start again.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I ask what the site is for and who uses it. Then I list the pages and draw a simple sketch, for the phone first. I build in small steps with Git, and I test on real phones and with the keyboard. After I publish it, I measure and improve it.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not start with &quot;I install Next.js&quot;. The tool comes after the goal, and you must say why. Five fixed pages do not need the same tool as a shop.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>First the goal and the users</li><li>A list of pages and a sketch</li><li>Small steps with Git</li><li>Test, publish, measure</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-pull-request">Previous</a><a class="btn btn-main btn-next" href="#gen-cloud">Next</a></div>
+</article>
+<article class="q" id="gen-cloud">
+<h2 class="q-title" tabindex="-1" style="outline:0">Which cloud services do you know, and what does each one do?</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 38</span><a class="src" href="https://aws.amazon.com/what-is-cloud-computing/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-cloud"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Server: A rented computer. It runs your app day and night.</li><li>Function: Your code starts for one request, then stops. No server to look after.</li><li>Storage: A place for files of any size: photos, videos, backups.</li><li>Database: The provider makes the backups and the updates for you.</li><li>CDN: Copies of your files in many cities, so they arrive fast.</li><li>All: Five services make a normal web app. The small names are from AWS.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Cloud means that I rent computers over the internet and pay for what I use. A server runs my app all the time. A function runs only when it is called. Storage keeps files, and a database keeps the data. A CDN keeps copies close to the users.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Name only services that you have really used, and say for what. &quot;I put the images on S3 behind CloudFront&quot; is better than a list of twenty names.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Rent computers, pay for what you use</li><li>Server: runs all the time</li><li>Function: runs only when called</li><li>Storage, database or CDN</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-build-website">Previous</a><a class="btn btn-main btn-next" href="#gen-explain-project">Next</a></div>
+</article>
+<article class="q" id="gen-explain-project">
+<h2 class="q-title" tabindex="-1" style="outline:0">Tell me about a project that you built.</h2>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 38</span><a class="src" href="https://aws.amazon.com/blogs/training-and-certification/landing-your-early-cloud-career-role-blog-2-solidifying-your-technical-toolkit-for-your-interview/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-explain-project"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One sentence: who had which problem?</li><li>Say clearly which part is your work.</li><li>The most important part: what you chose, and why.</li><li>What was better at the end?</li><li>Problem, my part, one choice, result, next time. About two minutes.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I start with one sentence: the problem and who had it. Then I say which part I built myself. After that I explain one hard choice and why I made it. I end with the result, and what I would do differently today.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Interviewers open the code and ask &quot;why?&quot;. Do not show a project that you copied from a course and cannot change yourself.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The problem and who had it</li><li>Your own part</li><li>One choice and why</li><li>The result</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-cloud">Previous</a><a class="btn btn-main btn-next" href="#gen-type-url">Next</a></div>
+</article>
+<article class="q" id="gen-type-url">
+<h2 class="q-title" tabindex="-1" style="outline:0">What happens when you type a URL and press Enter?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 14 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-type-url"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>DNS turns the name into an IP address.</li><li>The browser connects. TLS makes the connection secret.</li><li>It asks for the page.</li><li>The server makes the answer, or takes it from a cache.</li><li>The HTML comes back, with a status code.</li><li>The browser loads the other files and draws the page.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The browser asks DNS for the IP address of the name. It connects to the server and makes the connection safe with TLS. It sends a request, and the server answers with HTML. The browser reads it, loads the CSS, scripts and images, and draws the page.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Each step can be skipped. The browser remembers DNS answers, open connections and files. With HTTP/3 it uses QUIC, not TCP.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>DNS gives the IP address</li><li>Connection and TLS</li><li>Request and answer</li><li>The browser draws the page</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-explain-project">Previous</a><a class="btn btn-main btn-next" href="#gen-solid">Next</a></div>
+</article>
+<article class="q" id="gen-solid">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are the SOLID principles?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 15 of 38</span><a class="src" href="https://learn.microsoft.com/en-us/archive/msdn-magazine/2014/may/csharp-best-practices-dangers-of-violating-solid-principles-in-csharp" rel="noopener noreferrer" target="_blank">learn.microsoft.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-solid"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>S: a class should have one reason to change.</li><li>O: a new payment type is a new class, not a new if.</li><li>L: the child must work in every place of the parent.</li><li>I: do not force a class to write methods it does not use.</li><li>D: dependency inversion. Take an interface from outside.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Single responsibility: one class, one job. Open-closed: add new code, do not edit old code. Liskov: a child class must work wherever its parent works. Interface segregation: small interfaces. Dependency inversion: depend on an interface, not on one exact class.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// D: the class gets what it needs from outside</span>
+<b class="k">interface</b> Mailer { send(to: string, text: string): string }
+
+<b class="k">class</b> SignUp {
+  constructor(<b class="k">private</b> mailer: Mailer) {}
+  run(email: string) { <b class="k">return</b> <b class="k">this</b>.mailer.send(email, <span class="s">&#39;Welcome&#39;</span>) }
+}
+<b class="k">const</b> fake: Mailer = { send: (to, text) =&gt; to + <span class="s">&#39;: &#39;</span> + text }
+<b class="k">new</b> SignUp(fake).run(<span class="s">&#39;a@b.c&#39;</span>)   <span class="c">// &#39;a@b.c: Welcome&#39;</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">SOLID is advice, not law. If you split a small program into twenty classes, it is harder to read.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>S: one class, one job</li><li>O: add code, do not edit old code</li><li>L: a child works like its parent</li><li>D: depend on an interface</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-type-url">Previous</a><a class="btn btn-main btn-next" href="#gen-rest-graphql">Next</a></div>
+</article>
+<article class="q" id="gen-rest-graphql">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between REST and GraphQL? When do you use which?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 16 of 38</span><a class="src" href="https://docs.github.com/en/rest/about-the-rest-api/comparing-githubs-rest-api-and-graphql-api" rel="noopener noreferrer" target="_blank">docs.github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-rest-graphql"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A page shows a user and the titles of the orders.</li><li>REST: each thing has its own address, so two requests.</li><li>The server chose the fields. Some of them you do not need.</li><li>GraphQL: one request, and you write the fields.</li><li>REST: many addresses, fixed fields. GraphQL: one address, your fields.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">REST has one address for each thing, and the server decides which fields come back. So a page may need several requests. GraphQL has one address, and the client writes the fields it wants. I use REST for a simple or public API, and GraphQL when many screens need different data.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> query = <span class="s">`{
+  user(id: 8) {
+    name
+    orders { title }
+  }
+}`</span>
+<b class="k">const</b> res = <b class="k">await</b> fetch(<span class="s">&#39;/graphql&#39;</span>, {
+  method: <span class="s">&#39;POST&#39;</span>,
+  headers: { <span class="s">&#39;Content-Type&#39;</span>: <span class="s">&#39;application/json&#39;</span> },
+  body: JSON.stringify({ query }),
+})
+<b class="k">const</b> { data, errors } = <b class="k">await</b> res.json()
+<span class="c">// { user: { name: &#39;Asha&#39;, orders: [{ title: &#39;Phone&#39; }] } }</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A GraphQL answer can have the status 200 and still contain errors, when only a part of the data failed. So check errors, not only the status.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>REST: an address for each thing</li><li>REST: the server decides the fields</li><li>GraphQL: the client writes the fields</li><li>When to use which</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-solid">Previous</a><a class="btn btn-main btn-next" href="#gen-idempotency">Next</a></div>
+</article>
+<article class="q" id="gen-idempotency">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does idempotent mean, and why is it important for an API?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 17 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Glossary/Idempotent" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-idempotency"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>PUT two times: the end is the same. It is idempotent.</li><li>DELETE two times: it is still gone. The second answer may be 404.</li><li>POST two times: two orders. It is not idempotent.</li><li>Same effect again = safe to retry. A key makes POST safe too.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Idempotent means: to send it two times has the same effect as one time. GET, PUT and DELETE should work like this. POST does not. It is important because networks fail and programs try again. For a POST, I send a unique key, so the server can see that it is the same request.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">CREATE</b> <b class="k">TABLE</b> orders (
+  request_key TEXT <b class="k">PRIMARY</b> <b class="k">KEY</b>,   <span class="c">-- the same key only once</span>
+  item        TEXT <b class="k">NOT</b> <b class="k">NULL</b>
+);
+<b class="k">INSERT</b> <b class="k">INTO</b> orders <b class="k">VALUES</b> (<span class="s">&#39;abc&#39;</span>, <span class="s">&#39;Phone&#39;</span>)
+<b class="k">ON</b> CONFLICT (request_key) DO NOTHING;
+<span class="c">-- first time: 1 row. Again with the same key: 0 rows</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Idempotent does not mean &quot;the same answer&quot;. The first DELETE can answer 204 and the next one 404. The effect on the server is the same.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Two times has the same effect as one time</li><li>GET, PUT and DELETE are, POST is not</li><li>Networks fail, programs try again</li><li>A unique key makes POST safe</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-rest-graphql">Previous</a><a class="btn btn-main btn-next" href="#gen-jwt-login">Next</a></div>
+</article>
+<article class="q" id="gen-jwt-login">
+<h2 class="q-title" tabindex="-1" style="outline:0">How does login with a JWT work?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 18 of 38</span><a class="src" href="https://www.jwt.io/introduction" rel="noopener noreferrer" target="_blank">jwt.io<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-jwt-login"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The user logs in.</li><li>The server signs a small token with its secret key.</li><li>The token goes to the browser.</li><li>The browser sends the token with each request.</li><li>Right signature, not too old: the server knows it is user 7.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The user sends the password. The server checks it and returns a token with the user id and an end time, signed with a secret key. The browser sends the token with each request. The server checks the signature and the time, so it needs no session in the database.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// header.payload.signature : the middle part, decoded</span>
+<b class="k">const</b> part = btoa(JSON.stringify({ sub: <span class="s">&#39;7&#39;</span>, exp: 1798761600 }))
+JSON.parse(atob(part))   <span class="c">// { sub: &#39;7&#39;, exp: 1798761600 }</span>
+<span class="c">// a real JWT uses Base64url: change - to + and _ to / before atob</span>
+<span class="c">// anyone can read it, but only the server can sign it</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A JWT is signed, not secret. Everyone can read it, so never put a password in it. Keep it in an HttpOnly cookie, so scripts cannot steal it.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The server signs a token after the password check</li><li>The browser sends it with each request</li><li>The server checks signature and time</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-idempotency">Previous</a><a class="btn btn-main btn-next" href="#gen-session-jwt">Next</a></div>
+</article>
+<article class="q" id="gen-session-jwt">
+<h2 class="q-title" tabindex="-1" style="outline:0">Session or JWT: which one do you choose for login?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 38</span><a class="src" href="https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_for_Java_Cheat_Sheet.html" rel="noopener noreferrer" target="_blank">cheatsheetseries.owasp.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-session-jwt"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A session id says nothing. A JWT has the user inside.</li><li>With a JWT, the server only needs the key to check it.</li><li>Delete the session: logged out. A JWT works until it ends.</li><li>A session needs a lookup, for example in Redis.</li><li>Normal website: session. Many services: JWT with a short life.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">With a session, the browser has only a random id and the server keeps the data, so I can log a user out at once. With a JWT, the data is in the token and the server keeps nothing. I choose sessions for a normal website, and JWT for many services.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A list of blocked tokens brings the server memory back. So use a short life for the token, such as 15 minutes, and a refresh token that you can delete.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Session: the server keeps the data</li><li>JWT: the data is in the token</li><li>Log out at once is easy only with a session</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-jwt-login">Previous</a><a class="btn btn-main btn-next" href="#gen-encrypt-hash">Next</a></div>
+</article>
+<article class="q" id="gen-encrypt-hash">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between encoding, encryption and hashing?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 38</span><a class="src" href="https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html" rel="noopener noreferrer" target="_blank">cheatsheetseries.owasp.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-encrypt-hash"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Three ways to change the same text.</li><li>Encoding hides nothing. Everybody can read it.</li><li>Encryption opens again with the key. A hash never opens.</li><li>Need the text again? Encrypt it. Only compare it? Hash it.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Encoding only changes the form, such as Base64. Everybody can change it back, so it is no secret. Encryption makes text secret, and only the right key opens it again. Hashing goes only one way. Passwords are hashed, because the server only has to compare them.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> crypto = require(<span class="s">&#39;node:crypto&#39;</span>)
+
+Buffer.from(<span class="s">&#39;hello&#39;</span>).toString(<span class="s">&#39;base64&#39;</span>)        <span class="c">// &#39;aGVsbG8=&#39;</span>
+Buffer.from(<span class="s">&#39;aGVsbG8=&#39;</span>, <span class="s">&#39;base64&#39;</span>).toString()   <span class="c">// &#39;hello&#39;</span>
+
+crypto.createHash(<span class="s">&#39;sha256&#39;</span>).update(<span class="s">&#39;hello&#39;</span>).digest(<span class="s">&#39;hex&#39;</span>)
+<span class="c">// &#39;2cf24dba5f…&#39;, the same every time</span>
+
+<span class="c">// a password: a slow hash, with a salt</span>
+<b class="k">const</b> salt = crypto.randomBytes(16)
+<b class="k">const</b> saved = crypto.scryptSync(<span class="s">&#39;secret&#39;</span>, salt, 64)
+<span class="c">// at login, make it again and compare</span>
+<b class="k">const</b> now = crypto.scryptSync(<span class="s">&#39;secret&#39;</span>, salt, 64)
+crypto.timingSafeEqual(saved, now)   <span class="c">// true</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">SHA-256 is wrong for passwords: it is fast, so an attacker can try very many. Use Argon2id or bcrypt. A salt is random text for each user, so equal passwords get different hashes.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Encoding: no secret, only another form</li><li>Encryption: opens again with the key</li><li>Hashing: only one way</li><li>Passwords are hashed</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-session-jwt">Previous</a><a class="btn btn-main btn-next" href="#gen-cors-server">Next</a></div>
+</article>
+<article class="q" id="gen-cors-server">
+<h2 class="q-title" tabindex="-1" style="outline:0">Your front end and your API are on different domains. What must the server send?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-cors-server"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The page calls an API on another domain.</li><li>The browser asks first. This is the preflight.</li><li>The server answers with its rules, in headers.</li><li>The rules fit: the browser sends the PUT and gives the answer.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">The server must send CORS headers. Before a request such as PUT, the browser asks first with an OPTIONS request. The server answers which origin, methods and headers it allows. With cookies, it must name the exact origin, not a star, and allow credentials.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> allowed = [<span class="s">&#39;https://shop.com&#39;</span>]
+
+<b class="k">function</b> cors(req, res) {
+  <b class="k">const</b> origin = req.headers.origin
+  res.setHeader(<span class="s">&#39;Vary&#39;</span>, <span class="s">&#39;Origin&#39;</span>)   <span class="c">// always, for caches</span>
+  <b class="k">if</b> (!allowed.includes(origin)) <b class="k">return</b>
+  res.setHeader(<span class="s">&#39;Access-Control-Allow-Origin&#39;</span>, origin)
+  res.setHeader(<span class="s">&#39;Access-Control-Allow-Credentials&#39;</span>, <span class="s">&#39;true&#39;</span>)
+  res.setHeader(<span class="s">&#39;Access-Control-Allow-Methods&#39;</span>, <span class="s">&#39;GET, PUT&#39;</span>)
+  res.setHeader(<span class="s">&#39;Access-Control-Allow-Headers&#39;</span>, <span class="s">&#39;Content-Type&#39;</span>)
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">CORS is not a lock for your API. Only browsers follow it. A script or another server can still call you, so check the login on each request.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The server sends the allowed origin</li><li>The browser asks first with OPTIONS</li><li>No star when you use cookies</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-encrypt-hash">Previous</a><a class="btn btn-main btn-next" href="#gen-merge-rebase">Next</a></div>
+</article>
+<article class="q" id="gen-merge-rebase">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between git merge and git rebase?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 38</span><a class="src" href="https://git-scm.com/book/en/v2/Git-Branching-Rebasing" rel="noopener noreferrer" target="_blank">git-scm.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-merge-rebase"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>1. Start: main has a new commit B. Your branch has C and D.</li><li>2. git merge: Merge adds one commit M that joins both lines.</li><li>3. git rebase: Rebase copies C and D and puts them after B.</li><li>Both: Merge keeps the true history. Rebase makes one straight line of copies.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both bring the changes of two branches together. Merge keeps all commits as they are and adds one merge commit. Rebase copies my commits and puts them after the last commit of main, so the history is one straight line. I never rebase commits that other people already use.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>git switch my-branch
+
+git merge main      <span class="c"># adds a merge commit</span>
+<span class="c"># or</span>
+git rebase main     <span class="c"># copies your commits after main</span>
+git push --force-with-lease   <span class="c"># needed after a rebase</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Rebase makes new commits with new ids. If another person already works on your branch, their copy no longer fits. Then use merge.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Merge adds a merge commit</li><li>Rebase copies commits, one straight line</li><li>Do not rebase shared commits</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-cors-server">Previous</a><a class="btn btn-main btn-next" href="#gen-merge-conflict">Next</a></div>
+</article>
+<article class="q" id="gen-merge-conflict">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a merge conflict, and how do you solve it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 38</span><a class="src" href="https://docs.github.com/en/pull-requests/reference/merge-conflicts" rel="noopener noreferrer" target="_blank">docs.github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-merge-conflict"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Both branches changed the same line.</li><li>The top part is your branch. HEAD means: where you are now.</li><li>The bottom part comes from main.</li><li>Keep one, or mix them. Then delete the three marks.</li><li>Choose, delete the marks, test, commit.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A conflict happens when two branches changed the same lines, so Git cannot choose. Git marks the place in the file. I read both versions, ask the other person if I am not sure, keep the right code, delete the marks, run the tests and commit.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>git merge main
+<span class="c"># CONFLICT (content): Merge conflict in style.css</span>
+git status            <span class="c"># shows the files with a conflict</span>
+<span class="c"># edit the files, then:</span>
+git add style.css
+git commit
+<span class="c"># or stop and go back: git merge --abort</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not click &quot;accept mine&quot; without reading. You may delete the work of another person. Small branches that you merge often have fewer conflicts.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Two branches changed the same lines</li><li>Read both and keep the right code</li><li>Delete the marks, test, commit</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-merge-rebase">Previous</a><a class="btn btn-main btn-next" href="#gen-code-review">Next</a></div>
+</article>
+<article class="q" id="gen-code-review">
+<h2 class="q-title" tabindex="-1" style="outline:0">What do you look for when you review the code of another person?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 38</span><a class="src" href="https://docs.github.com/en/pull-requests/reference/pull-request-reviews" rel="noopener noreferrer" target="_blank">docs.github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-code-review"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>First: is it right and safe?</li><li>Then: can the team live with this code?</li><li>Right and safe first, then readable. Tools check the style.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I check that it does what it should, also for empty and wrong input, and that it is safe. Then I check if it is easy to read and has tests. Spaces and commas I leave to tools. I write kind comments and explain why.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Write about the code, not about the person. &quot;This fails when the list is empty&quot; is better than &quot;You forgot the empty list&quot;.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>It works, also with wrong input</li><li>It is safe</li><li>Easy to read, with tests</li><li>Kind comments with a reason</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-merge-conflict">Previous</a><a class="btn btn-main btn-next" href="#gen-test-kinds">Next</a></div>
+</article>
+<article class="q" id="gen-test-kinds">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between unit, integration and end-to-end tests?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 38</span><a class="src" href="https://web.dev/articles/ta-strategies" rel="noopener noreferrer" target="_blank">web.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-test-kinds"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Unit: One small part, alone. Very fast, so you have many.</li><li>Integration: Several parts together, such as an API and a database.</li><li>End to end: The whole app in a real browser, like a user.</li><li>All: Many fast unit tests, fewer in the middle, few slow ones on top.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A unit test checks one small part alone, such as one function. It is fast, so I have many. An integration test checks that parts work together, such as an API with its database. An end-to-end test uses the whole app like a user. It is slow, so I have few.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Many unit tests can pass while the app is broken, because the parts do not fit together. So test the most important path of the user end to end.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Unit: one small part alone</li><li>Integration: parts together</li><li>End to end: the whole app like a user</li><li>Many fast ones, few slow ones</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-code-review">Previous</a><a class="btn btn-main btn-next" href="#gen-cache">Next</a></div>
+</article>
+<article class="q" id="gen-cache">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is a cache, and what is the hard part about it?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 38</span><a class="src" href="https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside" rel="noopener noreferrer" target="_blank">learn.microsoft.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-cache"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The copy is in the cache: the answer is ready at once.</li><li>Without a cache, every request waits for the database.</li><li>First time slow, next times fast, until the copy is too old.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A cache keeps a copy of an answer in a fast place, such as memory or Redis. First I look in the cache. If it is not there, I ask the database and save a copy with an end time. The hard part is old data, so I delete the copy when the data changes.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> cache = <b class="k">new</b> Map()
+
+<b class="k">async</b> <b class="k">function</b> getUser(id) {
+  <b class="k">const</b> key = <span class="s">&#39;user:&#39;</span> + id
+  <b class="k">const</b> hit = cache.get(key)
+  <b class="k">if</b> (hit &amp;&amp; hit.until &gt; Date.now()) <b class="k">return</b> hit.value
+  <b class="k">const</b> value = <b class="k">await</b> db.findUser(id)
+  cache.set(key, { value, until: Date.now() + 60_000 })
+  <b class="k">return</b> value
+}
+<b class="k">async</b> <b class="k">function</b> saveUser(user) {
+  <b class="k">await</b> db.save(user)
+  cache.delete(<span class="s">&#39;user:&#39;</span> + user.id)   <span class="c">// no old copy</span>
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Put everything that changes the answer into the key, such as the user id and the language. If not, one user can see the data of another user.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A copy in a fast place</li><li>Look in the cache first, then the database</li><li>Old data: end time, or delete on change</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-test-kinds">Previous</a><a class="btn btn-main btn-next" href="#gen-load-balancer">Next</a></div>
+</article>
+<article class="q" id="gen-load-balancer">
+<h2 class="q-title" tabindex="-1" style="outline:0">What does a load balancer do?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 27 of 38</span><a class="src" href="https://aws.amazon.com/what-is/load-balancing/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-load-balancer"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>All requests come to one address.</li><li>Each server gets a part of the work.</li><li>Server 2 stops. The health check sees it.</li><li>New requests go only to the healthy servers.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A load balancer stands in front of several equal servers and gives each request to one of them. It checks the health of the servers all the time. If one server is down, it sends the requests to the others, so the user sees nothing.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The next request of a user can go to another server. So keep sessions and files outside the servers, for example in Redis and in file storage.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Shares requests between servers</li><li>Checks the health of the servers</li><li>When one is down, the others work</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-cache">Previous</a><a class="btn btn-main btn-next" href="#gen-scaling">Next</a></div>
+</article>
+<article class="q" id="gen-scaling">
+<h2 class="q-title" tabindex="-1" style="outline:0">Your app suddenly has ten times more users. What do you do?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 38</span><a class="src" href="https://learn.microsoft.com/en-us/azure/architecture/guide/design-principles/scale-out" rel="noopener noreferrer" target="_blank">learn.microsoft.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-scaling"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Up: more power for one. Out: more of them.</li><li>Out needs a shared place for sessions and files.</li><li>With several servers, one can stop and the app still works.</li><li>One machine cannot grow forever.</li><li>Measure first. Then up, then out.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I measure which part is slow. Often an index or a cache is enough. Then I can scale up, which is a bigger server, or scale out, which is more servers behind a load balancer. To scale out, a server must not keep sessions or files on itself.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">More servers do not help when the database is the slow part. They only send it more work. Look at slow queries first.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Measure first</li><li>Cheap fixes first: index, cache</li><li>Scale up: a bigger server</li><li>Scale out: more servers</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-load-balancer">Previous</a><a class="btn btn-main btn-next" href="#gen-pagination">Next</a></div>
+</article>
+<article class="q" id="gen-pagination">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between pagination in the browser and on the server?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 38</span><a class="src" href="https://www.postgresql.org/docs/current/queries-limit.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-pagination"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The user wants to see 20 orders on each page.</li><li>Browser pagination: everything is loaded for the first page.</li><li>Server pagination: only the rows of this page are sent.</li><li>Small list: in the browser. Long list: on the server.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">In the browser, I load all rows one time and show a few. It is fast to change the page, but only good for small lists. On the server, each page is a new request that returns only its rows. For a long list, I choose the server.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">-- page 3, 20 rows on a page</span>
+<b class="k">SELECT</b> id, item <b class="k">FROM</b> orders
+<b class="k">ORDER</b> <b class="k">BY</b> id
+<b class="k">LIMIT</b> 20 <b class="k">OFFSET</b> 40;
+
+<span class="c">-- faster for a very long list: start after the last id</span>
+<b class="k">SELECT</b> id, item <b class="k">FROM</b> orders
+<b class="k">WHERE</b> id &gt; 40
+<b class="k">ORDER</b> <b class="k">BY</b> id
+<b class="k">LIMIT</b> 20;</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">A big OFFSET is slow, because the database still has to go through the rows it skips. And always use ORDER BY, or the pages can mix.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Browser: load all rows, show a few</li><li>Server: only the rows of one page</li><li>Long list: use the server</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-scaling">Previous</a><a class="btn btn-main btn-next" href="#gen-realtime">Next</a></div>
+</article>
+<article class="q" id="gen-realtime">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you show new data to all users at once, without a reload?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 30 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-realtime"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Polling asks again and again, also when nothing is new.</li><li>New data. Every open connection gets it at once.</li><li>Polling sees it only at its next question.</li><li>Only the server sends: events. Both sides send: WebSocket.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">Polling asks the server again and again. It is easy, but slow and wasteful. With server-sent events, the server keeps one connection open and sends news to the browser. With a WebSocket, both sides can send. I use events for news and prices, and a WebSocket for chat.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">const</b> news = <b class="k">new</b> EventSource(<span class="s">&#39;/api/news&#39;</span>)      <span class="c">// one way</span>
+news.onmessage = e =&gt; show(e.data)
+
+<b class="k">const</b> chat = <b class="k">new</b> WebSocket(<span class="s">&#39;wss://shop.com/chat&#39;</span>)   <span class="c">// two ways</span>
+chat.onmessage = e =&gt; show(e.data)
+chat.onopen = () =&gt; chat.send(<span class="s">&#39;Hello&#39;</span>)</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">EventSource connects again by itself after a break. With a WebSocket, you must write that part. With several servers, they need a shared channel, such as Redis.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Polling asks again and again</li><li>Server-sent events: one way</li><li>WebSocket: both sides send</li><li>Chooses for a use, such as chat</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-pagination">Previous</a><a class="btn btn-main btn-next" href="#gen-ci-cd">Next</a></div>
+</article>
+<article class="q" id="gen-ci-cd">
+<h2 class="q-title" tabindex="-1" style="outline:0">What is CI/CD?</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 31 of 38</span><a class="src" href="https://docs.github.com/en/actions/get-started/continuous-integration" rel="noopener noreferrer" target="_blank">docs.github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-ci-cd"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You push a small change.</li><li>CI: a server builds the app from zero.</li><li>A test fails: it stops here. The users see nothing.</li><li>You fix it and push again. Now all tests pass.</li><li>CD: the same build goes to staging, and then live.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">CI is continuous integration: after each push, a server builds the code and runs the tests. CD is continuous delivery or deployment: when all tests pass, the new version is ready to go live, or goes live by itself. So mistakes are found early, and a release is a small step.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Delivery and deployment are not the same. Delivery: ready, and a person presses the button. Deployment: it goes live by itself.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>CI: build and test after each push</li><li>CD: ready for users, or live by itself</li><li>Mistakes are found early</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-realtime">Previous</a><a class="btn btn-main btn-next" href="#gen-hard-bug">Next</a></div>
+</article>
+<article class="q" id="gen-hard-bug">
+<h2 class="q-title" tabindex="-1" style="outline:0">Tell me about a hard bug that you fixed.</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 32 of 38</span><a class="src" href="https://git-scm.com/docs/git-bisect" rel="noopener noreferrer" target="_blank">git-scm.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-hard-bug"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Start with the problem, and why it was important.</li><li>Show that you could repeat it.</li><li>The main part: what you tried, and what each try told you.</li><li>Say what the real cause was, and your fix.</li><li>Saw it, repeated it, found the cause, fixed it, added a test.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I tell it in five short steps. What did the users see? How did I make it happen again? How did I find the real cause, step by step? What did I change? And which test or alert did I add, so that it cannot come back?</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code>git bisect start
+git bisect bad            <span class="c"># this version has the bug</span>
+git bisect good v1.4      <span class="c"># this old version was fine</span>
+<span class="c"># Git shows a commit in the middle. Test it, then say:</span>
+git bisect good           <span class="c"># or: git bisect bad</span>
+<span class="c"># a few times, and Git names the first bad commit</span>
+git bisect reset</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Prepare one true story before the interview. A small bug that you really understand is better than a big one that another person fixed.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>What the users saw</li><li>Made it happen again</li><li>Found the real cause</li><li>Added a test</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-ci-cd">Previous</a><a class="btn btn-main btn-next" href="#gen-team-conflict">Next</a></div>
+</article>
+<article class="q" id="gen-team-conflict">
+<h2 class="q-title" tabindex="-1" style="outline:0">Tell me about a time when you did not agree with a person in your team.</h2>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 38</span><a class="src" href="https://aws.amazon.com/careers/life-at-aws-recruiters-share-10-ways-to-excel-in-your-aws-in-person-interview/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-team-conflict"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>S: two short sentences. No bad words about anyone.</li><li>T: the goal was the same for both of you.</li><li>A: the longest part. What did you do?</li><li>STAR: situation, task, action, result. End with what you learned.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I use four steps, called STAR. Situation: what we did not agree on. Task: what the team needed. Action: how I listened, showed facts and looked for a way together. Result: what we decided, and what I learned. I stay polite about the other person.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">&quot;I never have conflicts&quot; is a weak answer. So is a story where you are right and all others are wrong. A small technical question is a good example.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The situation, in short</li><li>You listened and used facts</li><li>The result</li><li>What you learned</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-hard-bug">Previous</a><a class="btn btn-main btn-next" href="#gen-design-steps">Next</a></div>
+</article>
+<article class="q" id="gen-design-steps">
+<h2 class="q-title" tabindex="-1" style="outline:0">How do you start when they ask you to design a system?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 34 of 38</span><a class="src" href="https://learn.microsoft.com/en-us/azure/architecture/guide/design-principles/" rel="noopener noreferrer" target="_blank">learn.microsoft.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-design-steps"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>About 5 minutes of questions. Say what you leave out.</li><li>Rough numbers. More reads or more writes?</li><li>Three or four calls, and the tables behind them.</li><li>Draw the smallest version that works.</li><li>What breaks first with 100 times more users?</li><li>Ask, count, API and data, simple version, weak part, costs.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I do not draw at once. First I ask what it must do and how many users it has. Then I write the main API calls and the data. I draw the simplest version that works. After that I look for the weak part, improve it, and say what each choice costs.</p></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not start with Kafka and ten services. Interviewers want to see how you think, so say each choice aloud and give the reason.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Ask what it must do</li><li>Number of users, reads and writes</li><li>The simple version first</li><li>The weak part and what it costs</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-team-conflict">Previous</a><a class="btn btn-main btn-next" href="#gen-link-shortener">Next</a></div>
+</article>
+<article class="q" id="gen-link-shortener">
+<h2 class="q-title" tabindex="-1" style="outline:0">Design a link shortener, such as bit.ly.</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 35 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Redirections" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-link-shortener"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A user wants a short link.</li><li>The server makes a code and saves it.</li><li>Someone opens it. First look in the cache, then the database.</li><li>The server answers with a redirect and keeps a copy.</li><li>Save once, open often: the cache does most of the work.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">To save, the server makes a short code and stores the code with the long address. To open, it finds the code and answers with a redirect. People open links much more often than they make them, so I put a cache in front of the database. The code column is unique.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">CREATE</b> <b class="k">TABLE</b> links (
+  code TEXT <b class="k">PRIMARY</b> <b class="k">KEY</b>,        <span class="c">-- unique, and has an index</span>
+  url  TEXT <b class="k">NOT</b> <b class="k">NULL</b>,
+  made TIMESTAMP <b class="k">DEFAULT</b> CURRENT_TIMESTAMP
+);
+<b class="k">SELECT</b> url <b class="k">FROM</b> links <b class="k">WHERE</b> code = <span class="s">&#39;aB3xY7z&#39;</span>;
+<span class="c">-- 7 letters or digits: 62^7 = about 3.5 million million codes</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">301 or 302? Browsers can remember a 301, so later clicks do not reach you. If you want to count clicks or change the address later, use 302.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Make a short code and store it</li><li>Answer with a redirect</li><li>Many more reads than writes, so a cache</li><li>The code must be unique</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-design-steps">Previous</a><a class="btn btn-main btn-next" href="#gen-design-chat">Next</a></div>
+</article>
+<article class="q" id="gen-design-chat">
+<h2 class="q-title" tabindex="-1" style="outline:0">Design the front end of a chat app, such as WhatsApp Web.</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 36 of 38</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-design-chat"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Parts: First draw the parts. Each one is a component.</li><li>Data: Keep messages by chat id, so opening a chat is fast.</li><li>Send: Do not wait for the server. A temporary id becomes the real one.</li><li>Receive: The server pushes new messages. You do not ask again and again.</li><li>Old ones: Load them in pages. Draw only what is on the screen.</li><li>After a break: Connect again and ask what you missed. Now the design is complete.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">There are three parts: the chat list, the messages and the field. I keep the messages by chat id. A WebSocket brings new ones. My own message shows at once as &quot;sending&quot;, then it gets its real id. Old messages load in pages. After a break I ask for everything after the last id.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">function</b> send(text) {
+  <b class="k">const</b> tempId = crypto.randomUUID()
+  add({ id: tempId, text, state: <span class="s">&#39;sending&#39;</span> })   <span class="c">// on the screen</span>
+  socket.send(JSON.stringify({ tempId, text }))
+}
+socket.onmessage = e =&gt; {
+  <b class="k">const</b> m = JSON.parse(e.data)     <span class="c">// { id: 91, tempId, text }</span>
+  <b class="k">if</b> (has(m.tempId)) replace(m.tempId, { ...m, state: <span class="s">&#39;sent&#39;</span> })
+  <b class="k">else</b> add(m)
+}
+socket.onclose = () =&gt; setTimeout(connect, 1000)
+<span class="c">// after connecting again: GET /messages?after=90</span></code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Interviewers ask: &quot;What if the message is not sent?&quot; Keep it on the screen with &quot;Try again&quot;. The temporary id also stops the same message from showing two times.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>The parts of the screen</li><li>Messages by chat id</li><li>WebSocket for new messages</li><li>Show my message at once</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-link-shortener">Previous</a><a class="btn btn-main btn-next" href="#gen-design-shop">Next</a></div>
+</article>
+<article class="q" id="gen-design-shop">
+<h2 class="q-title" tabindex="-1" style="outline:0">Design the front end of an online shop.</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 37 of 38</span><a class="src" href="https://web.dev/articles/rendering-on-the-web" rel="noopener noreferrer" target="_blank">web.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-design-shop"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>List: Filters and page number live in the URL. Back and share work.</li><li>Product: The same page for everyone, so it comes ready from a cache.</li><li>Cart: Show the new number first, then save it on the server.</li><li>Pay: The browser sends ids and numbers, never the price.</li><li>All: Fast shared pages, a personal cart, and the server decides the price.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">I go page by page. The list keeps its filters in the URL, so a link shows the same products. Product pages are ready HTML from a cache, so they are fast and Google can read them. The cart changes at once and is saved on the server. At the end the server calculates the price again.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// the browser sends what and how many, never the price</span>
+<b class="k">await</b> fetch(<span class="s">&#39;/api/orders&#39;</span>, {
+  method: <span class="s">&#39;POST&#39;</span>,
+  headers: {
+    <span class="s">&#39;Content-Type&#39;</span>: <span class="s">&#39;application/json&#39;</span>,
+    <span class="s">&#39;Idempotency-Key&#39;</span>: orderKey,   <span class="c">// two clicks, one order</span>
+  },
+  body: JSON.stringify({ items: [{ id: 8, count: 2 }] }),
+})</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not put everything into one global store. Filters are in the URL, products in a cache, the cart on the server. Only small things, such as an open menu, are React state.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>Filters in the URL</li><li>Product pages from a cache, ready HTML</li><li>The cart is saved on the server</li><li>The server calculates the price</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-design-chat">Previous</a><a class="btn btn-main btn-next" href="#gen-micro-frontends">Next</a></div>
+</article>
+<article class="q" id="gen-micro-frontends">
+<h2 class="q-title" tabindex="-1" style="outline:0">What are micro front ends, and when are they useful?</h2>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 38 of 38</span><a class="src" href="https://aws.amazon.com/blogs/architecture/micro-frontend-architectures-on-aws/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<figure class="board" data-pic="gen-micro-frontends"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The user sees one normal site.</li><li>The shell has the menu and the login. It shows the other apps.</li><li>Each team has its own app, and can choose its own tools.</li><li>Team B publishes a new cart. No other team has to wait.</li><li>One site, many small apps, one team each. Good for many teams.</li></ol></figure>
+<div class="q-body">
+<section class="q-part part-say"><h3>Say this</h3><p class="q-say">A big front end is split into small apps. Each team builds and publishes its own app, and a shell shows them together, so the user sees one site. It is useful when many teams would wait for each other. A small team only gets more work and has to keep one design in many apps.</p></section>
+<section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">// next.config.js of the shell: /cart belongs to team B</span>
+<b class="k">const</b> cart = process.env.CART_APP
+
+module.exports = {
+  <b class="k">async</b> rewrites() {
+    <b class="k">return</b> [
+      { source: <span class="s">&#39;/cart&#39;</span>, destination: cart + <span class="s">&#39;/cart&#39;</span> },
+      { source: <span class="s">&#39;/cart/:path+&#39;</span>, destination: cart + <span class="s">&#39;/cart/:path+&#39;</span> },
+      { source: <span class="s">&#39;/cart-static/:path+&#39;</span>,
+        destination: cart + <span class="s">&#39;/cart-static/:path+&#39;</span> },
+    ]
+  },
+}</code></pre></section>
+<section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Many folders or packages are not micro front ends, because they are still published together. And in Next.js, a link from one app to another is a normal a tag that loads the full page.</p></section>
+<section class="q-part part-points"><h3>A good answer says</h3><ul class="q-points"><li>A big front end split into small apps</li><li>Each team publishes its own app</li><li>A shell shows them together</li><li>Good for many teams, not for a small one</li></ul></section>
+</div>
+<div class="q-actions"><a class="btn btn-prev push" href="#gen-design-shop">Previous</a></div>
+</article>
+</div>
+</div>
+</main>
+<footer class="foot"><p id="save-note">Your progress stays in this browser. Nothing is sent anywhere.</p><p class="maker"><span>Made by Nitesh Karki</span> <a href="https://nitesh-karki.com.np/" rel="noopener noreferrer" target="_blank">nitesh-karki.com.np<span class="sr"> (my website, opens a new tab)</span></a> <a href="https://github.com/Nitesh511" rel="noopener noreferrer" target="_blank">GitHub<span class="sr"> (opens a new tab)</span></a></p></footer>
+<script>window.SITE={"topic":"general","name":"General","pics":{"gen-class-object":{"kind":"tree","tree":"class User(asha,bibek)","steps":[{"now":["class User"],"tag":{"class User":"name, login()"},"say":"A class is a plan: which data and which actions."},{"now":["asha"],"tag":{"asha":"name: 'Asha'"},"say":"new User makes one object from the plan."},{"now":["bibek"],"tag":{"bibek":"name: 'Bibek'"},"say":"The next object has its own data."},{"now":["class User"],"good":["asha","bibek"],"say":"One class, many objects. All of them can use login()."}]},"gen-oop-four":{"kind":"lanes","lanes":["Idea","What it means"],"steps":[{"put":[["Encapsulation"],["data is safe inside"]],"say":"Encapsulation: only the object can change its own balance."},{"put":[["Encapsulation","Abstraction"],["data is safe inside","hide how it works"]],"say":"Abstraction: you call pay(). You do not see how it works."},{"put":[["Encapsulation","Abstraction","Inheritance"],["data is safe inside","hide how it works","reuse the parent"]],"say":"Inheritance: Dog extends Animal and gets its code."},{"put":[["Encapsulation","Abstraction","Inheritance","Polymorphism"],["data is safe inside","hide how it works","reuse the parent","same call, own way"]],"say":"Polymorphism: speak() gives woof for a dog, meow for a cat."}]},"gen-abstract-interface":{"kind":"compare","heads":["Abstract class","Interface"],"rows":[["Has code that works","yes","no"],["Keeps data","yes","no"],["How many for one class","one","many"],["You can use new on it","no","no"],["Use it for","shared code","a shared promise"]],"say":["An abstract class can have finished methods. An interface only lists them.","An abstract class has fields with values. An interface only names them.","A class extends one class, but implements many interfaces.","You cannot make an object from either of them.","Share code: abstract class. Share only the shape: interface."]},"gen-stack-queue":{"kind":"lanes","lanes":["Stack: plates","Queue: people","Comes out first"],"steps":[{"put":[["plate 1"],["Asha, came first"],[]],"say":"Put one thing in each."},{"put":[["plate 3, came last","plate 2","plate 1"],["Asha, came first","Bibek","Chandra"],[]],"say":"A new plate goes on top. A new person goes to the end."},{"put":[["plate 2","plate 1"],["Asha, came first","Bibek","Chandra"],["+plate 3, came last"]],"say":"Stack: the last one in comes out first."},{"put":[["plate 2","plate 1"],["Bibek","Chandra"],["+plate 3, came last","+Asha, came first"]],"say":"Stack: the last one in leaves first. Queue: the first one in."}]},"gen-big-o":{"kind":"compare","heads":["10 items","1,000 items","Example"],"rows":[["O(1)","1 step","1 step","read by position"],["O(log n)","about 3","about 10","binary search"],["O(n)","10","1,000","one loop"],["O(n log n)","about 33","about 10,000","a good sort"],["O(n²)","100","1,000,000","loop in a loop"]],"say":["O(1): the size does not matter.","O(log n): each step throws away half.","O(n): 100 times more data, 100 times more steps.","O(n log n): a little more than one loop.","O(n²): 100 times more data, 10,000 times more steps."]},"gen-http-methods":{"kind":"compare","heads":["What it does","Safe to send again"],"rows":[["GET","reads","yes"],["POST","creates","no"],["PUT","replaces all","yes"],["PATCH","changes a part","not always"],["DELETE","removes","yes"]],"say":["GET only reads. It must not change anything.","POST two times can make two orders.","PUT sends the whole new version. Again gives the same result.","PATCH sends only the fields that change.","DELETE again: it is still gone. The answer may be 404."]},"gen-status-codes":{"kind":"lanes","lanes":["2: it worked","3: other place","4: request is wrong","5: server failed"],"steps":[{"put":[["+200 OK","+201 created","+204 done, no body"],[],[],[]],"say":"2 means it worked."},{"put":[["+200 OK","+201 created","+204 done, no body"],["301 moved for good","302 moved for now","304 use your copy"],[],[]],"say":"3 means: look at another place."},{"put":[["+200 OK","+201 created","+204 done, no body"],["301 moved for good","302 moved for now","304 use your copy"],["400 bad data","401 log in first","403 not allowed","404 not found","429 too many"],[]],"say":"4 means the client must change the request."},{"put":[["+200 OK","+201 created","+204 done, no body"],["301 moved for good","302 moved for now","304 use your copy"],["400 bad data","401 log in first","403 not allowed","404 not found","429 too many"],["!500 error in code","!502 bad gateway","!503 not ready"]],"say":"5 means the server failed. The first number tells you the kind."}]},"gen-rest":{"kind":"lanes","lanes":["Request","What happens","Answer"],"steps":[{"put":[["GET /users"],["reads the list"],["200 and the users"]],"say":"The address is the thing. The method is the action."},{"put":[["GET /users","POST /users"],["reads the list","makes user 8"],["200 and the users","201 and user 8"]],"say":"Same address, other method: now it creates."},{"put":[["GET /users","POST /users","PATCH /users/8"],["reads the list","makes user 8","changes user 8"],["200 and the users","201 and user 8","200 and new data"]],"say":"One user has its own address."},{"put":[["GET /users","POST /users","PATCH /users/8","DELETE /users/8"],["reads the list","makes user 8","changes user 8","removes user 8"],["200 and the users","201 and user 8","200 and new data","204, no body"]],"say":"Address = the thing. Method = the action. Each request stands alone."}]},"gen-auth-authz":{"kind":"lanes","lanes":["Request","1 Who are you?","2 May you do it?","Answer"],"steps":[{"put":[["delete, no login"],["!nobody knows"],["not asked"],["!401"]],"say":"Authentication fails: the server does not know you."},{"put":[["delete, no login","delete, by Asha"],["!nobody knows","+Asha"],["not asked","!only an admin may"],["!401","!403"]],"say":"Authorization fails: known user, but not allowed."},{"put":[["delete, no login","delete, by Asha","delete, by the admin"],["!nobody knows","+Asha","+the admin"],["not asked","!only an admin may","+yes"],["!401","!403","+200"]],"say":"First: who are you? Then: may you do this?"}]},"gen-pull-request":{"kind":"flow","boxes":[["Branch","git switch -c fix-login"],["Commit","small steps"],["Push","git push -u origin"],["Pull request","say what and why"],["Review","tests and a person"],["Merge","main has your change"]],"steps":[{"at":0,"say":"Start from main. Work in your own branch."},{"at":[1,2],"say":"Save small steps, then send the branch to GitHub."},{"at":3,"say":"Ask to put your branch into main."},{"at":4,"tone":"wait","say":"The tests run, and a person reads the code."},{"at":5,"tone":"good","say":"Now main has your change, and main never broke."}]},"gen-build-website":{"kind":"flow","loop":true,"boxes":[["Goal","what for, and for whom?"],["Pages","a list, with the real texts"],["Sketch","on paper, phone first"],["Build","small steps, with Git"],["Test","phone, keyboard, speed"],["Publish","then measure"]],"steps":[{"at":0,"say":"Before any code: what must the site do, and for whom?"},{"at":1,"say":"Write down every page and what stands on it."},{"at":2,"say":"Draw boxes and show them. A change is still cheap now."},{"at":3,"say":"Now choose the tools. Build one page at a time."},{"at":4,"tone":"wait","say":"Try it on a real phone, on a slow network, without a mouse."},{"at":5,"tone":"good","say":"Goal, pages, sketch, build, test, publish. Then measure, and start again."}]},"gen-cloud":{"kind":"live","html":"\u003cdiv class=\"s\">\u003cdiv class=\"map\" role=\"group\" aria-label=\"A web app in the cloud, with the AWS names\">\u003cdiv class=\"c\">\u003cdiv class=\"b me\">Users\u003c/div>\u003c/div>\u003ci>→\u003c/i>\u003cdiv class=\"c\">\u003cdiv class=\"b x5\">\u003cb>CDN\u003c/b>\u003csmall>copies near the user\u003c/small>\u003ccode>CloudFront\u003c/code>\u003c/div>\u003c/div>\u003ci>→\u003c/i>\u003cdiv class=\"c\">\u003cdiv class=\"b x1\">\u003cb>Server\u003c/b>\u003csmall>runs all the time\u003c/small>\u003ccode>EC2\u003c/code>\u003c/div>\u003cdiv class=\"b x2\">\u003cb>Function\u003c/b>\u003csmall>runs only when called\u003c/small>\u003ccode>Lambda\u003c/code>\u003c/div>\u003c/div>\u003ci>→\u003c/i>\u003cdiv class=\"c\">\u003cdiv class=\"b x4\">\u003cb>Database\u003c/b>\u003csmall>users, orders\u003c/small>\u003ccode>RDS\u003c/code>\u003c/div>\u003cdiv class=\"b x3\">\u003cb>Storage\u003c/b>\u003csmall>photos, files\u003c/small>\u003ccode>S3\u003c/code>\u003c/div>\u003c/div>\u003c/div>\u003c/div>","css":":host{--l:var(--live-line,#69757d);--f:color-mix(in srgb,currentColor 13%,transparent);--n:var(--now,#1857cc)}*{box-sizing:border-box}.s{container:stage/inline-size;width:100%;font-size:14px;line-height:1.3;font-weight:500}.b{border:2px solid var(--l);border-radius:8px;transition:opacity .25s}.b b{display:block;font-size:15px;font-weight:700}small{display:block;font-size:13px}.no{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--live-ink,#11171b);color:var(--live-paper,#fff);font-size:12.5px;font-weight:700;font-style:normal;line-height:1;flex:none}.map{display:flex;align-items:center;justify-content:center;gap:8px;min-height:216px}.c{display:grid;gap:12px;flex:1 1 0;min-width:0}.c:first-child{flex:0 0 auto}.c .b{padding:8px 10px;text-align:center}.me{border-style:dashed;font-weight:700}i{font-style:normal;font-size:20px;font-weight:700}code{display:inline-block;margin-top:5px;padding:1px 7px;border-radius:5px;background:var(--f);font:600 12.5px/1.4 var(--mono,monospace)}@container stage (max-width:520px){.map{flex-direction:column;gap:2px;align-items:stretch;text-align:center}.c{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;flex:none}.c .b{padding:5px 6px}.b b{display:inline}.b code{margin:0 0 0 5px}i{transform:rotate(90deg);font-size:15px;line-height:1;height:15px}}","options":[{"name":"Server","css":".x2{opacity:.2}.x3{opacity:.2}.x4{opacity:.2}.x5{opacity:.2}.x1.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x1 .no,.no.x1{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"A rented computer. It runs your app day and night."},{"name":"Function","css":".x3{opacity:.2}.x4{opacity:.2}.x5{opacity:.2}.x2.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x2 .no,.no.x2{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"Your code starts for one request, then stops. No server to look after."},{"name":"Storage","css":".x4{opacity:.2}.x5{opacity:.2}.x3.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x3 .no,.no.x3{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"A place for files of any size: photos, videos, backups."},{"name":"Database","css":".x5{opacity:.2}.x4.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x4 .no,.no.x4{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"The provider makes the backups and the updates for you."},{"name":"CDN","css":".x5.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x5 .no,.no.x5{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"Copies of your files in many cities, so they arrive fast."},{"name":"All","css":"","say":"Five services make a normal web app. The small names are from AWS."}]},"gen-explain-project":{"kind":"flow","boxes":[["Problem","who needed it, and why"],["My part","say \"I\", not only \"we\""],["One hard choice","why this way?"],["Result","a number, if you have one"],["Next time","what I would change"]],"steps":[{"at":0,"say":"One sentence: who had which problem?"},{"at":1,"say":"Say clearly which part is your work."},{"at":2,"say":"The most important part: what you chose, and why."},{"at":3,"tone":"good","say":"What was better at the end?"},{"at":4,"tone":"good","say":"Problem, my part, one choice, result, next time. About two minutes."}]},"gen-type-url":{"kind":"flow","boxes":[["DNS","name to IP address"],["Connect","TCP, then TLS for https"],["Request","GET /"],["Server","code and database"],["Answer","200 and the HTML"],["Draw","CSS, scripts, images"]],"steps":[{"at":0,"say":"DNS turns the name into an IP address."},{"at":1,"say":"The browser connects. TLS makes the connection secret."},{"at":2,"say":"It asks for the page."},{"at":3,"tone":"wait","say":"The server makes the answer, or takes it from a cache."},{"at":4,"say":"The HTML comes back, with a status code."},{"at":5,"tone":"good","say":"The browser loads the other files and draws the page."}]},"gen-solid":{"kind":"lanes","lanes":["Letter","The rule","Bad sign"],"steps":[{"put":[["S: single job"],["one class, one job"],["!User sends mail"]],"say":"S: a class should have one reason to change."},{"put":[["S: single job","O: open, closed"],["one class, one job","add, do not edit"],["!User sends mail","!one more if again"]],"say":"O: a new payment type is a new class, not a new if."},{"put":[["S: single job","O: open, closed","L: Liskov"],["one class, one job","add, do not edit","child fits parent"],["!User sends mail","!one more if again","!child fails"]],"say":"L: the child must work in every place of the parent."},{"put":[["S: single job","O: open, closed","L: Liskov","I: small interfaces"],["one class, one job","add, do not edit","child fits parent","only what you need"],["!User sends mail","!one more if again","!child fails","!empty methods"]],"say":"I: do not force a class to write methods it does not use."},{"put":[["S: single job","O: open, closed","L: Liskov","I: small interfaces","D: from outside"],["one class, one job","add, do not edit","child fits parent","only what you need","take an interface"],["!User sends mail","!one more if again","!child fails","!empty methods","!new MySql()"]],"say":"D: dependency inversion. Take an interface from outside."}]},"gen-rest-graphql":{"kind":"lanes","lanes":["The page needs","REST","GraphQL"],"steps":[{"put":[["the name","titles of the orders"],[],[]],"say":"A page shows a user and the titles of the orders."},{"put":[["the name","titles of the orders"],["GET /users/8","GET /users/8/orders"],[]],"say":"REST: each thing has its own address, so two requests."},{"put":[["the name","titles of the orders"],["GET /users/8","GET /users/8/orders","!also email, price…"],[]],"say":"The server chose the fields. Some of them you do not need."},{"put":[["the name","titles of the orders"],["GET /users/8","GET /users/8/orders","!also email, price…"],["POST /graphql","+only these two"]],"say":"GraphQL: one request, and you write the fields."},{"put":[["the name","titles of the orders"],["GET /users/8","GET /users/8/orders","!also email, price…","+easy to cache"],["POST /graphql","+only these two","!harder to cache"]],"say":"REST: many addresses, fixed fields. GraphQL: one address, your fields."}]},"gen-idempotency":{"kind":"lanes","lanes":["Sent two times","What happens","After that"],"steps":[{"put":[["PUT city = Patan"],["same city again"],["+city is Patan"]],"say":"PUT two times: the end is the same. It is idempotent."},{"put":[["PUT city = Patan","DELETE order 5"],["same city again","it is already gone"],["+city is Patan","+order 5 is gone"]],"say":"DELETE two times: it is still gone. The second answer may be 404."},{"put":[["PUT city = Patan","DELETE order 5","POST an order"],["same city again","it is already gone","makes a new one"],["+city is Patan","+order 5 is gone","!2 orders"]],"say":"POST two times: two orders. It is not idempotent."},{"put":[["PUT city = Patan","DELETE order 5","POST an order","POST with a key"],["same city again","it is already gone","makes a new one","key is known: skip"],["+city is Patan","+order 5 is gone","!2 orders","+1 order"]],"say":"Same effect again = safe to retry. A key makes POST safe too."}]},"gen-jwt-login":{"kind":"lanes","lanes":["Browser","Server"],"steps":[{"put":[["email and password"],[]],"say":"The user logs in."},{"put":[[],["+password is right","token: user 7, 15 min"]],"say":"The server signs a small token with its secret key."},{"put":[["token: user 7, 15 min"],["+password is right"]],"say":"The token goes to the browser."},{"put":[["token: user 7, 15 min","GET /orders + token"],[]],"say":"The browser sends the token with each request."},{"put":[["token: user 7, 15 min","GET /orders + token","+200, orders of user 7"],["+signature is right","+not too old"]],"say":"Right signature, not too old: the server knows it is user 7."}]},"gen-session-jwt":{"kind":"compare","heads":["Session","JWT"],"rows":[["Browser has","a random id","signed user data"],["Server keeps","the session","nothing"],["Log out at once","yes","hard"],["Works without a lookup","no","yes"],["Good for","a normal website","many services"]],"say":["A session id says nothing. A JWT has the user inside.","With a JWT, the server only needs the key to check it.","Delete the session: logged out. A JWT works until it ends.","A session needs a lookup, for example in Redis.","Normal website: session. Many services: JWT with a short life."]},"gen-encrypt-hash":{"kind":"compare","heads":["Encoding","Encryption","Hashing"],"rows":[["\"hello\" becomes","aGVsbG8=","ac0489…","2cf24d…"],["Hides the text?","no","yes","yes"],["Can you go back?","yes","with the key","no"],["Use it for","sending files","addresses, HTTPS","passwords"]],"say":["Three ways to change the same text.","Encoding hides nothing. Everybody can read it.","Encryption opens again with the key. A hash never opens.","Need the text again? Encrypt it. Only compare it? Hash it."]},"gen-cors-server":{"kind":"lanes","lanes":["Page on shop.com","API on api.com"],"steps":[{"put":[["wants: PUT /cart"],[]],"say":"The page calls an API on another domain."},{"put":[["wants: PUT /cart","OPTIONS: may I?"],[]],"say":"The browser asks first. This is the preflight."},{"put":[["wants: PUT /cart","OPTIONS: may I?"],["+origin: shop.com","+methods: GET, PUT","+credentials: true"]],"say":"The server answers with its rules, in headers."},{"put":[["OPTIONS: may I?","PUT /cart","+page reads the answer"],["+origin: shop.com","+methods: GET, PUT","+credentials: true","200 + origin: shop.com"]],"say":"The rules fit: the browser sends the PUT and gives the answer."}]},"gen-merge-rebase":{"kind":"live","html":"\u003cdiv class=\"two\">\u003cdiv class=\"g one\">\u003cp class=\"n\">\u003cspan class=\"s\">Start\u003c/span>\u003cspan class=\"m\">git merge\u003c/span>\u003c/p>\u003csvg viewBox=\"0 0 280 130\" role=\"img\" aria-label=\"Commits on main and on your branch\">\u003cpath d=\"M40 40H132M40 40L86 96H168\"/>\u003cpath class=\"m\" d=\"M132 40H232M168 96L232 40\"/>\u003cg>\u003ccircle cx=\"40\" cy=\"40\" r=\"16\"/>\u003ctext x=\"40\" y=\"45\">A\u003c/text>\u003c/g>\u003cg>\u003ccircle cx=\"132\" cy=\"40\" r=\"16\"/>\u003ctext x=\"132\" y=\"45\">B\u003c/text>\u003c/g>\u003cg class=\"mine\">\u003ccircle cx=\"86\" cy=\"96\" r=\"16\"/>\u003ctext x=\"86\" y=\"101\">C\u003c/text>\u003c/g>\u003cg class=\"mine\">\u003ccircle cx=\"168\" cy=\"96\" r=\"16\"/>\u003ctext x=\"168\" y=\"101\">D\u003c/text>\u003c/g>\u003cg class=\"new m\">\u003ccircle cx=\"232\" cy=\"40\" r=\"19\"/>\u003ctext x=\"232\" y=\"45\">M\u003c/text>\u003c/g>\u003ctext class=\"w\" x=\"132\" y=\"14\">main\u003c/text>\u003ctext class=\"w\" x=\"127\" y=\"127\">your branch\u003c/text>\u003c/svg>\u003c/div>\u003cdiv class=\"g rb\">\u003cp class=\"n\">git rebase\u003c/p>\u003csvg viewBox=\"0 0 280 130\" role=\"img\" aria-label=\"Your commits are copied after main\">\u003cpath d=\"M34 40H246\"/>\u003cpath class=\"old\" d=\"M34 40L68 96H132\"/>\u003cg>\u003ccircle cx=\"34\" cy=\"40\" r=\"16\"/>\u003ctext x=\"34\" y=\"45\">A\u003c/text>\u003c/g>\u003cg>\u003ccircle cx=\"104\" cy=\"40\" r=\"16\"/>\u003ctext x=\"104\" y=\"45\">B\u003c/text>\u003c/g>\u003cg class=\"new\">\u003ccircle cx=\"175\" cy=\"40\" r=\"19\"/>\u003ctext x=\"175\" y=\"45\">C2\u003c/text>\u003c/g>\u003cg class=\"new\">\u003ccircle cx=\"246\" cy=\"40\" r=\"19\"/>\u003ctext x=\"246\" y=\"45\">D2\u003c/text>\u003c/g>\u003cg class=\"old\">\u003ccircle cx=\"68\" cy=\"96\" r=\"16\"/>\u003ctext x=\"68\" y=\"101\">C\u003c/text>\u003c/g>\u003cg class=\"old\">\u003ccircle cx=\"132\" cy=\"96\" r=\"16\"/>\u003ctext x=\"132\" y=\"101\">D\u003c/text>\u003c/g>\u003ctext class=\"w\" x=\"104\" y=\"14\">main\u003c/text>\u003ctext class=\"w\" x=\"210\" y=\"80\">copies\u003c/text>\u003ctext class=\"w\" x=\"100\" y=\"127\">old, not used\u003c/text>\u003c/svg>\u003c/div>\u003c/div>","css":".two{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:center;width:100%}.g{flex:1 1 250px;max-width:300px;min-width:0}.n{margin:0 0 4px;text-align:center;font-weight:700}svg{display:block;width:100%;height:auto;overflow:visible}path{fill:none;stroke:var(--live-line,#445);stroke-width:2.5}circle{fill:var(--live-box,#fff);stroke:var(--live-line,#445);stroke-width:2.5}text{font-size:14px;font-weight:700;text-anchor:middle;fill:var(--live-ink,#223)}.w{font-size:13px;font-weight:500;fill:var(--live-note,#556)}.mine circle{stroke-dasharray:5 3}.new circle{fill:var(--live-hot,#1d5fd1);stroke:var(--live-hot,#1d5fd1)}.new text{fill:var(--live-hot-ink,#fff)}.old{opacity:.38}","options":[{"name":"1. Start","css":".rb,.m{display:none}","say":"main has a new commit B. Your branch has C and D."},{"name":"2. git merge","css":".rb,.s{display:none}","say":"Merge adds one commit M that joins both lines."},{"name":"3. git rebase","css":".one{display:none}","say":"Rebase copies C and D and puts them after B."},{"name":"Both","css":".s{display:none}","say":"Merge keeps the true history. Rebase makes one straight line of copies."}]},"gen-merge-conflict":{"kind":"lanes","lanes":["Two versions","What you do"],"code":"\u003c\u003c\u003c\u003c\u003c\u003c\u003c HEAD\ncolor: red;\n=======\ncolor: blue;\n>>>>>>> main","steps":[{"put":[["your branch: red","main: blue"],[]],"say":"Both branches changed the same line."},{"line":[1,2],"put":[["your branch: red","main: blue"],[]],"say":"The top part is your branch. HEAD means: where you are now."},{"line":[4,5],"put":[["your branch: red","main: blue"],[]],"say":"The bottom part comes from main."},{"line":[1,3,5],"put":[["your branch: red","main: blue"],["1 choose the code","2 delete the marks"]],"say":"Keep one, or mix them. Then delete the three marks."},{"put":[["your branch: red","+main: blue"],["1 choose the code","2 delete the marks","3 run the tests","+4 git add, commit"]],"say":"Choose, delete the marks, test, commit."}],"lines":["&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD","color: red;","=======","color: blue;","&gt;&gt;&gt;&gt;&gt;&gt;&gt; main"]},"gen-code-review":{"kind":"lanes","lanes":["1 Most important","2 Then","3 Leave to tools"],"steps":[{"put":[["does it work?","wrong input?","is it safe?"],[],[]],"say":"First: is it right and safe?"},{"put":[["does it work?","wrong input?","is it safe?"],["easy to read?","are there tests?","too much code?"],[]],"say":"Then: can the team live with this code?"},{"put":[["does it work?","wrong input?","is it safe?"],["easy to read?","are there tests?","too much code?"],["spaces and commas","order of imports"]],"say":"Right and safe first, then readable. Tools check the style."}]},"gen-test-kinds":{"kind":"live","html":"\u003cdiv class=\"p\">\u003cdiv class=\"l e\">\u003cb>End to end\u003c/b>\u003cspan>a user logs in and pays\u003c/span>\u003c/div>\u003cdiv class=\"l i\">\u003cb>Integration\u003c/b>\u003cspan>the API saves an order in the database\u003c/span>\u003c/div>\u003cdiv class=\"l u\">\u003cb>Unit\u003c/b>\u003cspan>total([2, 3]) gives 5\u003c/span>\u003c/div>\u003cdiv class=\"side\">\u003cspan>few, slow\u003c/span>\u003cspan>many, fast\u003c/span>\u003c/div>\u003c/div>","css":".p{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;width:100%;max-width:560px;margin:auto;align-items:stretch}.l{grid-column:1;justify-self:center;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:58px;padding:6px 10px;border:2px solid var(--live-line,#445);border-radius:8px;background:var(--live-box,#fff);color:var(--live-ink,#223);text-align:center;line-height:1.25}.l span{font-size:13px}.e{width:56%}.i{width:78%}.u{width:100%}.side{grid-column:2;grid-row:1/4;display:flex;flex-direction:column;justify-content:space-between;padding:14px 0;font-size:14px;font-weight:700;color:var(--live-ink,#223);border-left:2px solid var(--live-line,#445);padding-left:10px}","options":[{"name":"Unit","css":".e,.i{opacity:.3}.u{background:var(--live-hot,#1d5fd1);color:var(--live-hot-ink,#fff)}","say":"One small part, alone. Very fast, so you have many."},{"name":"Integration","css":".e,.u{opacity:.3}.i{background:var(--live-hot,#1d5fd1);color:var(--live-hot-ink,#fff)}","say":"Several parts together, such as an API and a database."},{"name":"End to end","css":".i,.u{opacity:.3}.e{background:var(--live-hot,#1d5fd1);color:var(--live-hot-ink,#fff)}","say":"The whole app in a real browser, like a user."},{"name":"All","css":"","say":"Many fast unit tests, fewer in the middle, few slow ones on top."}]},"gen-cache":{"kind":"time","end":11,"rows":[{"name":"No cache","bars":[[0,8,"Database","bad"]]},{"name":"First time","bars":[[0,3,"No copy","wait"],[3,11,"Database, then save a copy","now"]]},{"name":"Next times","bars":[[0,3,"Copy","good"]]}],"marks":[[3,"Ready","good"]],"steps":[{"at":3,"say":"The copy is in the cache: the answer is ready at once."},{"at":8,"say":"Without a cache, every request waits for the database."},{"at":11,"say":"First time slow, next times fast, until the copy is too old."}]},"gen-load-balancer":{"kind":"lanes","lanes":["Load balancer","Server 1","Server 2","Server 3"],"steps":[{"put":[["request A","request B","request C"],[],[],[]],"say":"All requests come to one address."},{"put":[[],["request A"],["request B"],["request C"]],"say":"Each server gets a part of the work."},{"put":[["request D","request E"],["request A"],["!down"],["request C"]],"say":"Server 2 stops. The health check sees it."},{"put":[["+health check"],["request A","+request D"],["!down"],["request C","+request E"]],"say":"New requests go only to the healthy servers."}]},"gen-scaling":{"kind":"compare","heads":["Scale up","Scale out"],"rows":[["How","one bigger server","more servers"],["Change in the code","none","no data on servers"],["One server stops","all is down","the others work"],["Limit","the biggest machine","very far away"],["Use it","first, it is easy","when one is not enough"]],"say":["Up: more power for one. Out: more of them.","Out needs a shared place for sessions and files.","With several servers, one can stop and the app still works.","One machine cannot grow forever.","Measure first. Then up, then out."]},"gen-pagination":{"kind":"lanes","lanes":["Database","What is sent","User sees"],"steps":[{"put":[["10,000 orders"],[],[]],"say":"The user wants to see 20 orders on each page."},{"put":[["10,000 orders"],["!all 10,000 rows"],["20 rows of page 1"]],"say":"Browser pagination: everything is loaded for the first page."},{"put":[["10,000 orders","ORDER BY, LIMIT 20"],["!all 10,000 rows","+rows 1 to 20"],["20 rows of page 1","+the same 20 rows"]],"say":"Server pagination: only the rows of this page are sent."},{"put":[["small list","long list"],["browser: all rows","server: 20 rows"],["next page: at once","next page: 1 request"]],"say":"Small list: in the browser. Long list: on the server."}]},"gen-realtime":{"kind":"time","end":12,"rows":[{"name":"Polling","bars":[[0,2,"ask","wait"],[4,6,"ask","wait"],[8,10,"got it","bad"]]},{"name":"Long polling","bars":[[0,7,"one question stays open","wait"],[7.5,12,"ask again","wait"]]},{"name":"Server events","bars":[[0,12,"open: the server sends","good"]]},{"name":"WebSocket","bars":[[0,12,"open: both sides send","good"]]}],"marks":[[7,"New data","now"]],"steps":[{"at":6,"say":"Polling asks again and again, also when nothing is new."},{"at":7,"say":"New data. Every open connection gets it at once."},{"at":10,"say":"Polling sees it only at its next question."},{"at":12,"say":"Only the server sends: events. Both sides send: WebSocket."}]},"gen-ci-cd":{"kind":"flow","boxes":[["Push","small change"],["Build","on a clean machine"],["Test","types, lint, tests"],["Staging","a copy of the real site"],["Live","users get it"]],"steps":[{"at":0,"say":"You push a small change."},{"at":1,"say":"CI: a server builds the app from zero."},{"at":2,"tone":"bad","say":"A test fails: it stops here. The users see nothing."},{"at":2,"tone":"good","say":"You fix it and push again. Now all tests pass."},{"at":[3,4],"tone":"good","say":"CD: the same build goes to staging, and then live."}]},"gen-hard-bug":{"kind":"flow","boxes":[["What users saw","one sentence"],["Make it happen","the smallest steps"],["Find the cause","logs, half by half"],["Fix the cause","not only the sign"],["Never again","a test or an alert"]],"steps":[{"at":0,"tone":"bad","say":"Start with the problem, and why it was important."},{"at":1,"say":"Show that you could repeat it."},{"at":2,"say":"The main part: what you tried, and what each try told you."},{"at":3,"tone":"good","say":"Say what the real cause was, and your fix."},{"at":4,"tone":"good","say":"Saw it, repeated it, found the cause, fixed it, added a test."}]},"gen-team-conflict":{"kind":"flow","boxes":[["Situation","what you did not agree on"],["Task","what the team needed"],["Action","listen, show facts, try it"],["Result","decision and lesson"]],"steps":[{"at":0,"say":"S: two short sentences. No bad words about anyone."},{"at":1,"say":"T: the goal was the same for both of you."},{"at":2,"say":"A: the longest part. What did you do?"},{"at":3,"tone":"good","say":"STAR: situation, task, action, result. End with what you learned."}]},"gen-design-steps":{"kind":"flow","boxes":[["Ask","what must it do?"],["Count","users, reads, writes"],["API and data","calls and tables"],["Simple version","browser, server, database"],["Weak part","cache, index, more servers"],["Costs","what you gave up"]],"steps":[{"at":0,"say":"About 5 minutes of questions. Say what you leave out."},{"at":1,"say":"Rough numbers. More reads or more writes?"},{"at":2,"say":"Three or four calls, and the tables behind them."},{"at":3,"say":"Draw the smallest version that works."},{"at":4,"tone":"wait","say":"What breaks first with 100 times more users?"},{"at":5,"tone":"good","say":"Ask, count, API and data, simple version, weak part, costs."}]},"gen-link-shortener":{"kind":"lanes","lanes":["Browser","Server","Cache","Database"],"steps":[{"put":[["POST long address"],[],[],[]],"say":"A user wants a short link."},{"put":[["got: /aB3xY7z"],["makes code aB3xY7z"],[],["code and address"]],"say":"The server makes a code and saves it."},{"put":[["GET /aB3xY7z"],["looks for the code"],["!not here"],["code and address"]],"say":"Someone opens it. First look in the cache, then the database."},{"put":[["GET /aB3xY7z","+302, long address"],["looks for the code"],["+now a copy is here"],["code and address"]],"say":"The server answers with a redirect and keeps a copy."},{"put":[["many more clicks","+302, long address"],["many equal servers"],["+most answers"],["code is unique"]],"say":"Save once, open often: the cache does most of the work."}]},"gen-design-chat":{"kind":"live","html":"\u003cdiv class=\"s\">\u003cdiv class=\"d\">\u003cdiv class=\"w b\" role=\"img\" aria-label=\"A chat app with a chat list on the left, messages on the right and a field below\">\u003cdiv class=\"ch\">\u003cspan class=\"no x1\">1\u003c/span>\u003cp>\u003cu>\u003c/u>\u003cs>\u003c/s>\u003c/p>\u003cp>\u003cu>\u003c/u>\u003cs>\u003c/s>\u003c/p>\u003cp>\u003cu>\u003c/u>\u003cs>\u003c/s>\u003c/p>\u003c/div>\u003cdiv class=\"ms\">\u003cp class=\"up\">\u003cspan class=\"no x5\">5\u003c/span>↑ older\u003c/p>\u003cp class=\"m\">Tea at 6?\u003cspan class=\"no x2\">2\u003c/span>\u003c/p>\u003cp class=\"m x4\">\u003cspan>Or at 7?\u003c/span>\u003cspan class=\"no\">4\u003c/span>\u003c/p>\u003cp class=\"m me x3\">\u003cspan class=\"no\">3\u003c/span>\u003cspan>7 is fine ✓\u003c/span>\u003c/p>\u003cp class=\"fl\">Write…\u003cspan class=\"no x6\">6\u003c/span>\u003c/p>\u003c/div>\u003c/div>\u003col>\u003cli class=\"x1\">\u003cspan class=\"no\">1\u003c/span>\u003cspan>\u003cb>Parts\u003c/b> chat list, messages, field\u003c/span>\u003c/li>\u003cli class=\"x2\">\u003cspan class=\"no\">2\u003c/span>\u003cspan>\u003cb>Data\u003c/b> id, chat id, text, time, state\u003c/span>\u003c/li>\u003cli class=\"x3\">\u003cspan class=\"no\">3\u003c/span>\u003cspan>\u003cb>Send\u003c/b> show it at once, then ✓\u003c/span>\u003c/li>\u003cli class=\"x4\">\u003cspan class=\"no\">4\u003c/span>\u003cspan>\u003cb>Receive\u003c/b> a WebSocket brings it\u003c/span>\u003c/li>\u003cli class=\"x5\">\u003cspan class=\"no\">5\u003c/span>\u003cspan>\u003cb>Old ones\u003c/b> 30 more when you scroll up\u003c/span>\u003c/li>\u003cli class=\"x6\">\u003cspan class=\"no\">6\u003c/span>\u003cspan>\u003cb>After a break\u003c/b> ask for all after id 90\u003c/span>\u003c/li>\u003c/ol>\u003c/div>\u003c/div>","css":":host{--l:var(--live-line,#69757d);--f:color-mix(in srgb,currentColor 13%,transparent);--n:var(--now,#1857cc)}*{box-sizing:border-box}.s{container:stage/inline-size;width:100%;font-size:14px;line-height:1.3;font-weight:500}.b{border:2px solid var(--l);border-radius:8px;transition:opacity .25s}.b b{display:block;font-size:15px;font-weight:700}small{display:block;font-size:13px}.no{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--live-ink,#11171b);color:var(--live-paper,#fff);font-size:12.5px;font-weight:700;font-style:normal;line-height:1;flex:none}.d{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:20px;align-items:center;max-width:640px;margin:auto}p,ol{margin:0;padding:0}.w{display:grid;grid-template-columns:74px minmax(0,1fr);height:216px;overflow:hidden}.ch{border-right:2px solid var(--l);padding:8px 6px;display:grid;gap:8px;align-content:start;justify-items:center}.ch p{display:flex;gap:5px;align-items:center;width:100%}.ch u{width:18px;height:18px;border-radius:50%;background:var(--l);flex:none}.ch s{height:6px;flex:1;border-radius:3px;background:var(--f)}.ms{display:flex;flex-direction:column;gap:7px;padding:8px;font-size:13px}.ms p{display:flex;align-items:center;gap:6px;transition:opacity .25s}.up{justify-content:center;color:var(--live-note,#424d55)}.m{align-self:flex-start;background:var(--f);border-radius:9px;padding:4px 8px}.me{align-self:flex-end;background:none;border:2px solid var(--l)}.fl{margin-top:auto;border:2px solid var(--l);border-radius:7px;padding:4px 8px;justify-content:space-between}ol{list-style:none;display:grid;gap:9px}li{display:flex;gap:9px;align-items:center;transition:opacity .25s}li b{font-weight:700;display:block}@container stage (max-width:520px){.d{grid-template-columns:minmax(0,1fr);gap:10px}.w{height:176px}.ms{gap:4px;padding:6px 8px}ol{gap:5px}li{font-size:13px}li b{display:inline}}","options":[{"name":"Parts","css":".x2{opacity:.2}.x3{opacity:.2}.x4{opacity:.2}.x5{opacity:.2}.x6{opacity:.2}.x1.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x1 .no,.no.x1{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"First draw the parts. Each one is a component."},{"name":"Data","css":".x3{opacity:.2}.x4{opacity:.2}.x5{opacity:.2}.x6{opacity:.2}.x2.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x2 .no,.no.x2{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"Keep messages by chat id, so opening a chat is fast."},{"name":"Send","css":".x4{opacity:.2}.x5{opacity:.2}.x6{opacity:.2}.x3.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x3 .no,.no.x3{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"Do not wait for the server. A temporary id becomes the real one."},{"name":"Receive","css":".x5{opacity:.2}.x6{opacity:.2}.x4.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x4 .no,.no.x4{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"The server pushes new messages. You do not ask again and again."},{"name":"Old ones","css":".x6{opacity:.2}.x5.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x5 .no,.no.x5{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"Load them in pages. Draw only what is on the screen."},{"name":"After a break","css":".x6 .no,.no.x6{background:var(--n);color:var(--live-paper,#fff)}","say":"Connect again and ask what you missed. Now the design is complete."}]},"gen-design-shop":{"kind":"live","html":"\u003cdiv class=\"s\">\u003cdiv class=\"g\">\u003csection class=\"b x1\">\u003cb>List\u003c/b>\u003cdiv class=\"v\">\u003cu class=\"t\">?color=red\u003c/u>\u003cs>\u003c/s>\u003cs>\u003c/s>\u003cs>\u003c/s>\u003cs>\u003c/s>\u003c/div>\u003csmall>filters are in the URL\u003c/small>\u003c/section>\u003csection class=\"b x2\">\u003cb>Product\u003c/b>\u003cdiv class=\"v pr\">\u003cs>\u003c/s>\u003ci>\u003c/i>\u003ci>\u003c/i>\u003ci class=\"h\">\u003c/i>\u003c/div>\u003csmall>ready HTML, small images\u003c/small>\u003c/section>\u003cp class=\"k k1\">Same for everyone: keep it in a cache\u003c/p>\u003csection class=\"b x3\">\u003cb>Cart\u003c/b>\u003cdiv class=\"v ca\">\u003cu>Tea\u003c/u>\u003cu>− 2 +\u003c/u>\u003cu>Cup\u003c/u>\u003cu>− 1 +\u003c/u>\u003c/div>\u003csmall>changes at once, saved on the server\u003c/small>\u003c/section>\u003csection class=\"b x4\">\u003cb>Pay\u003c/b>\u003cdiv class=\"v pa\">\u003cu>Rs 350\u003c/u>\u003cu class=\"bt\">Pay\u003c/u>\u003c/div>\u003csmall>the server checks the price\u003c/small>\u003c/section>\u003cp class=\"k k2\">For one person: always fresh\u003c/p>\u003c/div>\u003c/div>","css":":host{--l:var(--live-line,#69757d);--f:color-mix(in srgb,currentColor 13%,transparent);--n:var(--now,#1857cc)}*{box-sizing:border-box}.s{container:stage/inline-size;width:100%;font-size:14px;line-height:1.3;font-weight:500}.b{border:2px solid var(--l);border-radius:8px;transition:opacity .25s}.b b{display:block;font-size:15px;font-weight:700}small{display:block;font-size:13px}.no{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--live-ink,#11171b);color:var(--live-paper,#fff);font-size:12.5px;font-weight:700;font-style:normal;line-height:1;flex:none}.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:640px;margin:auto}section{padding:8px 9px;text-align:center;display:flex;flex-direction:column;gap:7px}.v{height:84px;border-radius:6px;background:var(--f);padding:7px;display:grid;gap:5px;font-size:13px}.v u{text-decoration:none}.v s,.v i{background:var(--l);border-radius:4px}.v{grid-template-columns:1fr 1fr}.t{grid-column:1/-1;font:600 12px/1.3 var(--mono,monospace)}.pr{grid-template-columns:1.1fr 1fr;grid-template-rows:repeat(3,1fr);align-items:center}.pr s{grid-row:1/4;height:100%}.pr i{height:7px}.pr .h{height:16px;background:var(--live-ink,#11171b)}.ca{align-content:center;font-weight:700;padding:7px 2px}.pa{grid-template-columns:1fr;justify-items:center;align-content:center;font-weight:700;font-size:15px}.bt{background:var(--live-ink,#11171b);color:var(--live-paper,#fff);border-radius:6px;padding:2px 18px}.k{margin:0;padding-top:5px;border-top:4px solid var(--good,#0b6b3b);text-align:center;font-weight:700;grid-row:2;transition:opacity .25s}.k1{grid-column:1/3}.k2{grid-column:3/5;border-color:var(--n)}@container stage (max-width:520px){.g{grid-template-columns:1fr 1fr;gap:7px}section{padding:5px 7px;gap:4px}.v{height:62px;padding:5px}.k{grid-row:auto;grid-column:1/-1;padding-top:3px;font-size:13px;margin-bottom:3px}}","options":[{"name":"List","css":".x2{opacity:.2}.x3{opacity:.2}.x4{opacity:.2}.x1.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x1 .no,.no.x1{background:var(--now,#1857cc);color:var(--live-paper,#fff)}.k{opacity:.2}","say":"Filters and page number live in the URL. Back and share work."},{"name":"Product","css":".x3{opacity:.2}.x4{opacity:.2}.x2.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x2 .no,.no.x2{background:var(--now,#1857cc);color:var(--live-paper,#fff)}.k2{opacity:.2}","say":"The same page for everyone, so it comes ready from a cache."},{"name":"Cart","css":".x4{opacity:.2}.x3.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x3 .no,.no.x3{background:var(--now,#1857cc);color:var(--live-paper,#fff)}.k2{opacity:.2}","say":"Show the new number first, then save it on the server."},{"name":"Pay","css":".x4.b{border-color:var(--now,#1857cc);box-shadow:0 0 0 2px var(--now,#1857cc)}.x4 .no,.no.x4{background:var(--now,#1857cc);color:var(--live-paper,#fff)}","say":"The browser sends ids and numbers, never the price."},{"name":"All","css":"","say":"Fast shared pages, a personal cart, and the server decides the price."}]},"gen-micro-frontends":{"kind":"nest","tree":"shop.com(Menu,Products,Cart)","steps":[{"now":["shop.com"],"say":"The user sees one normal site."},{"now":["Menu"],"tag":{"Menu":"the shell"},"say":"The shell has the menu and the login. It shows the other apps."},{"now":["Products","Cart"],"tag":{"Products":"team A, own code","Cart":"team B, own code"},"say":"Each team has its own app, and can choose its own tools."},{"good":["Cart"],"off":["Menu","Products"],"tag":{"Cart":"version 2 is live"},"say":"Team B publishes a new cart. No other team has to wait."},{"good":["shop.com","Menu","Products","Cart"],"tag":{"shop.com":"one site for the user","Products":"team A, own release","Cart":"team B, own release"},"say":"One site, many small apps, one team each. Good for many teams."}]}}}</script>
+<script src="assets/board.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

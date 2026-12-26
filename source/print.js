@@ -1,0 +1,311 @@
+// "What does it print?" for JavaScript, basic to hard. The form is explained in AGENTS.md, section 7.
+// A picture of the kind "lanes" shows the same code as the question, so the running line can be marked.
+const items = [
+  // ---------- Level 1: basic ----------
+  {
+    id: 'print-plus', level: 1, topic: 'javascript',
+    code: "console.log('5' + 2);\nconsole.log('5' - 2);\nconsole.log(1 + 2 + '3');",
+    choices: ['7 3 6', '52 3 33', '52 3 123', '52 NaN 33'], answer: 1,
+    why: 'With + and one text, the other side becomes text. Minus works only with numbers. The last line goes from left to right: 1 + 2 is 3, then 3 + "3" is "33".',
+    pic: { kind: 'lanes', lanes: ['JavaScript does', 'Prints'], steps: [
+      { line: 1, put: [["'5' + '2'"], ['52']], say: 'One side is text: + joins.' },
+      { line: 2, put: [["'5' + '2'", '5 - 2'], ['52', '3']], say: 'Minus makes numbers.' },
+      { line: 3, put: [["'5' + '2'", '5 - 2', "1 + 2, then 3 + '3'"], ['+52', '+3', '+33']], say: 'From left to right: first 3, then text.' },
+    ] },
+  },
+  {
+    id: 'print-typeof', level: 1, topic: 'javascript',
+    code: 'console.log(typeof null);\nconsole.log(typeof [1, 2]);\nconsole.log(typeof (() => 1));\nconsole.log(typeof typeof 1);',
+    choices: ['null array function number', 'object object function string', 'object array function string', 'null object object number'], answer: 1,
+    why: 'typeof null is "object", an old mistake in the language. An array is an object too. typeof always gives a text, so typeof typeof 1 is typeof "number", and that is "string".',
+    pic: { kind: 'lanes', lanes: ['Value', 'typeof gives'], steps: [
+      { line: 1, put: [['null'], ['!object']], say: 'An old mistake in the language.' },
+      { line: 2, put: [['null', '[1, 2]'], ['!object', 'object, not array']], say: 'An array is an object. Test it with Array.isArray.' },
+      { line: 3, put: [['null', '[1, 2]', '( ) => 1'], ['!object', 'object, not array', 'function']], say: 'Functions have their own answer.' },
+      { line: 4, put: [['null', '[1, 2]', '( ) => 1', "typeof 1 is 'number'"], ['!object', 'object, not array', 'function', '+string']], say: "typeof 'number' is string, because it is a text." },
+    ] },
+  },
+  {
+    id: 'print-var-early', level: 1, topic: 'javascript',
+    code: 'console.log(a);\nvar a = 10;\nconsole.log(a);',
+    choices: ['ReferenceError 10', '10 10', 'undefined 10', 'null 10'], answer: 2,
+    why: 'The name a exists before the first line, with the value undefined. The value 10 comes only when line 2 runs. This is hoisting.',
+    pic: { kind: 'time', end: 9, rows: [{ name: 'var a', bars: [[0, 5, 'undefined', 'wait'], [5, 9, '10', 'good']] }], marks: [[2, 'line 1 reads', 'now'], [5, 'line 2', 'now'], [8, 'line 3 reads', 'good']], steps: [
+      { at: 1, say: 'Before line 1, the name a is ready: undefined.' },
+      { at: 2, say: 'Line 1 reads it: undefined.' },
+      { at: 5, say: 'Line 2 gives it the value 10.' },
+      { at: 9, say: 'Too early: undefined. After line 2: 10.' },
+    ] },
+  },
+  {
+    id: 'print-let-early', level: 1, topic: 'javascript',
+    code: 'try {\n  console.log(a);\n} catch (error) {\n  console.log(error.name);\n}\nlet a = 10;',
+    choices: ['undefined', '10', 'ReferenceError', 'TypeError'], answer: 2,
+    why: 'With let, the name is known from the start of the block, but you cannot read it before its line. This time is the temporal dead zone, and reading gives a ReferenceError.',
+    pic: { kind: 'time', end: 9, rows: [{ name: 'let a', bars: [[0, 6, 'dead zone', 'bad'], [6, 9, '10', 'good']] }], marks: [[2, 'read: error', 'bad'], [6, 'let a = 10', 'now']], steps: [
+      { at: 1, say: 'a is known, but it has no value yet.' },
+      { at: 2, say: 'Reading it now gives a ReferenceError.' },
+      { at: 9, say: 'Too early: ReferenceError. After its line it would work.' },
+    ] },
+  },
+  {
+    id: 'print-const-array', level: 1, topic: 'javascript',
+    code: 'const list = [1];\nlist.push(2);\nconsole.log(list.length);\ntry {\n  list = [];\n} catch (error) {\n  console.log(error.name);\n}',
+    choices: ['1 TypeError', '2 TypeError', 'TypeError TypeError', '2 ReferenceError'], answer: 1,
+    why: 'const protects the name, not the array. You can change what is inside. But you cannot give the name a new array: that is a TypeError.',
+    pic: { kind: 'lanes', lanes: ['The name', 'The array'], steps: [
+      { line: 1, put: [['list → array A'], ['A: [1]']], say: 'const fixes the arrow from the name to the array.' },
+      { line: 2, put: [['list → array A'], ['+A: [1, 2]']], say: 'The array itself can change.' },
+      { line: 5, put: [['list → array A', '!new array: TypeError'], ['+A: [1, 2]']], say: 'A new array for the same name is not allowed.' },
+    ] },
+  },
+  {
+    id: 'print-same-object', level: 1, topic: 'javascript',
+    code: 'const a = { n: 1 };\nconst b = a;\nb.n = 2;\nconsole.log(a.n);\nconsole.log(a === b);\nconsole.log(a === { n: 2 });',
+    choices: ['1 true true', '2 true true', '2 true false', '1 false false'], answer: 2,
+    why: 'a and b are two names for one object, so the change is seen with both. { n: 2 } in the last line is a new object. Objects are equal only when they are the same one.',
+    pic: { kind: 'lanes', lanes: ['Names', 'Objects in memory'], steps: [
+      { line: 1, put: [['a → object 1'], ['object 1: n = 1']], say: 'One object, one name.' },
+      { line: 2, put: [['a → object 1', 'b → object 1'], ['object 1: n = 1']], say: 'A second name for the same object.' },
+      { line: 3, put: [['a → object 1', 'b → object 1'], ['object 1: n = 2']], say: 'The change is visible with both names.' },
+      { line: 6, put: [['+a → object 1', '+b → object 1', '!no name → object 2'], ['object 1: n = 2', 'object 2: n = 2']], say: 'Object 2 looks the same, but it is another object.' },
+    ] },
+  },
+  {
+    id: 'print-nan', level: 1, topic: 'javascript',
+    code: "console.log(NaN === NaN);\nconsole.log([NaN].includes(NaN));\nconsole.log(Number.isNaN('hi' - 1));",
+    choices: ['true true true', 'false false true', 'false true true', 'false false false'], answer: 2,
+    why: 'NaN is the only value that is not equal to itself. includes uses another comparison, which does find NaN. Number.isNaN is the right test.',
+    pic: { kind: 'lanes', lanes: ['The test', 'Finds NaN?'], steps: [
+      { line: 1, put: [['NaN === NaN'], ['!no: false']], say: 'NaN is not equal to anything, also not to itself.' },
+      { line: 2, put: [['NaN === NaN', 'includes(NaN)'], ['!no: false', '+yes: true']], say: 'includes uses another comparison. It finds NaN.' },
+      { line: 3, put: [['NaN === NaN', 'includes(NaN)', 'Number.isNaN(x)'], ['!no: false', '+yes: true', '+yes: the right test']], say: "'hi' - 1 is NaN. Number.isNaN is the right test." },
+    ] },
+  },
+  {
+    id: 'print-default-value', level: 1, topic: 'javascript',
+    code: "console.log(0 || 'a');\nconsole.log(0 ?? 'a');\nconsole.log(null ?? 'a');\nconsole.log(2 && 'a');",
+    choices: ['a 0 a a', '0 0 a 2', 'a a a a', 'a 0 null 2'], answer: 0,
+    why: '|| goes to the right for every falsy value, also for 0. ?? goes to the right only for null and undefined. && gives the right side when the left side is truthy.',
+    pic: { kind: 'lanes', lanes: ['Question about the left', 'Prints'], steps: [
+      { line: 1, put: [['||  is 0 falsy? yes'], ['a  right side']], say: '|| does not want 0. It takes the right side.' },
+      { line: 2, put: [['||  is 0 falsy? yes', '??  is 0 null? no'], ['a  right side', '0  left side']], say: '?? keeps 0. Only null and undefined are "nothing".' },
+      { line: 3, put: [['||  is 0 falsy? yes', '??  is 0 null? no', '??  is it null? yes'], ['a  right side', '0  left side', 'a  right side ']], say: 'null is nothing, so the right side.' },
+      { line: 4, put: [['||  is 0 falsy? yes', '??  is 0 null? no', '??  is it null? yes', '&&  is 2 truthy? yes'], ['+a  right side', '+0  left side', '+a  right side ', '+a  because of &&']], say: '&& continues to the right when the left is truthy.' },
+    ] },
+  },
+  {
+    id: 'print-float', level: 1, topic: 'javascript',
+    code: 'console.log(0.1 + 0.2 === 0.3);\nconsole.log((0.1 + 0.2).toFixed(2));',
+    choices: ['true 0.30', 'false 0.30', 'false 0.3', 'true 0.3'], answer: 1,
+    why: 'The computer cannot store 0.1 and 0.2 exactly, so the sum is 0.30000000000000004. toFixed(2) gives a text with two digits. For money, count in whole paisa or cents.',
+    pic: { kind: 'flow', boxes: [['0.1 + 0.2', 'both are stored a little wrong'], ['0.30000000000000004', 'the real sum'], ['=== 0.3', 'false'], ['10 + 20 === 30', 'whole numbers: true']], steps: [
+      { at: 0, say: 'In binary, 0.1 has no exact form, like 1/3 in decimals.' },
+      { at: 1, say: 'The small mistakes add up.' },
+      { at: 2, tone: 'bad', say: 'So it is not equal to 0.3.' },
+      { at: 3, tone: 'good', say: 'For money, calculate with whole numbers.' },
+    ] },
+  },
+  // ---------- Level 2: medium ----------
+  {
+    id: 'print-sort', level: 2, topic: 'javascript',
+    code: "const list = [10, 9, 1];\nconsole.log(list.toSorted().join(' '));\nconsole.log(list.toSorted((a, b) => a - b).join(' '));",
+    choices: ['1 9 10 1 9 10', '1 10 9 1 9 10', '10 9 1 1 9 10', '1 10 9 10 9 1'], answer: 1,
+    why: 'Without a function, sort compares the values as text. As text, "10" comes before "9", because "1" comes before "9". With (a, b) => a - b it compares numbers.',
+    pic: { kind: 'lanes', lanes: ['Compared as', 'Order'], steps: [
+      { line: 1, put: [['three numbers'], ['10 9 1']], say: 'We want 1 9 10.' },
+      { line: 2, put: [["!text: '10' before '9'"], ['!1 10 9']], say: 'As text, only the first letter decides: 1 before 9.' },
+      { line: 3, put: [["!text: '10' before '9'", '+numbers: a - b'], ['!1 10 9', '+1 9 10']], say: 'With a - b, the numbers are compared.' },
+    ] },
+  },
+  {
+    id: 'print-loop-timers', level: 2, topic: 'javascript',
+    code: 'for (var i = 0; i < 3; i++) {\n  setTimeout(() => console.log(i));\n}\nfor (let j = 0; j < 3; j++) {\n  setTimeout(() => console.log(j));\n}',
+    choices: ['0 1 2 0 1 2', '3 3 3 3 3 3', '3 3 3 0 1 2', '2 2 2 0 1 2'], answer: 2,
+    why: 'var makes one i for the whole loop. The timers run after the loop, when i is 3. let makes a new j for each round, so each timer remembers its own number.',
+    pic: { kind: 'lanes', lanes: ['Variables', 'Prints later'], steps: [
+      { line: 1, put: [['one i = 0'], []], say: 'var: one i for all rounds.' },
+      { line: 2, put: [['one i = 3'], []], say: 'The loop ends before any timer runs.' },
+      { line: 5, put: [['!one i = 3', '+j = 0', '+j = 1', '+j = 2'], []], say: 'let: a new j in each round.' },
+      { put: [['!one i = 3', '+j = 0', '+j = 1', '+j = 2'], ['!3 3 3', '+0 1 2']], say: 'One i: 3 3 3. Three j: 0 1 2.' },
+    ] },
+  },
+  {
+    id: 'print-event-loop', level: 2, topic: 'javascript',
+    code: "console.log('A');\nsetTimeout(() => console.log('B'), 0);\nPromise.resolve().then(() => console.log('C'));\nconsole.log('D');",
+    choices: ['A B C D', 'A D B C', 'A D C B', 'A C D B'], answer: 2,
+    why: 'First the whole script runs: A, D. Then all microtasks run, such as promise callbacks: C. Only then comes the next task, the timer: B.',
+    pic: { kind: 'lanes', lanes: ['Microtasks', 'Tasks', 'Prints'], steps: [
+      { line: 1, put: [[], [], ['A']], say: 'Normal code runs at once.' },
+      { line: 2, put: [[], ['timer B'], ['A']], say: 'The timer waits as a task, also with 0.' },
+      { line: 3, put: [['promise C'], ['timer B'], ['A']], say: 'The promise callback waits as a microtask.' },
+      { line: 4, put: [['promise C'], ['timer B'], ['A', 'D']], say: 'The script goes on to its end.' },
+      { line: 3, put: [[], ['timer B'], ['A', 'D', '+C  microtask']], say: 'Then all microtasks.' },
+      { line: 2, put: [[], [], ['A', 'D', '+C  microtask', 'B  task']], say: 'And last the task: A D C B.' },
+    ] },
+  },
+  {
+    id: 'print-await', level: 2, topic: 'javascript',
+    code: 'async function load() {\n  console.log(1);\n  await null;\n  console.log(2);\n}\nconsole.log(3);\nload();\nconsole.log(4);',
+    choices: ['3 1 2 4', '3 4 1 2', '1 2 3 4', '3 1 4 2'], answer: 3,
+    why: 'An async function starts at once, so 1 comes directly after 3. At await it pauses and the code outside continues with 4. The rest runs later as a microtask.',
+    pic: { kind: 'lanes', lanes: ['Running', 'Paused', 'Prints'], steps: [
+      { line: 6, put: [['script'], [], ['3']], say: 'The script starts.' },
+      { line: 2, put: [['load( )', 'script'], [], ['3', '1']], say: 'load runs at once until the first await.' },
+      { line: 3, put: [['script'], ['load( )'], ['3', '1']], say: 'At await, load pauses. Also when there is nothing to wait for.' },
+      { line: 8, put: [['script'], ['load( )'], ['3', '1', '+4']], say: 'The code outside continues.' },
+      { line: 4, put: [['load( )'], [], ['3', '1', '+4', '2']], say: 'The script is done. load continues: 3 1 4 2.' },
+    ] },
+  },
+  {
+    id: 'print-this-lost', level: 2, topic: 'javascript',
+    code: "'use strict';\nconst user = {\n  name: 'Asha',\n  hi() { return this?.name; },\n};\nconst hi = user.hi;\nconsole.log(user.hi());\nconsole.log(hi());",
+    choices: ['Asha Asha', 'Asha undefined', 'undefined undefined', 'undefined Asha'], answer: 1,
+    why: 'this is the object before the dot. In user.hi() that is user. In hi() there is no dot, so in strict mode this is undefined. The fix: user.hi.bind(user), or () => user.hi().',
+    pic: { kind: 'lanes', lanes: ['The call', 'this is', 'Prints'], steps: [
+      { line: 6, put: [['hi = user.hi'], [], []], say: 'We copy only the function. The object does not come with it.' },
+      { line: 7, put: [['user.hi( )'], ['+user'], ['+Asha']], say: 'user stands before the dot, so this is user.' },
+      { line: 8, put: [['user.hi( )', 'hi( )'], ['+user', '!nobody'], ['+Asha', '!undefined']], say: 'No dot, no object: this is lost.' },
+    ] },
+  },
+  {
+    id: 'print-arrow-this', level: 2, topic: 'javascript',
+    code: "'use strict';\nconst team = {\n  name: 'Red',\n  a() { return [1].map(() => this.name)[0]; },\n  b() { return [1].map(function () { return this; })[0]; },\n};\nconsole.log(team.a());\nconsole.log(team.b());",
+    choices: ['Red Red', 'undefined undefined', 'undefined Red', 'Red undefined'], answer: 3,
+    why: 'An arrow function has no this of its own. It uses this of the method a, and that is team. A normal function gets its own this from the call, and map calls it with nothing.',
+    pic: { kind: 'lanes', lanes: ['Callback', 'its this', 'Prints'], steps: [
+      { line: 7, put: [[], [], []], say: 'team stands before the dot: this in the method is team.' },
+      { line: 4, put: [['arrow'], ['+from outside: team'], ['+Red']], say: 'The arrow takes this from the method around it.' },
+      { line: 5, put: [['arrow', 'function'], ['+from outside: team', '!its own: nothing'], ['+Red', '!undefined']], say: 'A normal callback has its own this. It is empty.' },
+    ] },
+  },
+  {
+    id: 'print-spread-copy', level: 2, topic: 'javascript',
+    code: 'const a = { n: 1, box: { x: 1 } };\nconst b = { ...a };\nb.n = 2;\nb.box.x = 2;\nconsole.log(a.n);\nconsole.log(a.box.x);',
+    choices: ['1 1', '2 2', '1 2', '2 1'], answer: 2,
+    why: 'Spread copies only the first level. n is copied, so a.n stays 1. box is only a reference, so both objects share the same box.',
+    pic: { kind: 'lanes', lanes: ['a', 'Shared', 'b'], steps: [
+      { line: 1, put: [['a.n = 1'], ['box: x = 1'], []], say: 'a has a number, and points to a box.' },
+      { line: 2, put: [['a.n = 1'], ['box: x = 1'], ['b.n = 1']], say: 'Spread copies n. The box is not copied.' },
+      { line: 3, put: [['+a.n = 1'], ['box: x = 1'], ['b.n = 2']], say: 'b.n is separate. a.n stays 1.' },
+      { line: 4, put: [['+a.n = 1'], ['!box: x = 2'], ['b.n = 2']], say: 'There is one box for both. a sees the change.' },
+    ] },
+  },
+  {
+    id: 'print-counters', level: 2, topic: 'javascript',
+    code: 'function makeCounter() {\n  let n = 0;\n  return () => ++n;\n}\nconst a = makeCounter();\nconst b = makeCounter();\nconsole.log(a());\nconsole.log(a());\nconsole.log(b());',
+    choices: ['1 2 3', '1 1 1', '1 2 1', '0 1 0'], answer: 2,
+    why: 'Each call of makeCounter makes a new n. a remembers its own n, and b remembers another one. This is a closure.',
+    pic: { kind: 'lanes', lanes: ['n of a', 'n of b', 'Prints'], steps: [
+      { line: 5, put: [['a: n = 0'], [], []], say: 'The first call makes an n for a.' },
+      { line: 6, put: [['a: n = 0'], ['b: n = 0'], []], say: 'The second call makes another n for b.' },
+      { line: 8, put: [['a: n = 2'], ['b: n = 0'], ['a: 1', 'a: 2']], say: 'a counts only its own n.' },
+      { line: 9, put: [['+a: n = 2'], ['+b: n = 1'], ['+a: 1', '+a: 2', '+b: 1']], say: 'b starts from its own 0.' },
+    ] },
+  },
+  {
+    id: 'print-promise-chain', level: 2, topic: 'javascript',
+    code: "Promise.resolve(1)\n  .then(x => { console.log(x); throw new Error('bad'); })\n  .then(() => console.log('next'))\n  .catch(error => { console.log(error.message); return 'ok'; })\n  .then(x => console.log(x));",
+    choices: ['1 bad', '1 next bad ok', '1 bad ok', '1 bad undefined'], answer: 2,
+    why: 'After an error, every then is skipped until the next catch. catch repairs the chain: its value goes to the next then.',
+    pic: { kind: 'flow', boxes: [['then', 'prints 1, then throws'], ['then', 'skipped'], ['catch', "prints bad, gives 'ok'"], ['then', 'prints ok']], steps: [
+      { at: 0, tone: 'bad', say: 'The first then prints 1 and throws an error.' },
+      { at: 1, tone: 'off', say: 'This then is skipped.' },
+      { at: 2, tone: 'wait', say: 'catch gets the error and gives back a value.' },
+      { at: 3, tone: 'good', say: 'The chain is repaired: 1 bad ok.' },
+    ] },
+  },
+  {
+    id: 'print-finally', level: 2, topic: 'javascript',
+    code: "function f() {\n  try {\n    return 'value';\n  } finally {\n    console.log('clean up');\n  }\n}\nconsole.log(f());",
+    choices: ['value clean up', 'clean up value', 'value', 'clean up undefined'], answer: 1,
+    why: 'finally always runs, also after return. The value waits until finally is done. If you write return inside finally, it replaces the first value.',
+    pic: { kind: 'flow', boxes: [['return', 'the value is ready, but waits'], ['finally', 'prints: clean up'], ['The function ends', 'now the value goes out'], ['console.log', 'prints: value']], steps: [
+      { at: 0, tone: 'wait', say: 'return does not leave the function yet.' },
+      { at: 1, say: 'finally always runs first.' },
+      { at: 2, say: 'Now the function really ends.' },
+      { at: 3, tone: 'good', say: 'First "clean up", then "value".' },
+    ] },
+  },
+  {
+    id: 'print-foreach-await', level: 2, topic: 'javascript',
+    code: "const wait = ms => new Promise(done => setTimeout(done, ms));\nasync function run() {\n  [1, 2].forEach(async n => {\n    await wait(n * 20);\n    console.log(n);\n  });\n  console.log('done');\n}\nrun();",
+    choices: ['1 2 done', 'done 1 2', '1 done 2', 'done 2 1'], answer: 1,
+    why: 'forEach starts both functions and does not wait for them. So "done" comes first. Use for...of with await, or await Promise.all(list.map(...)).',
+    pic: { kind: 'time', end: 10, rows: [
+      { name: 'forEach', bars: [[0, 1, 'starts both', 'now']] },
+      { name: 'item 1', bars: [[1, 4, 'waits', 'wait'], [4, 5, '1', 'good']] },
+      { name: 'item 2', bars: [[1, 8, 'waits', 'wait'], [8, 9, '2', 'good']] },
+    ], marks: [[1, "prints 'done'", 'bad']], steps: [
+      { at: 0.5, say: 'forEach starts the two functions.' },
+      { at: 1, say: 'It does not wait. "done" is printed now.' },
+      { at: 5, say: 'Later 1 comes.' },
+      { at: 10, say: 'Then 2. forEach never waits for await.' },
+    ] },
+  },
+  // ---------- Level 3: hard ----------
+  {
+    id: 'print-parseint', level: 3, topic: 'javascript',
+    code: "console.log(['1', '2', '3'].map(parseInt).join(' '));\nconsole.log(['1', '2', '3'].map(Number).join(' '));",
+    choices: ['1 2 3 1 2 3', '1 NaN NaN 1 2 3', 'NaN NaN NaN 1 2 3', '1 2 NaN 1 2 3'], answer: 1,
+    why: 'map gives the function the item and also its position. parseInt takes the second value as the number system. System 1 does not exist, and in system 2 there is no digit 3.',
+    pic: { kind: 'lanes', lanes: ['map calls', 'Meaning', 'Result'], steps: [
+      { line: 1, put: [["parseInt('1', 0)"], ['0: normal, by 10'], ['+1']], say: 'The position 0 means: use the normal system.' },
+      { line: 1, put: [["parseInt('1', 0)", "parseInt('2', 1)"], ['0: normal, by 10', 'system 1: not real'], ['+1', '!NaN']], say: 'A number system with 1 does not exist.' },
+      { line: 1, put: [["parseInt('1', 0)", "parseInt('2', 1)", "parseInt('3', 2)"], ['0: normal, by 10', 'system 1: not real', 'system 2: only 0, 1'], ['+1', '!NaN', '!NaN again']], say: 'In the system with 2 there is no digit 3.' },
+      { line: 2, put: [["parseInt('1', 0)", "parseInt('2', 1)", "parseInt('3', 2)", 'Number(item)'], ['0: normal, by 10', 'system 1: not real', 'system 2: only 0, 1', 'uses one value'], ['+1', '!NaN', '!NaN again', '+1 2 3']], say: 'map sends the position too. Number ignores it.' },
+    ] },
+  },
+  {
+    id: 'print-object-key', level: 3, topic: 'javascript',
+    code: "const a = { id: 1 };\nconst b = { id: 2 };\nconst data = {};\ndata[a] = 'first';\ndata[b] = 'second';\nconsole.log(data[a]);\nconsole.log(Object.keys(data).length);",
+    choices: ['first 2', 'second 1', 'first 1', 'undefined 0'], answer: 1,
+    why: 'Keys of an object are text or symbols. Both objects become the same text, "[object Object]", so the second value replaces the first. A Map can use real objects as keys.',
+    pic: { kind: 'lanes', lanes: ['Key you write', 'Key that is used', 'Value'], steps: [
+      { line: 4, put: [['a'], ['[object Object]'], ['first']], say: 'The object a becomes a text.' },
+      { line: 5, put: [['a', 'b'], ['[object Object]'], ['second']], say: 'b becomes the same text. The value is replaced.' },
+      { line: 6, put: [['!a', '!b'], ['![object Object]'], ['!second']], say: 'One key, one value: second. A Map would keep both.' },
+    ] },
+  },
+  {
+    id: 'print-key-order', level: 3, topic: 'javascript',
+    code: "const data = { b: 1, 2: 1, a: 1, 1: 1 };\nconsole.log(Object.keys(data).join(' '));",
+    choices: ['b 2 a 1', '1 2 a b', '1 2 b a', 'b a 1 2'], answer: 2,
+    why: 'Keys that look like whole numbers come first, from small to big. After them come the other text keys, in the order in which you added them.',
+    pic: { kind: 'lanes', lanes: ['You write', 'Whole numbers', 'Other keys'], steps: [
+      { line: 1, put: [['b', '2', 'a', '1'], [], []], say: 'The order in the code: b 2 a 1.' },
+      { line: 1, put: [['b', 'a'], ['+1', '+2'], []], say: 'Number keys go first, from small to big.' },
+      { line: 2, put: [[], ['+1', '+2'], ['+b', '+a']], say: 'Then the others, in your order: 1 2 b a.' },
+    ] },
+  },
+  {
+    id: 'print-nested-tasks', level: 3, topic: 'javascript',
+    code: "setTimeout(() => {\n  console.log('T1');\n  Promise.resolve().then(() => console.log('P2'));\n});\nsetTimeout(() => console.log('T2'));\nPromise.resolve().then(() => console.log('P1'));",
+    choices: ['T1 P2 T2 P1', 'P1 T1 T2 P2', 'P1 P2 T1 T2', 'P1 T1 P2 T2'], answer: 3,
+    why: 'After every single task, all microtasks run. So P2, which T1 creates, runs before the next task T2.',
+    pic: { kind: 'lanes', lanes: ['Microtasks', 'Tasks', 'Prints'], steps: [
+      { line: 6, put: [['P1'], ['T1', 'T2'], []], say: 'After the script: one microtask and two tasks.' },
+      { line: 6, put: [[], ['T1', 'T2'], ['prints P1']], say: 'Microtasks first.' },
+      { line: [2, 3], put: [['P2'], ['T2'], ['prints P1', 'prints T1']], say: 'One task runs. It creates a new microtask.' },
+      { line: 3, put: [[], ['T2'], ['prints P1', 'prints T1', '+prints P2']], say: 'Before the next task, all microtasks must be done.' },
+      { line: 5, put: [[], [], ['prints P1', 'prints T1', '+prints P2', 'prints T2']], say: 'One task, all microtasks, next task.' },
+    ] },
+  },
+  {
+    id: 'print-async-mix', level: 3, topic: 'javascript',
+    code: 'async function one() {\n  console.log(1);\n  await two();\n  console.log(2);\n}\nasync function two() { console.log(3); }\nsetTimeout(() => console.log(4));\none();\nnew Promise(done => { console.log(5); done(); })\n  .then(() => console.log(6));\nconsole.log(7);',
+    choices: ['1 3 2 5 6 7 4', '1 3 5 7 2 6 4', '1 5 7 3 2 6 4', '1 3 5 7 4 2 6'], answer: 1,
+    why: 'Code in an async function runs at once until await. Code inside new Promise also runs at once. Then the microtasks run in their order: 2, then 6. The timer is last.',
+    pic: { kind: 'lanes', lanes: ['Microtasks', 'Tasks', 'Prints'], steps: [
+      { line: 7, put: [[], ['timer 4'], []], say: 'The timer waits as a task.' },
+      { line: [2, 3, 6], put: [['rest of one: 2'], ['timer 4'], ['1 3']], say: 'one and two run at once. Then one pauses at await.' },
+      { line: [9, 10], put: [['rest of one: 2', 'then: 6'], ['timer 4'], ['1 3', '5']], say: 'The function in new Promise runs at once: 5.' },
+      { line: 11, put: [['rest of one: 2', 'then: 6'], ['timer 4'], ['1 3', '5', '7']], say: 'The script ends with 7.' },
+      { line: [4, 10], put: [[], ['timer 4'], ['1 3', '5', '7', '+2 6  microtasks']], say: 'Microtasks, in the order in which they came.' },
+      { line: 7, put: [[], [], ['1 3', '5', '7', '+2 6  microtasks', '4  task']], say: 'Script, microtasks, task: 1 3 5 7 2 6 4.' },
+    ] },
+  },
+];
+
+for (const x of items) if (x.pic && x.pic.kind === 'lanes') x.pic.code = x.code;
+module.exports = items;
