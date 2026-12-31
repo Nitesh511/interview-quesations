@@ -11,6 +11,10 @@ Double-click `index.html`. The site opens in your browser.
 | Page | What you do there |
 | --- | --- |
 | A topic, for example `react.html` | Read one question at a time: picture, spoken answer, code, common trap |
+| `learn.html` | Learn Python, SQL, FastAPI, machine learning, RAG, AI engineering and AWS from zero, one small lesson at a time |
+| `plan.html` | From zero to interview-ready in 8 weeks: lessons, one project and practice for each week. The weeks are in `source/plan.js` |
+| `quiz.html` | A quiz from the questions of the lessons, with marks and the lesson for each mistake |
+| `cards.html` | Flash card quiz. A card that you know comes back after 1, 3, 7 and 21 days |
 | `practice.html` | Mock interview. Write your answer, then compare it with the picture |
 | `code.html` | Guess what code prints. Write JavaScript and SQL, and run it in the page. Build with React. Write Python and data code |
 | `asked.html` | Questions that people reported from real interviews, each with its source |
@@ -44,6 +48,7 @@ assets/sql.js               runs your SQL on code.html
 assets/sqlite/              SQLite itself, with its licence. It loads only when you open an SQL exercise
 assets/data.js              all questions for practice.html and pictures.html. Also made by source/build.js
 source/questions/           the questions, one file for each topic
+source/lessons/             the lessons and their flash cards. courses.js has their order
 source/print.js, print-python.js, print-data.js      "What does it print?"
 source/print-sql.js                                  "What does the query return?"
 source/tasks-js.js, tasks-react.js, tasks-python.js  "Write the code"
@@ -89,6 +94,10 @@ About the pictures:
 - In `tree` and `nest`, a `tag` stays until a later step changes it. An empty text takes it away.
 - In `lanes`, a text that is in two steps moves from its old place to the new one. So write it in the same way in both steps.
 
+## Add a lesson
+
+Open the file of the course in `source/lessons/`, copy a lesson, and give it an `id` from `courses.js`. Section 7b of `AGENTS.md` explains every line. Then check and build as above. `check.js` runs the code of the lesson and compares what it prints.
+
 To add a new topic, make a new file in `source/questions/` and add one line to the list `ALL` in `source/build.js`.
 
 If a file is missing or has no items, the build leaves it out and says so. If a file is broken, the build stops and changes no page.
@@ -96,13 +105,13 @@ If a file is missing or has no items, the build leaves it out and says so. If a 
 ## Test it
 
 ```
-node source/test.js                  everything, in about one minute
+node source/test.js                  everything, three browsers at the same time
 node source/test.js player code      only these parts
 ```
 
 The test needs Chrome, Chromium, Brave or Edge. It uses its own empty profile, not yours. If it does not find the browser: `BROWSER=/path/to/browser node source/test.js`
 
-The parts are `pages`, `text`, `learn`, `player`, `practice`, `code`, `python`, `sql`, `data`, `words`, `lists`, `fit-small`, `fit-middle` and `fit-big`.
+The parts are `pages`, `text`, `learn`, `lessons`, `cards`, `quiz`, `player`, `practice`, `code`, `python`, `sql`, `data`, `words`, `lists`, `fit-small`, `fit-middle` and `fit-big`.
 
 The part `data` runs the exercises with numpy, pandas and scikit-learn. Tell it which Python has them. Without this setting it does nothing and says so:
 

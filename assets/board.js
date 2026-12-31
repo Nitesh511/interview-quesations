@@ -83,6 +83,25 @@
     };
   };
 
+  // choose: a flow chart with yes and no. Every question has one way out to a result, and one way down to the next question.
+  // way: the answers from the top, for example ['no', 'yes']. 'all' shows the whole chart.
+  KIND.choose = (stage, pic) => {
+    const node = (cls, [title, small]) => h('div.' + cls, null, h('b', null, ...rich(title)), small && h('small', null, ...rich(small))), other = x => /^yes$/i.test(x) ? 'no' : 'yes', cap = x => x[0].toUpperCase() + x.slice(1);
+    const rows = pic.asks.map(([ask, out, title, small]) => ({ out, ask: node('choose-ask', [ask]), side: h('span.choose-side', null, h('span', null, cap(out))), end: node('choose-end', [title, small]), down: h('span.choose-down', null, h('span', null, cap(other(out)))) }));
+    const last = node('choose-end', pic.last), ends = [...rows.map(r => r.end), last]; stage.append(h('ol.choose', null, rows.map(r => h('li.choose-row', null, r.ask, r.side, r.end, r.down)), h('li.choose-row.choose-last', null, last)));
+    return {
+      tone: i => pic.steps[i].tone || 'now',
+      show(i) {
+        const seen = new Map(), lines = new Set(), walk = (way, tone, now) => { let r = 0; const mark = (e, t) => { if (seen.get(e) !== 'good' || t !== 'done') seen.set(e, t); };
+          for (const answer of way) { const row = rows[r]; mark(row.ask, 'done'); if (answer === row.out) { lines.add(row.side); mark(row.end, now ? tone || 'good' : 'done'); return; } lines.add(row.down); r++; }
+          mark(r < rows.length ? rows[r].ask : last, now ? tone || 'now' : 'done'); };
+        const s = pic.steps[i]; if (s.way === 'all') { for (const r of rows) { seen.set(r.ask, 'done'); lines.add(r.side).add(r.down); } for (const e of ends) seen.set(e, 'good'); }
+        else walk(s.way, s.tone, true); // one way at a time: the other ways are grey again
+        for (const e of [...rows.map(r => r.ask), ...ends]) { setTone(e, seen.get(e)); if (s.way !== 'all' && ['now', 'good', 'bad'].includes(seen.get(e))) e.setAttribute('aria-current', 'step'); else e.removeAttribute('aria-current'); } for (const r of rows) for (const e of [r.side, r.down]) flag(e, 'data-on', lines.has(e));
+      },
+    };
+  };
+
   const isCode = s => /[(){}<>:=_\-@[\]]|\.\w|[a-z][A-Z]|^[a-z]/.test(s); // names from code get the code letters
   KIND.compare = (stage, pic) => {
     const cell = v => /^(yes|no)$/i.test(v) ? h('td.' + v.toLowerCase(), { role: 'cell' }, v[0].toUpperCase() + v.slice(1).toLowerCase()) : h('td', { role: 'cell' }, ...rich(v));

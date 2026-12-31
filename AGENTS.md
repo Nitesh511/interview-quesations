@@ -7,7 +7,7 @@ Read this whole file before you start. Then read your own role file in `.claude/
 A website for practising developer interviews, from basic to hard. Two parts:
 
 - **Front end:** HTML, CSS, JavaScript, TypeScript, React, Next.js
-- **Back end:** Python, FastAPI
+- **Back end:** Python, FastAPI, AWS and cloud (AWS, Docker, CI/CD)
 - **Data and AI:** Databases (SQL, SQLite, MySQL, PostgreSQL, NoSQL), Data Science, Machine Learning, AI (language models, agents, voice assistants)
 - **Every interview:** General (object-oriented programming, SQL, HTTP and REST, login, Git, system design, talking about your own project)
 
@@ -26,6 +26,9 @@ What the user asked for, in their words:
 9. "Add a data science and machine learning course, where I can practise machine learning questions and answers." "Add AI and machine learning questions." Voice assistants that run on one's own computer belong in the AI topic, as general questions. Do not write about the user's own project.
     "Also databases: SQL, SQLite, NoSQL, MySQL, and their difference. Explain visually or with animation. Interview-ready questions, from easy, and asked questions. First do research."
 10. Marks in the mock test, and the right answer shown after it.
+11. "Add a learn section: Python, FastAPI, machine learning, RAG. From the beginning I want to clear all my concepts." With diagrams, flow charts, animation and short memory lines that are easy to understand.
+12. "Also add a flash card quiz, so it is easy to remember." The plan for 11 and 12 is in `LEARN-PLAN.md`.
+13. "Add in Learn: AI engineer, from zero to interview-ready, all from basic to hero. Also add quizzes. Make me ready for a job within 2 months. I also want to learn the AWS cloud." So there are three more courses (SQL, AI Engineer, AWS Cloud), a topic with AWS questions, a quiz page and a plan for 8 weeks.
 
 **The one rule that decides everything: the picture is the answer.** A person who looks only at the picture for ten seconds must get the right answer. Text supports the picture.
 
@@ -48,7 +51,7 @@ What the user asked for, in their words:
 
 | Role | Owns |
 |---|---|
-| Project manager (the main session) | `AGENTS.md`, `source/check.js`, joining the parts, last decision |
+| Project manager (the main session) | `AGENTS.md`, `source/check.js`, `source/lessons/courses.js`, `source/plan.js`, joining the parts, last decision |
 | UI/UX designer | `DESIGN.md`, `assets/style.css`, `assets/fonts/`, `assets/icon.svg`, `source/prototype.html` |
 | Front-end developer | `assets/board.js`, `assets/app.js`, `source/build.js`, `README.md`, all generated `*.html` and `assets/data.js` |
 | Writer: HTML and CSS | `source/questions/html.js`, `source/questions/css.js` |
@@ -60,6 +63,8 @@ What the user asked for, in their words:
 | Writer: Data Science | `source/questions/datascience.js`, `source/print-data.js` |
 | Writer: Machine Learning | `source/questions/machinelearning.js`, `source/tasks-data.js` |
 | Writer: AI | `source/questions/ai.js` |
+| Writer: AWS and cloud | `source/questions/aws.js` |
+| Writer: Lessons | `source/lessons/*.js` |
 | Researcher | `RESEARCH.md`, `source/asked.js`, `source/questions/general.js` |
 | Tester | nothing; reports problems |
 
@@ -68,7 +73,12 @@ What the user asked for, in their words:
 | Page | What it is for |
 |---|---|
 | `index.html` | A real answer playing on the board at once, then the topics with your progress, then ways to practise |
-| `html.html`, `css.html`, `javascript.html`, `typescript.html`, `react.html`, `nextjs.html`, `python.html`, `fastapi.html`, `databases.html`, `datascience.html`, `machinelearning.html`, `ai.html`, `general.html` | One question at a time: question, picture, what to say, code, common trap. A list of all questions with search and level filter. Next and Previous |
+| `html.html`, `css.html`, `javascript.html`, `typescript.html`, `react.html`, `nextjs.html`, `python.html`, `fastapi.html`, `databases.html`, `datascience.html`, `machinelearning.html`, `ai.html`, `aws.html`, `general.html` | One question at a time: question, picture, what to say, code, common trap. A list of all questions with search and level filter. Next and Previous |
+| `learn.html` | The way through the seven courses: Python, SQL, FastAPI, Machine Learning, RAG, AI Engineer, AWS Cloud. "Go on" with the next lesson, and the flash cards for today |
+| `learn-python.html`, `learn-sql.html`, `learn-fastapi.html`, `learn-machinelearning.html`, `learn-rag.html`, `learn-aiengineer.html`, `learn-aws.html` | One lesson at a time: picture, simple words, the line to remember, code, two quick questions, links to interview questions. A page is made when its course has a lesson |
+| `plan.html` | From zero to interview-ready in 8 weeks: the lessons, the project and the practice of each week, with your progress |
+| `quiz.html` | A quiz from the quick questions of the lessons. Choose a course and 10 or 20 questions. Marks at the end, and the lesson of each mistake |
+| `cards.html` | Flash card quiz. 10 cards in a round. A card you know comes back after 1, 3, 7 and 21 days |
 | `practice.html` | Mock interview. Choose topics, level and number. Read the question, **write your own answer**, press Check. The picture plays, your points are ticked and give marks. At the end: a marked paper with the total, your answers, the right answers and the points you missed |
 | `code.html` | "What does it print?" (choose, then see why) and "Write the code" (type the code, press Run tests) |
 | `asked.html` | Questions that people reported from real interviews, in Nepal and in other countries, each with its source and a link to our answer |
@@ -115,6 +125,12 @@ Choose the kind that shows the idea best. Do not use `flow` or `compare` for eve
 { kind: 'flow', boxes: [['Click', 'You press a button'], ['State changes'], ['Render'], ['Commit', 'DOM changes']],
   loop: true,                       // optional: an arrow back to the first box
   steps: [{ at: 0, say: 'You click.' }, { at: 1, say: 'State gets a new value.' }, { at: 3, tone: 'good', say: 'Only the changed part is updated.' }] }
+```
+
+**choose**: a flow chart with yes and no. For "which one do I use?" and "why is this wrong?". 1 to 4 questions. Each question has one way out to a result, and the other answer goes down to the next question. `last` is the result under the last question. `way` is the list of answers from the top. The last step must be `way: 'all'`.
+```js
+{ kind: 'choose', asks: [['Can you `await` it?', 'yes', '`async def`', 'small text'], ['Does it make you wait?', 'yes', '`def`']], last: ['`async def`', 'small text'],
+  steps: [{ way: [], say: '…' }, { way: ['yes'], tone: 'good', say: '…' }, { way: ['no', 'yes'], tone: 'good', say: '…' }, { way: 'all', tone: 'good', say: '…' }] }
 ```
 
 **compare**: a table with ticks and crosses. 2 to 4 heads, 2 to 6 rows. Use `yes`, `no` or at most four words in a cell. Rows appear one by one.
@@ -193,6 +209,35 @@ Each test is the inside of an `async` function. It calls `check(true or false)`.
 ```
 A result is written as text: values of a row joined by `, `, rows by ` / `, NULL as `NULL`, nothing found as `no rows`. `ordered: true` when the order of the rows matters. `look` (optional) is a SELECT that runs after an INSERT, UPDATE or DELETE to show what changed. Small tables: at most 6 rows and 5 columns each, at most 3 tables.
 
+## 7b. Lessons and flash cards
+
+`source/lessons/courses.js` has the names and the order of all lessons. A lesson without text is grey on `learn.html`. The text is in `source/lessons/python.js`, `sql.js`, `fastapi.js`, `machinelearning.js`, `rag.js`, `aiengineer.js` and `aws.js`:
+```js
+{
+  id: 'learn-py-names',               // the same id as in courses.js
+  say: '…',                           // at most 80 words. One idea. Explain each new word
+  pic: { … },                         // section 6
+  code: '…', lang: 'python',          // at most 14 lines. Also: sql, bash, json, js, jsx, tsx
+  setup: 'CREATE TABLE …',            // only with lang sql: makes the tables. The person does not see it, so show the table in the picture
+  prints: '…',                        // exactly what the code prints. check.js runs it
+  result: ['heading', 'text', 'note'],// instead of prints, when check.js cannot run the code. Only what you really measured
+  after: '…',                         // optional: one line under the output
+  remember: 'A name is a label, not a box.',   // at most 12 words
+  letters: 'Load, Chunk, …',          // optional: what the first letters of `remember` stand for
+  check: [{ q, choices, answer, why }, { … }],  // 2 questions. The right answers are in different places
+  ask: ['py-mutable', …],             // 1 to 4 ids of our interview questions
+  cards: [{ front, back }, { front, back }, { front, back, hide: ['Embed', 'small text'], step: 3 }],   // 3 cards
+  src: 'https://…',                   // the official page
+}
+```
+`hide` makes a card with a picture: the first text becomes `?`, the others disappear. Each text must be in the picture exactly once. `step` is the step to show; without it the last one.
+
+`prints` works for Python and for SQL. SQL runs on SQLite: each row is one line, its values joined by `, `. Python code may import numpy, pandas, sklearn, fastapi, pydantic, sqlalchemy, sqlmodel, httpx, jwt, pytest, boto3 and moto when you run the check with `DATA_PYTHON=/path/to/python`. An API can be tested with `TestClient` and `print`. For everything else use `result`, only with what you really ran or what the official page shows.
+
+The quiz page uses the same `check` questions without the picture next to them. So each question must make sense alone.
+
+A lesson teaches from zero: it must not use a word that no earlier lesson explained.
+
 ### Questions from real interviews
 
 `source/asked.js` is `module.exports = [ ... ]`. One item for each question that a person or a company reported:
@@ -224,11 +269,14 @@ The developer writes this structure. The designer styles it. Either may add clas
 - nest: `div.nest[data-tone] > span.nest-name + div.nest-in`
 - lanes: `div.lanes[data-cols] > div.lane > p.lane-name + ul > li.token[data-tone]`; `pre.lane-code > span.ln[data-on]`
 - time: `div.time > div.time-row > span.time-name + div.time-track > span.time-bar[data-tone]`, `span.time-mark[data-tone]`, `span.time-head`
+- choose: `ol.choose > li.choose-row > div.choose-ask[data-tone] + span.choose-side[data-on] + div.choose-end[data-tone] + span.choose-down[data-on]`
 - live: `div.live-names > button[aria-pressed]`, `div.live-host` (shadow root; the designer writes its base style in `assets/style.css` as the custom property values `--live-*`, the developer uses them)
 - widget: `div.widget > div.widget-stage + div.widget-controls`
 - Page: `header.top > a.brand + nav.top-nav + button.theme`, `main`, `footer.foot`
 - Home: `section.hero`, `ul.topics > li > a.topic` with `--done: 0 to 1`
 - Topic page: `div.learn > nav.q-list + div.q-view > article.q`; in it `h2.q-title`, `span.q-level[data-level]`, the board, `p.q-say`, `pre.code`, `p.q-trap`, `ul.q-points`, `div.q-actions`; links in the list are `a.q-link[data-mark="known | again"]`
+- Learn: `div.today`, `section.course > div.course-head + ol.course-way > li[data-mark]`; lesson: `article.q.lesson > div.lesson-body` with `section.remember` and `div.quick[data-answer]`
+- Flash cards: `form.setup`, `div.round > div.card[data-turned] > div.card-in > div.card-front + div.card-back`, `div.card-bar`
 - Practice: `form.setup`, `section.ask` with `textarea.answer`, `section.check` with `ul.q-points > li[data-hit]`, `section.result`
 - Asked: `section.asked > table`, a filter for Nepal and other countries, and for topic
 - Code: `article.print` with `button.choice[data-right | data-wrong]`, `article.task` with `textarea.editor`, `button.run`, `ol.tests > li[data-pass | data-fail]`

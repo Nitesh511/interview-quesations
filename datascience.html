@@ -19,9 +19,10 @@
 <header class="top">
 <a class="brand" href="index.html">Interview Board</a>
 <nav class="top-nav" id="top-nav" aria-label="Main">
+<ul class="nav-learn"><li><a href="learn.html">Learn</a></li></ul>
 <div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: Data Science</button><noscript><a href="index.html#topics">Topics</a></noscript>
-<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html" aria-current="page">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
-<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li><li><a href="aws.html">AWS and cloud</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html" aria-current="page">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="cards.html">Flash cards</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
 </nav>
 <button class="theme" type="button" aria-label="Change to dark"></button>
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
@@ -275,7 +276,7 @@ sample[<span class="s">&quot;area&quot;</span>].value_counts().to_dict()
 </article>
 <article class="q" id="ds-missing">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you handle missing values?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/missing_data.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/missing_data.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-machinelearning.html#learn-ml-prepare">Learn it from zero</a></p>
 <figure class="board" data-pic="ds-missing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Find: Count the gaps first. Then ask why.</li><li>Drop: Drop the row. You also lose the name.</li><li>Fill: Fill with the median of the others: 31.</li><li>Mark: Three ways. Fill and mark keeps the most information.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">First I count them and ask why they are missing. If only a few rows have a gap, I can drop them. If not, I fill the gap: the median for numbers, the most common value for groups. When the gap itself means something, I add a column that marks it.</p></section>
@@ -355,7 +356,7 @@ fig.savefig(<span class="s">&quot;sales.png&quot;</span>, dpi=150)</code></pre><
 </article>
 <article class="q" id="ds-numpy-list">
 <h2 class="q-title" tabindex="-1" style="outline:0">Why is a NumPy array faster than a Python list?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 17 of 58</span><a class="src" href="https://numpy.org/doc/stable/user/whatisnumpy.html" rel="noopener noreferrer" target="_blank">numpy.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 17 of 58</span><a class="src" href="https://numpy.org/doc/stable/user/whatisnumpy.html" rel="noopener noreferrer" target="_blank">numpy.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-machinelearning.html#learn-ml-numpy-pandas">Learn it from zero</a></p>
 <figure class="board" data-pic="ds-numpy-list"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>List: Python follows every arrow and checks every type.</li><li>Array: All values are the same type, side by side.</li><li>One loop: One block and one type, so one fast loop in C.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">An array holds values of one type in one block of memory, side by side. So a calculation on the whole array runs in one compiled C loop. A list holds only addresses of separate Python objects, and Python must open and check each one.</p></section>
@@ -372,7 +373,7 @@ a.dtype                  <span class="c"># dtype(&#39;int64&#39;)</span></code><
 </article>
 <article class="q" id="ds-series-dataframe">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between a Series and a DataFrame?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 18 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/dsintro.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 18 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/dsintro.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-machinelearning.html#learn-ml-numpy-pandas">Learn it from zero</a></p>
 <figure class="board" data-pic="ds-series-dataframe"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>DataFrame: A table with rows and columns.</li><li>Index: The index gives each row a name.</li><li>Series: One column and the index: that is a Series.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A Series is one column of values with an index, which is a label for each row. A DataFrame is a table: many Series that share the same index. Each column can have its own type. When I take one column from a DataFrame, I get a Series.</p></section>
@@ -390,7 +391,7 @@ df[<span class="s">&quot;price&quot;</span>][<span class="s">&quot;b&quot;</span
 </article>
 <article class="q" id="ds-loc-iloc">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between loc and iloc?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 19 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/indexing.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 19 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/indexing.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-machinelearning.html#learn-ml-numpy-pandas">Learn it from zero</a></p>
 <figure class="board" data-pic="ds-loc-iloc"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Label, position: Each row has a label and a position.</li><li>loc slice: loc takes a and b. The end label is included.</li><li>iloc slice: loc: labels, end included. iloc: positions, end not included.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">loc uses the labels: the names of the rows and columns. iloc uses the position, counted from 0. The end is also different: a slice with loc includes the last label, and a slice with iloc does not include the last position.</p></section>
@@ -456,7 +457,7 @@ plt.savefig(<span class="s">&quot;sales.png&quot;</span>, bbox_inches=<span clas
 <article class="q" id="ds-power-bi">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is Power BI? When do you use Power BI, Excel or Python?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 22 of 58</span><a class="src" href="https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview" rel="noopener noreferrer" target="_blank">learn.microsoft.com<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="ds-power-bi"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Power BI: Build the report in Desktop. Share it in the service.</li><li>Excel: Excel: a small table, a quick answer.</li><li>Power BI: when: Power BI: many people open the same report and filter it.</li><li>Python: Quick look: Excel. Shared report: Power BI. Hard work: Python.</li></ol></figure>
+<figure class="board" data-pic="ds-power-bi"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Power BI: Build the report in Desktop. Share it in the service.</li><li>Excel: a small table, a quick answer.</li><li>Power BI: when: Power BI: many people open the same report and filter it.</li><li>Python: Quick look: Excel. Shared report: Power BI. Hard work: Python.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Power BI is a Microsoft tool for reports. In Power BI Desktop I connect to data, clean it, join tables and build charts. In the Power BI service I share the report. I use Excel for a quick look at a small table, Power BI for a report that many people use, and Python for hard cleaning and models.</p></section>
 <section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">The next question is about two words. Power Query gets and cleans the data. DAX is the formula language for calculations, such as total sales of this year.</p></section>
@@ -702,7 +703,7 @@ Z.mean(axis=0).round(2), Z.std(axis=0)       <span class="c"># 0 and 1</span></c
 </article>
 <article class="q" id="ds-encoding">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you turn text categories into numbers?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 58</span><a class="src" href="https://scikit-learn.org/stable/modules/preprocessing.html" rel="noopener noreferrer" target="_blank">scikit-learn.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 58</span><a class="src" href="https://scikit-learn.org/stable/modules/preprocessing.html" rel="noopener noreferrer" target="_blank">scikit-learn.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-machinelearning.html#learn-ml-prepare">Learn it from zero</a></p>
 <figure class="board" data-pic="ds-encoding"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Text: Most models cannot read text. They need numbers.</li><li>One-hot: One column for each city. Exactly one of them is 1.</li><li>Ordinal: No order: one-hot. A real order: 0, 1, 2.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">If the groups have no order, such as cities, I use one-hot encoding: one new column for each city, with 0 or 1. If they have an order, such as small, medium, large, I use ordinal encoding: 0, 1, 2. With hundreds of cities, I first join the rare ones into &quot;other&quot;.</p></section>
@@ -761,7 +762,7 @@ X - X.mean(axis=0)      <span class="c"># (2, 2) - (2,): each column minus its m
 </article>
 <article class="q" id="ds-vectorised">
 <h2 class="q-title" tabindex="-1" style="outline:0">Why should you avoid loops and apply in pandas?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/enhancingperf.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/enhancingperf.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-machinelearning.html#learn-ml-numpy-pandas">Learn it from zero</a></p>
 <figure class="board" data-pic="ds-vectorised"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Loop: Python makes a new Series for every row. Very slow.</li><li>apply: apply is shorter to write, but it is still a loop.</li><li>Whole columns: Work on whole columns. The green bar is nearly nothing.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A loop with iterrows, or apply on each row, calls slow Python code for every row. A vectorised line, such as price times quantity, works on whole columns in compiled code. It is often hundreds of times faster and shorter. I use apply only when no built-in way exists.</p></section>
@@ -781,7 +782,7 @@ df[<span class="s">&quot;kind&quot;</span>].str.upper().iloc[0] <span class="c">
 <article class="q" id="ds-merge">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do merge, join and concat work in pandas, and what can go wrong?</h2>
 <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 40 of 58</span><a class="src" href="https://pandas.pydata.org/docs/user_guide/merging.html" rel="noopener noreferrer" target="_blank">pandas.pydata.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="ds-merge"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two tables: Id 1 has no order. Order 4 has no person.</li><li>inner: inner: only ids that are in both tables.</li><li>left: left: all people. No order becomes NaN.</li><li>outer: inner: both. left: all of the left. outer: everything.</li></ol></figure>
+<figure class="board" data-pic="ds-merge"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two tables: Id 1 has no order. Order 4 has no person.</li><li>inner: only ids that are in both tables.</li><li>left: all people. No order becomes NaN.</li><li>outer: inner: both. left: all of the left. outer: everything.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">merge joins two tables on a key, like a SQL join. Inner keeps keys that are in both, left keeps all rows of the left table, and outer keeps everything. The common problem is a key that comes more than once: then rows multiply. To put tables under each other, I use concat.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">import</b> pandas <b class="k">as</b> pd
@@ -1011,7 +1012,7 @@ round(people_needed(0.10, 0.11))     <span class="c"># 14748</span></code></pre>
 </article>
 <article class="q" id="ds-leakage-prep">
 <h2 class="q-title" tabindex="-1" style="outline:0">How can cleaning the data cause data leakage?</h2>
-<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 53 of 58</span><a class="src" href="https://scikit-learn.org/stable/common_pitfalls.html" rel="noopener noreferrer" target="_blank">scikit-learn.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 53 of 58</span><a class="src" href="https://scikit-learn.org/stable/common_pitfalls.html" rel="noopener noreferrer" target="_blank">scikit-learn.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-machinelearning.html#learn-ml-leakage">Learn it from zero</a></p>
 <figure class="board" data-pic="ds-leakage-prep"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Wrong: The mean of all five rows has seen the test value.</li><li>Right: Split first. The mean comes from the training part only.</li><li>Rule: Split first. Learn from training only, then use it on both.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Leakage means that the training data knows something about the test data. It happens when I calculate a mean or a scale from all rows, and split later. So I split first, learn the numbers from the training part only, and use them on both parts. A pipeline does this for me.</p></section>

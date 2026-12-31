@@ -19,9 +19,10 @@
 <header class="top">
 <a class="brand" href="index.html">Interview Board</a>
 <nav class="top-nav" id="top-nav" aria-label="Main">
+<ul class="nav-learn"><li><a href="learn.html">Learn</a></li></ul>
 <div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: Python</button><noscript><a href="index.html#topics">Topics</a></noscript>
-<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html" aria-current="page">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
-<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html" aria-current="page">Python</a></li><li><a href="fastapi.html">FastAPI</a></li><li><a href="aws.html">AWS and cloud</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="cards.html">Flash cards</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
 </nav>
 <button class="theme" type="button" aria-label="Change to dark"></button>
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
@@ -95,7 +96,7 @@
 <div class="q-view">
 <article class="q" id="py-how-it-runs">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does Python run your code? Is it compiled or interpreted?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-bytecode" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-bytecode" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-how-it-runs">Learn it from zero</a></p>
 <figure class="board" data-pic="py-how-it-runs"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You write normal text in a .py file.</li><li>Python compiles it to bytecode. This happens by itself.</li><li>The interpreter runs the bytecode.</li><li>So: first compiled to bytecode, then interpreted.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both. Python first compiles the file to bytecode, which is a list of small instructions. Then the interpreter runs the bytecode one instruction at a time. For imported files, Python saves the bytecode in the __pycache__ folder, so the next start is faster.</p></section>
@@ -112,7 +113,7 @@ dis.dis(add)   <span class="c"># shows the bytecode of the function</span></code
 </article>
 <article class="q" id="py-types">
 <h2 class="q-title" tabindex="-1" style="outline:0">Which built-in types do you know, and which of them can change?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#objects-values-and-types" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#objects-values-and-types" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-text">Learn it from zero</a></p>
 <figure class="board" data-pic="py-types"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Every value in Python has a type.</li><li>Numbers, text and tuples are immutable: they cannot change.</li><li>Lists and dicts are mutable. Sets too.</li><li>Green can change in place. Red cannot.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Numbers, strings, tuples, booleans and None are immutable: they cannot change after they are made. Lists, dicts and sets are mutable: you can add, remove and replace things inside the same object.</p></section>
@@ -132,7 +133,7 @@ word = <span class="s">&quot;cat&quot;</span>
 </article>
 <article class="q" id="py-mutable">
 <h2 class="q-title" tabindex="-1" style="outline:0">What happens in memory when you change a string, and when you change a list?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-did-changing-list-y-also-change-list-x" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-did-changing-list-y-also-change-list-x" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-names">Learn it from zero</a></p>
 <figure class="board" data-pic="py-mutable"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A name points to an object. It is not a box.</li><li>Two names, one string.</li><li>A string cannot change, so Python makes a new one for b.</li><li>Now two names for one list.</li><li>Text: a new object. List: the same object, so x changes too.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A string is immutable, so Python makes a new string and the name points to the new one. A list is mutable, so the same list changes. Every other name that points to this list sees the change too.</p></section>
@@ -152,7 +153,7 @@ print(x, y)     <span class="c"># [1, 2] [1, 2]</span></code></pre></section>
 </article>
 <article class="q" id="py-is-vs-equals">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between &quot;is&quot; and &quot;==&quot;?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 57</span><a class="src" href="https://docs.python.org/3/reference/expressions.html#is-not" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 57</span><a class="src" href="https://docs.python.org/3/reference/expressions.html#is-not" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-names">Learn it from zero</a></p>
 <figure class="board" data-pic="py-is-vs-equals"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two lists with equal values, at two places in memory.</li><li>c is a second name for list 1.</li><li>== compares the values. They are equal.</li><li>&quot;is&quot; compares the place. List 1 is not list 2.</li><li>== means equal value. &quot;is&quot; means the same object.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">== asks: do the two objects have the same value? &quot;is&quot; asks: are they the very same object in memory? I use == for values, and &quot;is&quot; only for None, True and False or special single objects, for example &quot;if x is None&quot;.</p></section>
@@ -170,7 +171,7 @@ print(a <b class="k">is</b> c)     <span class="c"># True</span></code></pre></s
 </article>
 <article class="q" id="py-collections">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between a list, a tuple, a set and a dict?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-collections">Learn it from zero</a></p>
 <figure class="board" data-pic="py-collections"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The brackets show which one it is.</li><li>Only a set has no order.</li><li>Only a tuple cannot change.</li><li>A set removes copies. A dict has each key once.</li><li>Need fast search? Use a set or a dict.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A list keeps the order and can change. A tuple keeps the order and cannot change. A set has no order and keeps each value only once. A dict maps a key to a value and keeps the order in which you added the keys.</p></section>
@@ -188,7 +189,7 @@ print(prices[<span class="s">&quot;book&quot;</span>])             <span class="
 </article>
 <article class="q" id="py-methods">
 <h2 class="q-title" tabindex="-1" style="outline:0">Which list and dict methods do you use every day?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html#more-on-lists" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html#more-on-lists" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-collections">Learn it from zero</a></p>
 <figure class="board" data-pic="py-methods"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>append adds one item at the end.</li><li>extend adds each item of another list.</li><li>pop takes the last item out and gives it to you.</li><li>get reads a key. If it is missing, you get your default.</li><li>List: append, extend, pop. Dict: get is safe, d[&quot;y&quot;] is not.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">For a list: append adds one item, extend adds many, pop takes one out and gives it to me, and remove deletes a value. For a dict: get reads a key without an error, items gives keys and values for a loop, and update adds many keys. With d[key] a missing key is a KeyError.</p></section>
@@ -210,7 +211,7 @@ print(list(price.items()))    <span class="c"># [(&#39;book&#39;, 5), (&#39;bag&
 </article>
 <article class="q" id="py-slicing">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does slicing work? How do you reverse a string?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 57</span><a class="src" href="https://docs.python.org/3/builtins/stdtypes.html#common-sequence-operations" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 57</span><a class="src" href="https://docs.python.org/3/builtins/stdtypes.html#common-sequence-operations" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-slices">Learn it from zero</a></p>
 <figure class="board" data-pic="py-slicing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Counting starts at 0.</li><li>The stop place is not included.</li><li>A negative number counts from the end.</li><li>Start, stop (not included), step. Step -1 goes backwards.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A slice is s[start:stop:step]. It begins at start and ends before stop, so the stop position is not included. A negative number counts from the end. To reverse a string, use step minus one: s[::-1].</p></section>
@@ -228,7 +229,7 @@ print(nums[::2])   <span class="c"># [1, 3, 5]</span></code></pre></section>
 </article>
 <article class="q" id="py-args-kwargs">
 <h2 class="q-title" tabindex="-1" style="outline:0">What are *args and **kwargs?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-functions">Learn it from zero</a></p>
 <figure class="board" data-pic="py-args-kwargs"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You call the function with four arguments.</li><li>The first one goes to the normal parameter a.</li><li>More values without a name go into args.</li><li>Values with a name go into kwargs.</li><li>args is a tuple. kwargs is a dict.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">They let a function take any number of arguments. *args collects the extra arguments without a name into a tuple. **kwargs collects the extra arguments with a name into a dict. The names args and kwargs are only a habit; the stars do the work.</p></section>
@@ -247,7 +248,7 @@ order(*nums, **opts)      <span class="c"># 1 (2, 3) {&#39;tip&#39;: 5}</span></
 </article>
 <article class="q" id="py-comprehension">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a list comprehension?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-slices">Learn it from zero</a></p>
 <figure class="board" data-pic="py-comprehension"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The loop takes one number after the other.</li><li>1 is odd. It is left out.</li><li>2 is even. Its square goes into the new list.</li><li>3 is left out.</li><li>Loop, test, make. The result is [4, 16].</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is a short way to build a new list from another one, in a single line. It has three parts: what to make, the loop, and an optional condition. For example, the squares of the even numbers. There are also dict and set comprehensions.</p></section>
@@ -265,7 +266,7 @@ print({n % 2 <b class="k">for</b> n <b class="k">in</b> nums} == {0, 1})  <span 
 </article>
 <article class="q" id="py-lambda">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a lambda? What do map(), filter(), enumerate() and zip() do?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-loops">Learn it from zero</a></p>
 <figure class="board" data-pic="py-lambda"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A lambda is a small function in one line.</li><li>map: do the same with every item.</li><li>filter: keep only what passes the test.</li><li>enumerate: the position and the item.</li><li>map changes, filter keeps, enumerate counts, zip makes pairs.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A lambda is a small function without a name, with one expression. map() calls a function for every item, and filter() keeps the items that pass a test. enumerate() adds the position to each item. zip() puts the items of two lists together in pairs.</p></section>
@@ -286,7 +287,7 @@ print(list(map(str.upper, [<span class="s">&quot;a&quot;</span>, <span class="s"
 </article>
 <article class="q" id="py-exceptions">
 <h2 class="q-title" tabindex="-1" style="outline:0">When do try, except, else and finally run?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/errors.html#defining-clean-up-actions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/errors.html#defining-clean-up-actions" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-errors">Learn it from zero</a></p>
 <figure class="board" data-pic="py-exceptions"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Put as little code as possible in try.</li><li>except runs only for an error of its type.</li><li>else runs only when nothing went wrong.</li><li>finally runs every time.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">try runs first. If there is an error, Python jumps to the matching except. else runs only when there was no error. finally always runs, with or without an error, so I use it to clean up.</p></section>
@@ -309,7 +310,7 @@ print(read_age(<span class="s">&quot;abc&quot;</span>))   <span class="c"># done
 </article>
 <article class="q" id="py-file-count">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you read a file, count something with a dictionary and write the result?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-files">Learn it from zero</a></p>
 <figure class="board" data-pic="py-file-count"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Open the file. with closes it at the end.</li><li>Line 1: ram is new. get gives 0, plus 1 is 1.</li><li>Line 2: sita is new too.</li><li>Line 3: ram again. get gives 1, plus 1 is 2.</li><li>Read line by line, count in the dict, write the result.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I open the file using with, so it is always closed, and I give the encoding. I read line by line and count in a dictionary: the name is the key, the number is the value. Counter does this for me. Then I open the second file with mode &quot;w&quot; and write the lines. For small files pathlib is shorter.</p></section>
@@ -332,7 +333,7 @@ print(lines)                           <span class="c"># [&#39;ram 2&#39;, &#39;
 </article>
 <article class="q" id="py-main">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does if __name__ == &quot;__main__&quot; do?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 57</span><a class="src" href="https://docs.python.org/3/library/__main__.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 57</span><a class="src" href="https://docs.python.org/3/library/__main__.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-packages">Learn it from zero</a></p>
 <figure class="board" data-pic="py-main"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The value depends on how the file is started.</li><li>The file runs from top to bottom both times.</li><li>The block runs only when you start the file yourself.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python gives every file a variable called __name__. When you run the file directly, it is &quot;__main__&quot;. When another file imports it, it is the name of the module. So code under this line runs only when the file is started directly, not on import.</p></section>
@@ -349,7 +350,7 @@ print(lines)                           <span class="c"># [&#39;ram 2&#39;, &#39;
 </article>
 <article class="q" id="py-class-object">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a class, what is an object, and what is self?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 14 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#class-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 14 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#class-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-classes">Learn it from zero</a></p>
 <figure class="board" data-pic="py-class-object"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The class is the plan. There is no dog yet.</li><li>Dog(&quot;Rex&quot;) makes an object. __init__ stores the name.</li><li>Each object has its own values.</li><li>Methods and class values live once, in the class.</li><li>In rex.bark(), self is rex.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A class is a plan. An object, also called an instance, is one real thing made from this plan. __init__ runs when the object is made and stores its values. self is the object on which the method was called.</p></section>
@@ -371,7 +372,7 @@ print(rex.bark(), rex.legs)   <span class="c"># Rex: woof 4</span></code></pre><
 </article>
 <article class="q" id="py-inheritance">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does inheritance work, and what does super() do?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 15 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#inheritance" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 15 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#inheritance" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-classes">Learn it from zero</a></p>
 <figure class="board" data-pic="py-inheritance"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The parent has two methods.</li><li>Children get both. Dog writes its own speak().</li><li>puppy.speak(): Python looks in Puppy first. Not there.</li><li>Then one level up. Dog has it, so the search stops.</li><li>Python goes up and uses the nearest method.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A child class gets all methods of its parent class. If the child writes a method with the same name, its own version is used. This is called overriding. super() calls the parent version from inside the child.</p></section>
@@ -394,7 +395,7 @@ print(isinstance(d, Animal))        <span class="c"># True</span></code></pre></
 </article>
 <article class="q" id="py-private">
 <h2 class="q-title" tabindex="-1" style="outline:0">Does Python have private attributes? What do _name and __name mean?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 16 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#private-variables" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 16 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#private-variables" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-classes">Learn it from zero</a></p>
 <figure class="board" data-pic="py-private"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>No underscore: public.</li><li>One underscore: a polite sign. Nothing is blocked.</li><li>Two underscores: Python changes the name.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Not really. One underscore is only a sign between programmers: please do not use this from outside. Two underscores make Python rename the attribute, for example to _Account__pin. This is called name mangling. It avoids clashes in child classes, but it is not security.</p></section>
@@ -433,7 +434,7 @@ print(users[0])         <span class="c"># (&#39;Hari&#39;, 31)</span></code></pr
 </article>
 <article class="q" id="py-venv">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a virtual environment, and why do you need it?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 18 of 57</span><a class="src" href="https://docs.python.org/3/library/venv.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 18 of 57</span><a class="src" href="https://docs.python.org/3/library/venv.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-packages">Learn it from zero</a></p>
 <figure class="board" data-pic="py-venv"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One computer, two projects.</li><li>They need different versions of the same package.</li><li>So each project gets its own .venv folder.</li><li>Each project has its own packages. No conflict.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is a folder with its own Python and its own packages for one project. Two projects can then use different versions of the same package without a conflict. I make it with python -m venv or with uv, and I write the packages in pyproject.toml or requirements.txt.</p></section>
@@ -453,7 +454,7 @@ uv add fastapi</code></pre></section>
 </article>
 <article class="q" id="py-type-hints">
 <h2 class="q-title" tabindex="-1" style="outline:0">Does Python check type hints when the program runs?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 19 of 57</span><a class="src" href="https://docs.python.org/3/library/typing.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 19 of 57</span><a class="src" href="https://docs.python.org/3/library/typing.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-hints">Learn it from zero</a></p>
 <figure class="board" data-pic="py-type-hints"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The hint says: n is a whole number.</li><li>But you pass text.</li><li>The type checker finds it before you run the code.</li><li>Python itself does not check. It just runs.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">No. Python stores the type hints but does not check them. A type checker such as mypy or Pyright, or your editor, finds the mistakes before you run the code. Some libraries, such as Pydantic and FastAPI, read the hints and check data at run time.</p></section>
@@ -469,7 +470,7 @@ print(find(5))           <span class="c"># [5]  no error at run time</span></cod
 </article>
 <article class="q" id="py-pass-by">
 <h2 class="q-title" tabindex="-1" style="outline:0">Does Python pass arguments by value or by reference?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#how-do-i-write-a-function-with-output-parameters-call-by-reference" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#how-do-i-write-a-function-with-output-parameters-call-by-reference" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-names">Learn it from zero</a></p>
 <figure class="board" data-pic="py-pass-by"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>nums points to a list.</li><li>In the call, x becomes a second name for the same list.</li><li>append changes the list. Outside sees it.</li><li>x = [9] only moves the name x.</li><li>Change the object: outside sees it. Move the name: outside does not.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Neither word fits exactly. Python passes the object itself: the parameter becomes a new name for the same object. If the function changes a mutable object, the caller sees it. If the function gives the name a new value, the caller does not see it.</p></section>
@@ -487,7 +488,7 @@ print(nums)        <span class="c"># [1, 2, 3]</span></code></pre></section>
 </article>
 <article class="q" id="py-copy">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between assignment, a shallow copy and a deep copy?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 57</span><a class="src" href="https://docs.python.org/3/library/copy.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 57</span><a class="src" href="https://docs.python.org/3/library/copy.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-names">Learn it from zero</a></p>
 <figure class="board" data-pic="py-copy"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>List A has another list, x, inside.</li><li>b = a: no copy, only a second name.</li><li>Shallow copy: a new outer list B, but the same x inside.</li><li>Deep copy: the inner list is new too.</li><li>b and c see the change in a. Only the deep copy is safe.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Assignment only makes a new name for the same object. A shallow copy makes a new outer object, but the objects inside are still shared. A deep copy also copies everything inside, so nothing is shared.</p></section>
@@ -509,7 +510,7 @@ print(d)     <span class="c"># [1, [2]]</span></code></pre></section>
 </article>
 <article class="q" id="py-default-argument">
 <h2 class="q-title" tabindex="-1" style="outline:0">Why is a list as a default argument dangerous?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-are-default-values-shared-between-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-are-default-values-shared-between-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-functions">Learn it from zero</a></p>
 <figure class="board" data-pic="py-default-argument"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The def line runs once. It makes one list.</li><li>The first call looks right.</li><li>The second call uses the same list. &quot;a&quot; is still there.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python makes the default value only one time, when it reads the def line. All calls share this same list, so old items stay in it. The fix is to use None as the default and make a new list inside the function.</p></section>
@@ -528,7 +529,7 @@ print(add(<span class="s">&quot;b&quot;</span>))     <span class="c"># [&#39;b&#
 </article>
 <article class="q" id="py-scope">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does Python find a variable? What is the LEGB rule?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-scope">Learn it from zero</a></p>
 <figure class="board" data-pic="py-scope"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>L: first in the function that is running.</li><li>E: then in the function around it.</li><li>G: then at the top level of the file.</li><li>B: last, names of Python such as len and print.</li><li>From the inside out: L, E, G, B. The first match wins.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python looks in four places, from the inside out: Local, Enclosing, Global, Built-in. It takes the first match. If you assign to a name in a function, it is local there. To change an outer one, you need global or nonlocal.</p></section>
@@ -550,7 +551,7 @@ print(outer(), count)    <span class="c"># 2 2</span></code></pre></section>
 </article>
 <article class="q" id="py-closure">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a closure?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 57</span><a class="src" href="https://docs.python.org/3/faq/programming.html#why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-scope">Learn it from zero</a></p>
 <figure class="board" data-pic="py-closure"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>counter() starts and makes n.</li><li>counter() is finished, but add still needs n. So n stays.</li><li>The call changes the kept n.</li><li>The function remembers n between calls. That is a closure.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A closure is a function that remembers variables from the function around it, even after that outer function has finished. Each call of the outer function makes its own separate variables. I use it for counters, settings and decorators.</p></section>
@@ -573,7 +574,7 @@ print(counter()())   <span class="c"># 1: a new counter has its own n</span></co
 </article>
 <article class="q" id="py-decorator">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a decorator, and how does it work?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-decorator" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-decorator" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-generators">Learn it from zero</a></p>
 <figure class="board" data-pic="py-decorator"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>First Python makes the normal function.</li><li>@log puts a wrapper around it. The name now points to the wrapper.</li><li>hello() starts the wrapper.</li><li>The wrapper calls the original.</li><li>The original did not change. The wrapper works around it.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A decorator is a function that takes a function and returns a new one, usually a wrapper that does something before or after the original. @log above a function means the same as hello = log(hello). I use it for logging, caching, login checks and retries.</p></section>
@@ -598,7 +599,7 @@ print(add(2, 3))     <span class="c"># call add, then 5</span></code></pre></sec
 </article>
 <article class="q" id="py-iterator">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between an iterable, an iterator and a generator?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-iterator" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-iterator" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-loops">Learn it from zero</a></p>
 <figure class="board" data-pic="py-iterator"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A list is iterable: you can loop over it.</li><li>iter() makes an iterator. It remembers the place.</li><li>next() gives one item and moves forward.</li><li>Again next().</li><li>The iterator is used up. The list can give a new one.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">An iterable is something you can loop over, such as a list. iter() gives you an iterator from it. The iterator remembers the position, and next() gives the next item. At the end it raises StopIteration. A generator is the easiest way to write an iterator: a function with yield.</p></section>
@@ -621,7 +622,7 @@ print(list(Countdown(3)))    <span class="c"># [3, 2, 1]</span></code></pre></se
 </article>
 <article class="q" id="py-generator">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a generator, and when do you use one?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 27 of 57</span><a class="src" href="https://docs.python.org/3/howto/functional.html#generators" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 27 of 57</span><a class="src" href="https://docs.python.org/3/howto/functional.html#generators" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-generators">Learn it from zero</a></p>
 <figure class="board" data-pic="py-generator"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The call runs no code yet. It only gives a generator.</li><li>next() runs the code to yield. Then it pauses.</li><li>It continues from the same place and pauses again.</li><li>One value at a time, so almost no memory. A list keeps all.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A generator is a function with yield. It gives one value, pauses, and continues from the same place when you ask for the next one. It makes values only when needed, so it uses very little memory. I use it for big files and long streams of data.</p></section>
@@ -642,7 +643,7 @@ print(sum(n * n <b class="k">for</b> n <b class="k">in</b> range(4)))   <span cl
 </article>
 <article class="q" id="py-big-file">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you read a 10 GB file without filling the memory?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 57</span><a class="src" href="https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-files">Learn it from zero</a></p>
 <figure class="board" data-pic="py-big-file"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>read() takes the whole file at once.</li><li>A for loop takes one line.</li><li>The next line replaces it. The first line is gone.</li><li>Only one line is in memory. The size of the file does not matter.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I do not use read() or readlines(), because they load the whole file. A file object is an iterator, so &quot;for line in file&quot; keeps only one line in memory. I work on this line, keep only the small result, and go to the next one.</p></section>
@@ -663,7 +664,7 @@ print(errors)                      <span class="c"># 2</span></code></pre></sect
 </article>
 <article class="q" id="py-with">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a context manager? What does the with statement do?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#context-managers" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 57</span><a class="src" href="https://docs.python.org/3/reference/datamodel.html#context-managers" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-files">Learn it from zero</a></p>
 <figure class="board" data-pic="py-with"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>__enter__ opens the file.</li><li>Your code in the block runs.</li><li>Something goes wrong in the block.</li><li>with always closes the file. Without it, the file stays open.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A context manager opens something and always closes it again. with calls __enter__ at the start and __exit__ at the end, also when there is an error. I use it for files, database connections and locks. A short way to write one is @contextmanager with yield.</p></section>
@@ -760,7 +761,7 @@ print(a.balance)     <span class="c"># 50</span></code></pre></section>
 </article>
 <article class="q" id="py-dataclass">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a dataclass, and when do you use it?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 57</span><a class="src" href="https://docs.python.org/3/library/dataclasses.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 57</span><a class="src" href="https://docs.python.org/3/library/dataclasses.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-hints">Learn it from zero</a></p>
 <figure class="board" data-pic="py-dataclass"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You write only the fields.</li><li>@dataclass writes __init__ for you.</li><li>And __repr__, so print shows the values.</li><li>And __eq__. But it does not check the types.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A dataclass is a class for storing data. You write only the fields with types, and @dataclass writes __init__, __repr__ and __eq__ for you. With frozen=True it cannot change. It does not check types; for data from outside I use Pydantic.</p></section>
@@ -782,7 +783,7 @@ print(User(<span class="s">&quot;Ram&quot;</span>) == User(<span class="s">&quot
 </article>
 <article class="q" id="py-exception-tree">
 <h2 class="q-title" tabindex="-1" style="outline:0">Which exceptions does &quot;except Exception&quot; catch? Why is a bare except bad?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 34 of 57</span><a class="src" href="https://docs.python.org/3/builtins/exceptions.html#exception-hierarchy" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 34 of 57</span><a class="src" href="https://docs.python.org/3/builtins/exceptions.html#exception-hierarchy" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-errors">Learn it from zero</a></p>
 <figure class="board" data-pic="py-exception-tree"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>All exceptions are in one family tree.</li><li>except KeyError catches only this one. Best when you know the error.</li><li>A parent catches all of its children.</li><li>except Exception catches every normal error.</li><li>A bare except takes the red part too: Ctrl+C stops working.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It catches all normal errors, such as ValueError and KeyError, and your own ones, because they are all children of Exception. A bare except also catches KeyboardInterrupt and SystemExit, so you cannot stop the program. It is best to catch only the error you expect.</p></section>
@@ -806,7 +807,7 @@ print(User(<span class="s">&quot;Ram&quot;</span>) == User(<span class="s">&quot
 </article>
 <article class="q" id="py-import">
 <h2 class="q-title" tabindex="-1" style="outline:0">What happens when you import a module? What happens the second time?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 35 of 57</span><a class="src" href="https://docs.python.org/3/reference/import.html#the-module-cache" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 35 of 57</span><a class="src" href="https://docs.python.org/3/reference/import.html#the-module-cache" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-packages">Learn it from zero</a></p>
 <figure class="board" data-pic="py-import"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You import a module.</li><li>First import: it is not loaded yet.</li><li>Python finds the file and runs all of it, one time.</li><li>The module is saved and the name is ready.</li><li>Second import: already loaded. The file does not run again.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Python first looks in sys.modules, the list of modules that are already loaded. If it is not there, Python finds the file through sys.path, runs it once from top to bottom, and saves it. The second import only takes the saved module.</p></section>
@@ -824,7 +825,7 @@ print(again <b class="k">is</b> json)                  <span class="c"># True</s
 </article>
 <article class="q" id="py-hashable">
 <h2 class="q-title" tabindex="-1" style="outline:0">Why is finding a key in a dict so fast? Why can a list not be a key?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-hashable" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-hashable" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-collections">Learn it from zero</a></p>
 <figure class="board" data-pic="py-hashable"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You save a value under the key &quot;ram&quot;.</li><li>The hash number says: place 3.</li><li>Reading: same hash, same place. No search.</li><li>Straight to the right place. A list can change, so no hash.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A dict uses a hash table. hash(key) gives a number, and the number says where the value is stored, so Python does not search through all items. The hash must never change. A list can change, so it has no hash. Strings, numbers and tuples of those work.</p></section>
@@ -842,7 +843,7 @@ print(places[(27.7, 85.3)])            <span class="c"># Kathmandu</span>
 </article>
 <article class="q" id="py-big-o">
 <h2 class="q-title" tabindex="-1" style="outline:0">How fast are the usual operations of list, dict, set and deque?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 37 of 57</span><a class="src" href="https://docs.python.org/3/library/collections.html#collections.deque" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 37 of 57</span><a class="src" href="https://docs.python.org/3/library/collections.html#collections.deque" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-collections">Learn it from zero</a></p>
 <figure class="board" data-pic="py-big-o"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Search a lot? Use a set or a dict.</li><li>The end is fast everywhere.</li><li>A queue? Use a deque.</li><li>Read by number? Use a list.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A list is fast by position and at the end: O(1). But searching it, or adding at the start, is O(n), because Python goes through all items. A dict or a set finds a key in O(1) on average. A deque is fast at both ends.</p></section>
@@ -884,7 +885,7 @@ print(nums[0], len(nums))        <span class="c"># 1 4</span>
 </article>
 <article class="q" id="py-gil">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the GIL?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-global-interpreter-lock" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 57</span><a class="src" href="https://docs.python.org/3/glossary.html#term-global-interpreter-lock" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-async">Learn it from zero</a></p>
 <figure class="board" data-pic="py-gil"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>With the GIL, one thread runs and the other one waits.</li><li>They take turns with the lock.</li><li>Two jobs take as long as one after the other.</li><li>With the GIL, calculation in threads is not faster.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">The GIL, global interpreter lock, is a lock in the normal Python build. Only the thread that holds it can run Python code. So threads do not make heavy calculation faster. They do help with waiting, because a thread gives the lock back while it waits for the network or a file.</p></section>
@@ -906,7 +907,7 @@ print(time.perf_counter() - start &lt; 0.5)    <span class="c"># True</span></co
 </article>
 <article class="q" id="py-threads-processes-async">
 <h2 class="q-title" tabindex="-1" style="outline:0">When do you use threads, processes or asyncio?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 40 of 57</span><a class="src" href="https://docs.python.org/3/library/concurrent.futures.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 40 of 57</span><a class="src" href="https://docs.python.org/3/library/concurrent.futures.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-async">Learn it from zero</a></p>
 <figure class="board" data-pic="py-threads-processes-async"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Four jobs that wait: asyncio and threads finish together.</li><li>One by one is slow. So is calculating in threads.</li><li>Waiting: asyncio or threads. Calculating: processes.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It depends on what the program waits for. For network and files I use asyncio when the libraries support it, because it handles thousands of connections in one thread. With blocking libraries I use threads. For heavy calculation I use processes, because each one has its own GIL and its own CPU core.</p></section>
@@ -930,7 +931,7 @@ print(time.perf_counter() - start &lt; 0.5)    <span class="c"># True</span></co
 </article>
 <article class="q" id="py-asyncio">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does asyncio run many things in one thread?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 41 of 57</span><a class="src" href="https://docs.python.org/3/library/asyncio-task.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 41 of 57</span><a class="src" href="https://docs.python.org/3/library/asyncio-task.html" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-async">Learn it from zero</a></p>
 <figure class="board" data-pic="py-asyncio"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>main makes two tasks. They have not started yet.</li><li>main waits, so the loop starts A.</li><li>A reaches await. The loop starts B at once.</li><li>Both wait. The thread is free for other work.</li><li>B is ready first and finishes first.</li><li>One runs, the others wait. 2 seconds in total, not 3.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It has an event loop in one thread. When a task reaches await and has to wait, it gives control back to the loop, and the loop runs another task. When the wait is over, the task continues. So the tasks take turns; they never run at the same moment.</p></section>
@@ -953,7 +954,7 @@ asyncio.run(main())     <span class="c"># B, then A</span></code></pre></section
 </article>
 <article class="q" id="py-async-together">
 <h2 class="q-title" tabindex="-1" style="outline:0">You have two async calls. How do you run them at the same time?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 42 of 57</span><a class="src" href="https://docs.python.org/3/library/asyncio-task.html#task-groups" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 42 of 57</span><a class="src" href="https://docs.python.org/3/library/asyncio-task.html#task-groups" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-async">Learn it from zero</a></p>
 <figure class="board" data-pic="py-async-together"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Above, orders has not even started.</li><li>Together: finished after the slowest call.</li><li>One by one: 3 + 4 = 7. Together: only 4.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Two awaits, one below the other, run one after the other. To run them together, I start both as tasks in an asyncio.TaskGroup, or use asyncio.gather. Then the total time is the time of the slowest call, not the sum.</p></section>
@@ -977,7 +978,7 @@ asyncio.run(main())     <span class="c"># user orders</span></code></pre></secti
 </article>
 <article class="q" id="py-pytest">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you test with pytest? What is a fixture?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 43 of 57</span><a class="src" href="https://docs.pytest.org/en/stable/how-to/fixtures.html" rel="noopener noreferrer" target="_blank">docs.pytest.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 43 of 57</span><a class="src" href="https://docs.pytest.org/en/stable/how-to/fixtures.html" rel="noopener noreferrer" target="_blank">docs.pytest.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-tests">Learn it from zero</a></p>
 <figure class="board" data-pic="py-pytest"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The test has a parameter db. pytest looks for this fixture.</li><li>The fixture runs up to yield and gives the connection.</li><li>The test runs with the prepared database.</li><li>Prepare, test, clean up. The cleaning always runs.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I write functions that start with test_ and check the result with assert. A fixture prepares something that a test needs, for example a database. The test asks for it by name. Code after yield in the fixture cleans up, also when the test fails.</p></section>
@@ -1273,7 +1274,7 @@ print(notify(Sms()))             <span class="c"># sms: hi</span></code></pre></
 </article>
 <article class="q" id="py-mock">
 <h2 class="q-title" tabindex="-1" style="outline:0">You mock a function, but the test still calls the real one. Why?</h2>
-<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 56 of 57</span><a class="src" href="https://docs.python.org/3/library/unittest.mock.html#where-to-patch" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 56 of 57</span><a class="src" href="https://docs.python.org/3/library/unittest.mock.html#where-to-patch" rel="noopener noreferrer" target="_blank">docs.python.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-tests">Learn it from zero</a></p>
 <figure class="board" data-pic="py-mock"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The import makes a second name in shop.py.</li><li>You replaced the name in rates. shop still has the real one.</li><li>Replace the name in the module that uses it.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Because the wrong name was replaced. &quot;from rates import get_rate&quot; makes a second name in my module. patch must replace the name where it is used, not where it is defined: so patch(&quot;shop.get_rate&quot;), not patch(&quot;rates.get_rate&quot;).</p></section>

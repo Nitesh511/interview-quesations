@@ -176,8 +176,9 @@ select.field{appearance:none;width:auto;padding-right:42px;background:var(--boar
 .top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:8px;height:var(--head);padding-inline:max(var(--edge-x),(100% - var(--page))/2);background:var(--wall);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;margin-right:24px;font-weight:750;font-size:1.0625rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
 .brand::before{content:"";width:30px;height:30px;background:url(icon.svg) center/contain no-repeat}
-.top-nav{display:flex;flex:1;align-items:center;justify-content:space-between;gap:16px}
+.top-nav{display:flex;flex:1;align-items:center;gap:4px}
 .nav-practise ul{display:flex}
+.nav-practise{margin-left:auto}
 .top-nav h2{display:none}
 .top-nav a{position:relative;display:flex;align-items:center;height:var(--head);padding-inline:10px;font-size:.9375rem;font-weight:500;color:var(--ink-2);text-decoration:none;white-space:nowrap}
 .top-nav a:hover{color:var(--ink)}
@@ -250,7 +251,7 @@ html:not(.js) .nav-open{display:none}
 @keyframes fill{from{background-size:0 100%}}
 
 /* ---------- Tones: every thing in a picture reads these ---------- */
-.flow-box,.nest,.token,.node,.edge,.time-bar,.time-mark,.tree-dot,.comp{--t-line:var(--line-2);--t-bg:var(--board);--t-text:var(--ink-3);--t-badge:transparent;--t-on:transparent;--t-dash:solid;--t-icon:none}
+.flow-box,.choose-ask,.choose-end,.nest,.token,.node,.edge,.time-bar,.time-mark,.tree-dot,.comp{--t-line:var(--line-2);--t-bg:var(--board);--t-text:var(--ink-3);--t-badge:transparent;--t-on:transparent;--t-dash:solid;--t-icon:none}
 .token,.time-bar,.time-mark,.tree-dot,.comp,
 [data-tone=done]{--t-line:var(--ink);--t-text:var(--ink);--t-bg:var(--board)}
 [data-tone=now]{--t-line:var(--now-fill);--t-bg:var(--now-fill);--t-text:var(--now-on);--t-badge:transparent;--t-dash:solid}
@@ -313,6 +314,44 @@ html:not(.js) .nav-open{display:none}
   .flow[data-loop]{margin-bottom:0;padding-right:30px}
   .flow[data-loop]::after{top:24px;bottom:24px;left:auto;right:4px;width:20px;height:auto;border:2.5px solid var(--loop);border-left:0;border-radius:0 12px 12px 0}
   .flow[data-loop]::before{top:18px;left:auto;right:20px;width:9px;height:14px;clip-path:polygon(0 50%,100% 0,100% 100%)}
+}
+
+/* ---------- choose: a flow chart with yes and no ---------- */
+/* A question has round ends, a result has corners. So you see the difference without a colour. */
+.choose{display:grid;gap:0;width:100%;max-width:760px;margin-inline:auto}
+.choose-row{display:grid;grid-template-columns:minmax(0,1fr) 104px minmax(0,1fr);align-items:center}
+.choose-ask,.choose-end{position:relative;display:grid;align-content:center;gap:3px;min-height:76px;padding:10px 16px;border:2.5px solid var(--t-line);border-radius:8px;background:var(--t-bg);color:var(--t-text);text-align:center;transition:background var(--turn) var(--out),border-color var(--turn) var(--out),color var(--turn) var(--out)}
+.choose-ask{border-radius:38px;padding-inline:24px}
+.choose-ask b,.choose-end b{font-size:1.125rem;line-height:1.25;text-wrap:balance}
+.choose-end small{font-size:.9375rem;line-height:1.3;text-wrap:balance}
+.choose-end[data-tone=good]{padding-right:40px;padding-left:40px}
+.choose-end[data-tone=good]::after{content:"";position:absolute;right:12px;top:50%;width:18px;height:18px;margin-top:-9px;background:var(--good);mask:var(--i-yes) center/contain no-repeat}
+.choose-side,.choose-down{position:relative;display:grid;color:var(--ink-3);font-weight:650;transition:color var(--turn);--c:var(--line-2)}
+.choose-side[data-on],.choose-down[data-on]{color:var(--ink);--c:var(--ink)}
+.choose-side{height:76px;place-items:start center;padding-top:12px;line-height:1.2}
+.choose-down{grid-column:1;height:46px;place-items:center;padding-left:52px}
+/* The grey line is always there. The black line grows over it when this way is taken */
+.choose-side::before,.choose-down::before{content:"";position:absolute;background:linear-gradient(var(--ink) 0 0) 0 0/0 0 no-repeat var(--line-2)}
+.choose-side::before{left:7px;right:9px;top:50%;height:2.5px;margin-top:-1.25px;background-size:0 100%}
+.choose-down::before{left:50%;top:4px;bottom:8px;width:2.5px;margin-left:-1.25px;background-size:100% 0}
+.choose-side[data-on]::before,.choose-down[data-on]::before{background-size:100% 100%;transition:background-size var(--move) var(--glide)}
+.choose-side::after,.choose-down::after{content:"";position:absolute;width:16px;height:16px;background:var(--c);mask:var(--i-right) center/contain no-repeat;transition:background var(--turn)}
+.choose-side::after{right:3px;top:50%;margin-top:-8px}
+.choose-down::after{left:50%;bottom:2px;margin-left:-8px;mask-image:var(--i-down)}
+@container board (width < 640px){
+  .choose-row{grid-template-columns:52px 74px minmax(0,1fr)}
+  .choose-ask{grid-column:1/-1;min-height:56px}
+  .choose-last .choose-end{grid-column:1/-1}
+  .choose-down{grid-area:2/1/4/2;height:auto;align-self:stretch;place-items:end start;padding:0 0 14px 34px;min-height:112px}
+  .choose-down::before{left:22px;margin-left:0}
+  .choose-down::after{left:15px;margin-left:0}
+  .choose-side{grid-area:2/2;height:64px;padding-top:6px}
+  .choose-side::before{left:-29px}
+  .choose-end{min-height:64px;margin-block:12px 30px}
+  .choose-last .choose-end{margin-block:0}
+  .choose-side{margin-bottom:18px}
+  .choose-row:not(.choose-last) .choose-end{grid-area:2/3;padding-inline:12px}
+  .choose-row:not(.choose-last) .choose-end[data-tone=good]{padding-right:34px}
 }
 
 /* ---------- compare ---------- */
@@ -655,6 +694,85 @@ code:not(pre code,.widget-css code){padding:.08em .32em;border-radius:4px;backgr
 /* All pictures of the page are drawn by board.js; keep the space so nothing jumps */
 .board:not([data-state]){min-height:320px}
 
+/* ---------- Learn: the way through the courses ---------- */
+.nav-learn a{font-weight:700;color:var(--ink)}
+.home-more{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:20px}
+.today{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:64px}
+.today p{color:var(--ink-2)}
+.course{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px 56px;padding-top:20px;border-top:2.5px solid var(--ink)}
+.course+.course{margin-top:72px}
+.course-head{position:sticky;top:calc(var(--head) + 20px);align-self:start}
+.course-head h2{font-size:1.75rem;letter-spacing:-.02em}
+.course-head p{margin-top:8px;color:var(--ink-2);line-height:1.45}
+.course-head .course-ready{font-size:.9375rem}
+.course-head .known-line{margin-top:12px}
+.course-way li{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1.1fr) 18px;gap:2px 14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.course-way li:first-child{padding-top:2px}
+.course-way li:last-child{border-bottom:0}
+.course-way .q-num{font-size:.9375rem;color:var(--ink-3);text-align:right;font-variant-numeric:tabular-nums}
+.course-way a{font-weight:700;font-size:1.1875rem}
+.course-way .later{color:var(--ink-3)}
+.course-way .way-line{font:500 1.0625rem/1.4 var(--hand);color:var(--ink-2)}
+.course-way li[data-mark=known]::after,.course-way li[data-mark=again]::after{content:"";width:17px;height:17px;align-self:center;background:var(--good);mask:var(--i-yes) center/contain no-repeat}
+.course-way li[data-mark=again]::after{background:var(--wait);mask-image:var(--i-again)}
+
+/* ---------- One lesson: one column, in the order you learn ---------- */
+.lesson-body{display:grid;grid-template-columns:minmax(0,1fr);gap:52px;max-width:44rem;margin-top:44px}
+.lesson-body h4{margin:16px 0 8px;font-size:1rem}
+.lesson-note{margin-top:10px;font-size:.9375rem;color:var(--ink-2)}
+/* The line to remember is a note in the marker, so it looks like something you wrote yourself */
+.remember{padding:20px 24px 22px;border:2.5px solid var(--ink);border-radius:8px;background:var(--board)}
+.remember>p{font:600 1.75rem/1.3 var(--hand);text-wrap:balance}
+.remember ol{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:1.0625rem}
+.remember li b{font-size:1.375rem;font-weight:800}
+.quick+.quick{margin-top:32px}
+.quick-q{margin-bottom:12px;font-size:1.1875rem;font-weight:600;line-height:1.4}
+.quick .choice{font-family:var(--print);font-size:1.0625rem}
+.quick-why{margin-top:12px;line-height:1.5}
+.quick-why:empty,html:not(.js) .quick-why{display:none}
+.lesson-asks{border-top:1px solid var(--line)}
+.lesson-asks a{display:flex;align-items:center;min-height:48px;padding:8px 0;border-bottom:1px solid var(--line);font-weight:600;line-height:1.35;text-decoration-color:transparent}
+.lesson-asks a:hover{text-decoration-color:currentColor}
+.course-head p a{font-weight:600}
+.plan-day{max-width:44rem;margin-bottom:64px}
+.course+.plan-day{margin-top:72px}
+.plan-day h2{font-size:1.75rem;letter-spacing:-.02em;margin-bottom:12px}
+.plan-day li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
+.plan-day p{margin-top:16px;line-height:1.5;color:var(--ink-2)}
+.course-way+h3,.course p+h3{margin:28px 0 8px;font-size:1.1875rem}
+.course>div>p{max-width:44rem;line-height:1.5}
+.plan-course{color:var(--ink-2)}
+.plan-links{display:flex;flex-wrap:wrap;gap:4px 24px}
+.plan-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.quiz-from{margin-bottom:8px;font-weight:600;color:var(--ink-2)}
+.quiz-q{margin-bottom:22px;font-size:1.625rem;line-height:1.3;letter-spacing:-.01em;outline:0;text-wrap:balance}
+.box-note{margin-top:44px;color:var(--ink-2)}
+.box-note+.q-actions{margin-top:14px}
+
+/* ---------- Flash cards ---------- */
+.round{padding-top:36px}
+.round>*{max-width:46rem;margin-inline:auto}
+.card :is(.choose-side,.choose-down)::before{transition:none!important}
+.card{perspective:1600px;cursor:pointer}
+.card[data-turned]{cursor:default}
+/* Both sides lie on the same place, so the card has the height of its taller side */
+.card-in{display:grid;transform-style:preserve-3d;transition:transform var(--move) var(--glide)}
+.card[data-turned] .card-in{transform:rotateY(180deg)}
+.card-face{grid-area:1/1;display:grid;align-content:center;justify-items:center;gap:20px;min-width:0;min-height:320px;padding:52px 32px 36px;border:2.5px solid var(--ink);border-radius:12px;background:var(--board);backface-visibility:hidden;text-align:center;position:relative}
+.card-back{transform:rotateY(180deg)}
+.card-what{position:absolute;left:22px;top:15px;font-size:.9375rem;font-weight:600;color:var(--ink-2)}
+.card-text{max-width:28em;font-size:1.625rem;font-weight:650;line-height:1.35;letter-spacing:-.01em;text-wrap:balance;outline:0}
+.card-back .card-text{font:550 1.5rem/1.4 var(--hand);letter-spacing:0}
+.card-face .board{width:100%;margin:0}
+.card-face .board::before,.card-face :is(.board-say,.board-bar,.live-names){display:none}
+.card-face .board-stage{padding:0;min-height:0!important}
+.card-face .board-stage:has(>.live-host){grid-template-columns:minmax(0,1fr);justify-items:center}
+.card-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px}
+.card-bar .push{margin-left:auto}
+.card-keys{order:9;flex-basis:100%;font-size:.9375rem;color:var(--ink-2)}
+.missed{margin-top:20px}
+@media (hover:none){.card-keys{display:none}}
+
 /* ---------- Practice ---------- */
 .setup{display:grid;gap:32px;max-width:48rem}
 .setup legend{padding:0;margin-bottom:12px;font-size:1.1875rem;font-weight:700}
@@ -841,6 +959,8 @@ code:not(pre code,.widget-css code){padding:.08em .32em;border-radius:4px;backgr
   .check-side{grid-area:auto}
   .part-say,.part-code,.part-points,.part-trap{grid-column:1;grid-row:auto}
   .topic-groups h3{border-top:0;padding-bottom:12px}
+  .course{grid-template-columns:minmax(0,1fr)}
+  .course-head{position:static}
   .ways{gap:44px}
   .wall-grid{grid-template-columns:minmax(0,1fr)}
   .asked thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -879,6 +999,19 @@ code:not(pre code,.widget-css code){padding:.08em .32em;border-radius:4px;backgr
   .paper-t{font-size:1.0625rem}
   .paper-m{grid-area:2/2}
   .paper-head h3{flex-basis:100%}
+  .course-way li{grid-template-columns:24px minmax(0,1fr) 18px}
+  .course-way :is(.way-line,.plan-course){grid-area:2/2}
+  .plan-day{margin-bottom:44px}
+  .quiz-q{font-size:1.3125rem}
+  .course-way li::after{grid-area:1/3}
+  .today{margin-bottom:44px}
+  .today .btn{flex:1 1 auto}
+  .remember{padding:16px 18px 18px}
+  .remember>p{font-size:1.4375rem}
+  .card-face{min-height:280px;padding:48px 16px 24px}
+  .card-text{font-size:1.3125rem}
+  .card-back .card-text{font-size:1.25rem}
+  .card-bar .btn{flex:1 1 40%;padding-inline:8px;white-space:nowrap}
   .hero{padding-top:28px}
   .hero-text{margin-bottom:26px;gap:12px}
   .hero-text p{font-size:1.125rem}
@@ -932,7 +1065,7 @@ code:not(pre code,.widget-css code){padding:.08em .32em;border-radius:4px;backgr
   :root{--ink-2:var(--ink);--ink-3:var(--ink-2);--line:var(--edge);--line-2:var(--edge)}
 }
 @media (forced-colors:active){
-  .board::before,.flow-box,.token,.nest,.time-bar{border-color:CanvasText}
+  .board::before,.flow-box,.choose-ask,.choose-end,.card-face,.token,.nest,.time-bar{border-color:CanvasText}
   .board-bar button::before,.btn::before,.btn::after,.run::before,.theme::before,.menu::before,.q-link::after,.cmp .yes::after,.cmp .no::after,.tests li::before,.choice::after,.tests-sum::before,.nav-open::after{background:CanvasText;forced-color-adjust:none}
 }
 

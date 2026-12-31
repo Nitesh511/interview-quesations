@@ -90,6 +90,7 @@ With reduced motion the CSS stops all animation and transition. JavaScript must 
 ## The kinds of picture
 
 - **flow**: one row. Five or six boxes on a middle width make a U-turn: three to the right, down, then back. On a board under 640 pixels the boxes stand under each other. The gap holds the arrow, so it has a fixed size (`--gap`, with `!important`); when words are tight, make the padding smaller, not the gap. `svg.flow-arrow` is the last thing inside its `li`; it holds the grey path and `path.ink` with `pathLength="1"`, which is drawn when `data-on` is set. Loop: `data-loop="off"`, then `"on"` when the way back is used.
+- **choose**: a question has round ends, a result has corners, so the difference needs no colour. The grey lines are always there; the black line grows over the way that is taken. Under 640 pixels the result stands under its question, and the yes line leaves from the no line.
 - **compare**: ticks are round, crosses are square. All cells keep their place, so nothing jumps. The row that is explained is blue until the end. A column is never narrower than its longest word, so no word breaks. On a board under 640 pixels the row name stands above its cells.
 - **tree**: draw 1 to 1 in pixels, text 16. Too narrow for the names: one name on each line, with steps to the right. Never make the text smaller. In `g.node`: `rect`, `text`, `g.badge` with `circle`, `.b-yes`, `.b-no`, `.b-wait`. `g.tag` is a handwritten note under or beside the node.
 - **nest**: the name sits in the corner and becomes solid with the tone. Children stand side by side; on a phone, under each other.
@@ -102,6 +103,9 @@ With reduced motion the CSS stops all animation and transition. JavaScript must 
 
 - **Home**: title, then a board that plays at once. The topics are a list with lines, like a course plan; the green line is what you know.
 - **Topic**: the list has its own scroll bar and headings that stay. Beside the title: level as three small bars, so it needs no colour. Under the board: "Say this" and the code on the left, what a good answer says and the trap on the right.
+- **Learn**: the way is a course plan with lines. The number is there because the order matters. Beside a lesson stands its line to remember, so this page is also a list to repeat.
+- **Lesson**: one column, in the order you learn. The line to remember is in the marker font in a black frame: a note that you could have written yourself. It is the only framed box in the text.
+- **Flash cards**: the card is the only white thing on the page. The question is in print, the answer in the marker font, because you say it. The card turns in `--move`; nothing else moves, also not the picture on it. With reduced motion it changes without turning.
 - **Practice**: only the question and a big white field. After "Check": board, "Say this", code and trap on the left, your points and your answer on the right. A point that was not found is an open ring, not a red cross, because the check only looks for words.
 - **Real questions**: a table. On a phone each row is a question with one line of facts.
 - **Code**: code left, choices right. After the choice: the reason, then the picture. In a task: text left, editor and tests right.

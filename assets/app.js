@@ -52,7 +52,7 @@
   // One question (or exercise) at a time. The address after # says which one.
   function learn(opt) {
     const view = $('.q-view'), items = $$('.q-view > article').map(e => ({ id: e.id, e, title: $('h2', e), link: $(`.q-link[href="#${e.id}"]`), text: '' })), by = Object.fromEntries(items.map(x => [x.id, x]));
-    for (const x of items) { x.li = x.link.closest('li'); x.level = $('.q-level', x.e).dataset.level; x.name = $('span:last-child', x.link).textContent; x.text = (x.name + ' ' + (opt.words ? opt.words(x.e) : '')).toLowerCase(); }
+    for (const x of items) { x.li = x.link.closest('li'); x.level = ($('.q-level', x.e) || { dataset: {} }).dataset.level; x.name = $('span:last-child', x.link).textContent; x.text = (x.name + ' ' + (opt.words ? opt.words(x.e) : '')).toLowerCase(); }
     let now = null, shown = items; const list = $('.q-list'), open = opener($('.q-toggle'), list, { open: () => center() }), find = $('.q-find input[type=search]'), pick = $('.q-find select'), empty = $('.q-scroll .empty');
     const wide = matchMedia('(min-width: 901px)');
     function center() { const box = $('.q-scroll'), l = now && now.link; if (l) box.scrollTop += l.getBoundingClientRect().top - box.getBoundingClientRect().top - box.clientHeight / 2; }
@@ -63,7 +63,7 @@
       const prev = all[i - 1] && h('a.btn.btn-prev', { href: '#' + all[i - 1].id }, 'Previous'), next = all[i + 1] ? h('a.btn.btn-main.btn-next', { href: '#' + all[i + 1].id }, 'Next') : opt.end && h('a.btn.btn-main', { href: opt.end[0], 'data-end': true }, opt.end[1]);
       const first = prev || next; if (first) first.classList.add('push'); box.append(...[prev, next].filter(Boolean)); };
     function filter() {
-      const w = words(find.value), level = $('.q-find input[type=radio]:checked').value; shown = items.filter(x => (!level || x.level === level) && (!pick || !pick.value || x.e.dataset.topic === pick.value) && fits(x.text, w)); for (const x of items) x.li.hidden = !shown.includes(x);
+      const w = words(find.value), level = ($('.q-find input[type=radio]:checked') || { value: '' }).value; shown = items.filter(x => (!level || x.level === level) && (!pick || !pick.value || x.e.dataset.topic === pick.value) && fits(x.text, w)); for (const x of items) x.li.hidden = !shown.includes(x);
       $$('.q-group').forEach(g => { const n = $$('li:not([hidden])', g.nextElementSibling).length; g.hidden = g.nextElementSibling.hidden = !n; $('span', g).textContent = n; }); empty.hidden = shown.length > 0; if (now) steps();
     }
     function show(x, byPerson) {
@@ -72,7 +72,7 @@
       if (opt.show) opt.show(x); refresh(); steps(); if (wide.matches) center();
       if (byPerson) { open(false); scrollTo({ top: Math.max(0, wide.matches ? 0 : view.getBoundingClientRect().top + scrollY - $('.top').offsetHeight - 12), behavior: 'instant' }); x.title.focus({ preventScroll: true }); }
     }
-    for (const x of items) { x.e.remove(); if (opt.marks(x)) $('.q-actions', x.e).prepend(...[['known', 'I know it'], ['again', 'Practise again']].map(([v, t]) => h('button.btn.btn-' + v, { type: 'button', 'data-set': v, 'aria-pressed': 'false', onclick: () => { setMark(x.id, markOf(x.id) === v ? '' : v); refresh(); } }, t))); if (opt.ready) opt.ready(x); }
+    for (const x of items) { x.e.remove(); if (opt.marks(x)) $('.q-actions', x.e).prepend(...[['known', 'I know it'], ['again', 'Practise again']].map(([v, t]) => h('button.btn.btn-' + v, { type: 'button', 'data-set': v, 'aria-pressed': 'false', onclick: () => { setMark(x.id, markOf(x.id) === v ? '' : v); if (opt.marked) opt.marked(x); refresh(); } }, t))); if (opt.ready) opt.ready(x); }
     const wanted = () => { let id = location.hash.slice(1); try { id = decodeURIComponent(id); } catch { /* a broken address */ } return Object.hasOwn(by, id) ? by[id] : null; };
     addEventListener('hashchange', () => { const x = wanted(); if (x) show(x, true); }); list.addEventListener('click', e => { if (e.target.closest('.q-link')) open(false); });
     if (pick) pick.addEventListener('change', filter); find.addEventListener('input', filter); $$('.q-find input[type=radio]').forEach(r => r.addEventListener('change', filter)); find.addEventListener('keydown', e => { if (e.key === 'Enter' && shown[0]) { e.preventDefault(); location.hash = shown[0].id; } });
@@ -80,6 +80,98 @@
   }
 
   PAGE.topic = () => learn({ marks: () => true, words: e => $('.q-say', e).textContent + ' ' + $('.q-points', e).textContent, end: ['practice.html#' + S.topic, 'Mock interview in ' + S.name], show: x => board($('.board', x.e), x.id, S.pics, { title: x.title.textContent, auto: true }) });
+
+  // ---------- flash cards: which card comes back on which day ----------
+  // A card in the box is { s: how many times you knew it in a row, d: the day it comes back }. A day is a number: days since 1970 on this person's clock.
+  const today = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5); }, DAYS = [1, 3, 7, 21];
+  const cardOf = id => { const m = part('cards'), c = Object.hasOwn(m, id) ? m[id] : null; return isMap(c) && Number.isInteger(c.s) && Number.isInteger(c.d) ? c : null; };
+  const dueCards = ids => ids.filter(id => { const c = cardOf(id); return c && c.d <= today(); });
+  const putInBox = ids => save(m => { const box = sub(m, 'cards'); for (const id of ids) if (!cardOf(id)) box[id] = { s: 0, d: today() }; });
+  function answered(id, knew) { const c = cardOf(id), t = today(); if (knew && c && c.d > t) return; // you looked at it too early: its day stays
+    const s = knew ? Math.min(DAYS.length, (c ? c.s : 0) + 1) : 0; save(m => { sub(m, 'cards')[id] = { s, d: t + DAYS[Math.max(0, s - 1)] }; }); }
+  const comes = ids => { const next = Math.min(...ids.map(id => (cardOf(id) || { d: Infinity }).d)) - today(); return next === 1 ? 'tomorrow' : `in ${next} days`; };
+
+  // ---------- lessons ----------
+  PAGE.lesson = () => learn({ marks: () => true, words: e => $('.lesson-body', e).textContent, end: ['cards.html', 'Flash cards'], marked: x => { if (markOf(x.id)) putInBox(S.cards[x.id]); said(x); },
+    show: x => { said(x); board($('.board', x.e), x.id, S.pics, { title: x.title.textContent, auto: true }); }, ready: x => $$('.quick', x.e).forEach(quick) });
+  const said = x => { let p = $('.box-note', x.e); if (!p) $('.q-actions', x.e).before(p = h('p.box-note', { role: 'status' })); p.textContent = S.cards[x.id].some(cardOf) ? `The ${S.cards[x.id].length} flash cards of this lesson are in your box.` : `Press “I know it” or “Practise again”. Then its ${S.cards[x.id].length} flash cards go into your box.`; };
+  function quick(e) { // one short question: choose, see why, try again
+    const buttons = $$('.choice', e), why = $('.quick-why', e), text = [...why.childNodes], right = buttons[+e.dataset.answer]; $('[data-nojs]', e).hidden = true; why.replaceChildren();
+    const clean = () => buttons.forEach(b => { b.removeAttribute('data-right'); b.removeAttribute('data-wrong'); $$('.sr', b).forEach(x => x.remove()); });
+    buttons.forEach(b => b.addEventListener('click', () => { clean(); const ok = b === right; b.setAttribute(ok ? 'data-right' : 'data-wrong', ''); b.append(h('span.sr', null, ok ? ' (right)' : ' (wrong)')); why.replaceChildren(h('b', null, ok ? 'Right. ' : 'Not this one. '), ...(ok ? text.map(n => n.cloneNode(true)) : ['Look at the picture again, then choose another one.'])); }));
+  }
+
+  PAGE.learn = () => { refresh = () => {
+    const next = S.lessons.find(x => markOf(x.id) !== 'known'), started = S.lessons.some(x => markOf(x.id)), box = Object.values(S.cards).flat(), due = dueCards(box).length, go = $('[data-go]'), cards = $('[data-cards]');
+    go.hidden = !next; if (next) { go.href = next.href; go.textContent = (started ? 'Go on: ' : 'Start: ') + next.title; } cards.classList.toggle('btn-main', !next); cards.textContent = due ? `Flash cards: ${due} for today` : 'Flash cards';
+    $('#today [role=status]').textContent = !box.some(cardOf) ? 'After a lesson, its flash cards wait here for you.' : due ? '' : `No cards for today. The next ones come ${comes(box)}.`;
+    $$('[data-lesson]').forEach(a => { const m = markOf(a.dataset.lesson); a.closest('li').dataset.mark = m; if (m) a.setAttribute('aria-label', `${a.textContent}, ${m === 'known' ? 'known' : 'practise again'}`); else a.removeAttribute('aria-label'); });
+    $$('[data-course]').forEach(e => { const ids = e.dataset.course.split(' '); e.style.setProperty('--done', ids.filter(id => markOf(id) === 'known').length / ids.length); });
+  }; refresh(); };
+  PAGE.plan = PAGE.learn; // the same marks, in the order of the weeks
+
+  // ---------- quiz: one question at a time, one try, marks at the end ----------
+  PAGE.quiz = () => {
+    const form = $('.setup'), box = $('#round'), said = $('[role=status]', form), title = document.title; let R = null; // R: { list, i, wrong: [[question, the choice]], c: the course }
+    const course = () => $('[name=course]:checked', form).value, pool = () => S.quiz.filter(q => !course() || q.c === course()), size = () => Math.min(+$('[name=size]:checked', form).value, pool().length);
+    const mix = l => { for (let i = l.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [l[i], l[k]] = [l[k], l[i]]; } return l; };
+    const best = c => { const v = part('quiz')[c || 'all']; return isMap(v) && v.of > 0 && v.good >= 0 ? v : null; };
+    const tell = () => { const b = best(course()); said.textContent = `${count(size(), 'question')}.${b ? ` Your best: ${b.good} of ${b.of}.` : ''}`; };
+    const fromHash = () => { const r = $$('[name=course]', form).find(x => x.value && x.value === location.hash.slice(1)); if (r) r.checked = true; tell(); };
+    form.addEventListener('change', tell); addEventListener('hashchange', () => { if (!R) fromHash(); }); refresh = () => { if (!R) tell(); }; fromHash();
+    form.addEventListener('submit', e => { e.preventDefault(); start(mix(pool().slice()).slice(0, size()), course()); });
+    function start(list, c, again) { R = { list, c, again, i: 0, wrong: [] }; $('#setup').hidden = true; box.hidden = false; draw(); }
+    function draw() {
+      if (R.i >= R.list.length) return result(); const x = R.list[R.i], last = R.i === R.list.length - 1, why = h('div.quick-why', { role: 'status' }), go = h('button.btn.btn-main.btn-next', { type: 'button', hidden: true, onclick: () => { R.i++; draw(); } }, last ? 'See your marks' : 'Next question');
+      const buttons = mix(x.choices.map((c, k) => [c, k])).map(([c, k]) => { const b = h('button.choice', { type: 'button', onclick: () => pick(b, k) }, h('span', null, ...rich(c))); b.right = k === x.answer; return b; });
+      const pick = (b, k) => { if (b.hasAttribute('aria-disabled')) return; const right = buttons.find(o => o.right); buttons.forEach(o => o.setAttribute('aria-disabled', 'true')); right.setAttribute('data-right', ''); right.append(h('span.sr', null, b.right ? ' (your answer, right)' : ' (the right answer)'));
+        if (!b.right) { b.setAttribute('data-wrong', ''); b.append(h('span.sr', null, ' (your answer, wrong)')); R.wrong.push([x, x.choices[k]]); } mark(R.i, b.right ? 'known' : 'again'); why.replaceChildren(h('b', null, b.right ? 'Right. ' : 'Not this one. '), ...rich(x.why)); go.hidden = false; go.focus({ preventScroll: true }); go.scrollIntoView({ block: 'nearest' }); };
+      const marks = R.list.map((q, k) => h('span.mark', { 'aria-hidden': 'true', 'data-mark': k < R.i ? (R.wrong.some(w => w[0] === q) ? 'again' : 'known') : null, 'aria-current': k === R.i ? 'step' : null })), mark = (k, v) => { marks[k].dataset.mark = v; };
+      box.replaceChildren(h('div.count-line', null, h('p', null, `Question ${R.i + 1} of ${R.list.length}`), marks), h('section.quick.quiz-ask', null, h('p.quiz-from', null, S.courses[x.c]), h('h2.quiz-q', { tabindex: '-1' }, ...rich(x.q)), h('div.choices', { role: 'group', 'aria-label': 'Choices' }, buttons), why), h('div.card-bar', null, go, h('button.btn.push', { type: 'button', onclick: stop }, 'Stop')));
+      document.title = `Question ${R.i + 1} of ${R.list.length} | Quiz`; $('.quiz-q', box).focus({ preventScroll: true }); if (box.getBoundingClientRect().top < 0) scrollTo({ top: 0, behavior: 'instant' });
+    }
+    function stop() { R = null; box.hidden = true; box.replaceChildren(); $('#setup').hidden = false; document.title = title; tell(); $('[type=submit]', form).focus(); }
+    function result() {
+      const { list, c, wrong, again } = R, n = list.length, good = n - wrong.length, b = best(c), share = good / n; if (!again && (!b || share > b.good / b.of || (share === b.good / b.of && n > b.of))) save(m => { sub(m, 'quiz')[c || 'all'] = { good, of: n }; });
+      box.replaceChildren(h('section.result', null, h('h2.paper-total', { tabindex: '-1' }, `${good} of ${n} right`), h('p.paper-line', null, !wrong.length ? 'All right. Come back in a few days and try again, so it stays.' : share >= .8 ? 'Good. Look at these once more:' : 'Read these lessons again, then take the quiz once more:'),
+        wrong.length > 0 && h('ul.way-list.missed', null, wrong.map(([x, mine]) => h('li', null, h('a.way', { href: x.href }, h('b', null, ...rich(x.q)), h('span', null, 'Your answer: ', ...rich(mine)), h('span', null, 'Right: ', ...rich(x.choices[x.answer])), h('span', null, 'Lesson: ' + x.title))))),
+        h('div.ask-bar', { style: 'margin-top:28px' }, wrong.length > 0 && h('button.btn.btn-main', { type: 'button', onclick: () => start(mix(wrong.map(w => w[0])), c, true) }, 'Only my mistakes'), h('button.btn', { type: 'button', onclick: stop }, 'New quiz')))); document.title = title; $('.paper-total', box).focus(); scrollTo({ top: 0, behavior: 'instant' });
+    }
+  };
+
+  PAGE.cards = () => {
+    const form = $('.setup'), box = $('#round'), said = $('[role=status]', form), SIZE = 10; let R = null; // R: { ids: the cards that still come, all, missed, i, turned }
+    const want = () => { const c = $('[name=course]:checked', form).value, all = Object.keys(S.cards).filter(id => !c || S.cards[id].c === c); return { all, pick: $('[name=which]:checked', form).value === 'today' ? dueCards(all) : all }; };
+    const tell = () => { const { all, pick } = want(), only = $('[name=which]:checked', form).value === 'today'; $('[type=submit]', form).disabled = !pick.length;
+      said.textContent = pick.length ? `${count(pick.length, 'card')}${pick.length > SIZE ? `, ${SIZE} in one round` : ''}.` : only && all.some(cardOf) ? `No cards for today. The next ones come ${comes(all)}. You can still practise with “All cards”.` : 'Your box is empty. Finish a lesson first, or choose “All cards”.'; };
+    const mix = l => { for (let i = l.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [l[i], l[k]] = [l[k], l[i]]; } return l; };
+    form.addEventListener('change', tell); refresh = () => { if (!R) tell(); }; if (!dueCards(Object.keys(S.cards)).length && !Object.keys(S.cards).some(cardOf)) $('[name=which][value=all]', form).checked = true; tell();
+    form.addEventListener('submit', e => { e.preventDefault(); const ids = mix(want().pick.slice()).slice(0, SIZE); if (ids.length) start(ids); });
+    function start(ids) { R = { ids: ids.slice(), all: ids, missed: [], first: new Set() }; $('#setup').hidden = true; box.hidden = false; draw(); }
+    const cover = (pic, hide) => { const [name, ...more] = hide, put = s => { let t = s.split(name).join(/^</.test(name) ? '<b>?</b>' : '?'); for (const m of more) t = t.split(m).join('\u00a0'); return t; }, deep = v => typeof v === 'string' ? put(v) : Array.isArray(v) ? v.map(deep) : isMap(v) ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'css' ? x : deep(x)])) : v; return deep(pic); };
+    function draw() {
+      if (!R.ids.length) return result(); const id = R.ids[0], c = S.cards[id], left = new Set(R.ids).size, done = R.all.length - left; R.turned = false;
+      const face = (cls, label, ...kids) => h('div.card-face.' + cls, null, h('p.card-what', null, label), ...kids), fig = c.pic && h('figure.board'), figBack = c.pic && h('figure.board');
+      const front = face('card-front', 'Question', h('h2.card-text', { tabindex: '-1' }, ...rich(c.front)), fig), back = face('card-back', 'Answer', h('p.card-text', { tabindex: '-1' }, ...rich(c.back)), figBack), inner = h('div.card-in', null, front, back), card = h('div.card', { onclick: () => turn() }, inner);
+      const turnIt = h('button.btn.btn-main', { type: 'button', onclick: () => turn() }, 'Turn the card'), knew = h('button.btn.btn-known', { type: 'button', hidden: true, onclick: () => next(true) }, 'I knew it'), again = h('button.btn.btn-again', { type: 'button', hidden: true, onclick: () => next(false) }, 'Practise again');
+      box.replaceChildren(h('div.count-line', null, h('p', null, `${done} of ${R.all.length} done`), R.all.map((x, k) => h('span.mark', { 'aria-hidden': 'true', 'data-mark': k < done ? 'known' : null, 'aria-current': k === done ? 'step' : null }))), card,
+        h('div.card-bar', null, turnIt, knew, again, h('p.card-keys', null, 'Keys: space turns the card, 1 is “I knew it”, 2 is “Practise again”.'), h('button.btn.push', { type: 'button', onclick: stop }, 'Stop')));
+      if (c.pic) for (const [f, p] of [[fig, cover(c.pic, c.hide)], [figBack, c.pic]]) { const b = Board.mount(f, p, { title: f === fig ? 'the picture with an empty place' : 'the full picture', start: 'last' }); if (c.step !== undefined) b.go(c.step, true); f.tabIndex = -1; f.inert = true; f.removeAttribute('aria-label'); }
+      back.inert = true; R.turn = () => { R.turned = true; card.dataset.turned = ''; front.inert = true; back.inert = false; turnIt.hidden = true; knew.hidden = again.hidden = false; $('.card-text', back).focus({ preventScroll: true }); };
+      document.title = `Card ${done + 1} of ${R.all.length} | Flash cards`; $('.card-text', front).focus({ preventScroll: true }); if (box.getBoundingClientRect().top < 0) scrollTo({ top: 0, behavior: 'instant' });
+    }
+    const turn = () => { if (R && R.turn && !R.turned) R.turn(); };
+    function next(ok) { const id = R.ids.shift(); $$('.board', box).forEach(f => f.board && f.board.destroy()); if (!R.first.has(id)) { R.first.add(id); answered(id, ok); if (!ok) R.missed.push(id); } // only the first try decides the day
+      if (!ok) R.ids.splice(Math.min(3, R.ids.length), 0, id); draw(); }
+    function stop() { R = null; box.hidden = true; box.replaceChildren(); $('#setup').hidden = false; document.title = title; tell(); $('[type=submit]', form).disabled ? $('[name=which]:checked', form).focus() : $('[type=submit]', form).focus(); }
+    function result() {
+      const n = R.all.length, good = n - R.missed.length, ids = R.all; box.replaceChildren(h('section.result', null, h('h2.paper-total', { tabindex: '-1' }, `You knew ${good} of ${n}`),
+        h('p.paper-line', null, R.missed.length ? 'These cards come back tomorrow. Read their lessons again:' : 'All of them at the first try. They come back later, so you do not forget them.'),
+        R.missed.length > 0 && h('ul.way-list.missed', null, R.missed.map(id => { const c = S.cards[id]; return h('li', null, h('a.way', { href: c.href }, h('b', null, ...rich(c.front)), h('span', null, 'Lesson: ' + c.title))); })),
+        h('div.ask-bar', { style: 'margin-top:28px' }, h('button.btn.btn-main', { type: 'button', onclick: () => start(mix(ids.slice())) }, 'The same cards again'), h('button.btn', { type: 'button', onclick: stop }, 'Choose other cards')))); R.turn = null; document.title = title; $('.paper-total', box).focus();
+    }
+    const title = document.title; addEventListener('keydown', e => { if (!R || !R.turn || e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === ' ' && !e.target.closest('button,a')) { e.preventDefault(); turn(); } else if (R.turned && (e.key === '1' || e.key === '2')) next(e.key === '1'); });
+  };
 
   // ---------- code exercises ----------
   PAGE.code = () => learn({

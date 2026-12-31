@@ -19,9 +19,10 @@
 <header class="top">
 <a class="brand" href="index.html">Interview Board</a>
 <nav class="top-nav" id="top-nav" aria-label="Main">
+<ul class="nav-learn"><li><a href="learn.html">Learn</a></li></ul>
 <div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: Databases</button><noscript><a href="index.html#topics">Topics</a></noscript>
-<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html" aria-current="page">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
-<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li><li><a href="aws.html">AWS and cloud</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html" aria-current="page">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="cards.html">Flash cards</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
 </nav>
 <button class="theme" type="button" aria-label="Change to dark"></button>
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
@@ -112,7 +113,7 @@
 </article>
 <article class="q" id="db-table-row-column">
 <h2 class="q-title" tabindex="-1" style="outline:0">What are a table, a row and a column?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-basics.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-basics.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-table">Learn it from zero</a></p>
 <figure class="board" data-pic="db-table-row-column"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Table: A table holds one kind of thing: students.</li><li>Row: A row is one student, with all the facts about her.</li><li>Column: A column is one fact, the same for every student.</li><li>The answer: Table: the things. Row: one of them. Column: one fact.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A table holds one kind of thing, such as students. A row is one of them: one student. A column is one fact about all of them, such as the city, and it has a data type. A row is also called a record, and a column a field.</p></section>
@@ -130,7 +131,7 @@
 </article>
 <article class="q" id="db-keys">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between a primary key, a unique key, a foreign key and a composite key?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-constraints.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-constraints.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-table">Learn it from zero</a></p>
 <figure class="board" data-pic="db-keys"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Primary: Primary key: names one row. Never twice, never empty.</li><li>Unique: Unique key: no value twice, here no email twice.</li><li>Foreign: Foreign key: user_id 1 must exist in users.</li><li>Composite: Primary: names a row. Unique: no repeat. Foreign: points. Composite: two columns.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A primary key identifies each row, so it is unique and never NULL. A unique key also refuses the same value twice, but a table can have many. A foreign key points to a row in another table, and that row must exist. A composite key is one key made of two or more columns.</p></section>
@@ -167,7 +168,7 @@
 </article>
 <article class="q" id="db-sql-commands">
 <h2 class="q-title" tabindex="-1" style="outline:0">Which groups of SQL commands are there: DDL, DML, DCL, TCL?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/sql-statements.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/sql-statements.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-select">Learn it from zero</a></p>
 <figure class="board" data-pic="db-sql-commands"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>D for definition: these change the tables themselves.</li><li>M for manipulation: these work with the rows.</li><li>C for control: who may do what.</li><li>Structure, rows, rights, transactions: the four groups.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">DDL changes the structure: CREATE, ALTER, DROP. DML works with the rows: INSERT, UPDATE, DELETE, and often SELECT. DCL gives and takes rights: GRANT and REVOKE. TCL controls transactions: COMMIT and ROLLBACK.</p></section>
@@ -182,7 +183,7 @@ GRANT <b class="k">SELECT</b> <b class="k">ON</b> notes TO report_user;         
 </article>
 <article class="q" id="db-constraints">
 <h2 class="q-title" tabindex="-1" style="outline:0">What are constraints? Which ones do you know?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-constraints.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-constraints.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-table">Learn it from zero</a></p>
 <figure class="board" data-pic="db-constraints"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>This row follows every rule. It is saved.</li><li>The code A1 is already in the table.</li><li>The name is missing.</li><li>The rules are in the table. Wrong rows never get in.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Constraints are rules that the database checks on every insert and update. NOT NULL needs a value, UNIQUE refuses the same value twice, CHECK tests a condition, and a foreign key needs a matching row. Wrong data is refused, even when my app has a bug.</p></section>
@@ -200,7 +201,7 @@ GRANT <b class="k">SELECT</b> <b class="k">ON</b> notes TO report_user;         
 </article>
 <article class="q" id="db-select-order">
 <h2 class="q-title" tabindex="-1" style="outline:0">In which order does a SELECT query run?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/sql-select.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/sql-select.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-select">Learn it from zero</a></p>
 <figure class="board" data-pic="db-select-order"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>FROM: First FROM: take all the rows of the table.</li><li>WHERE: WHERE looks at each row and removes some.</li><li>GROUP BY: GROUP BY puts the rows into groups.</li><li>HAVING: HAVING removes whole groups.</li><li>SELECT: SELECT comes only now. Now the name n exists.</li><li>ORDER BY: ORDER BY can use n, because SELECT is done.</li><li>LIMIT: You write SELECT first, but it runs fifth. LIMIT is last.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Not in the order I write it. First FROM and JOIN collect the rows, WHERE removes some, GROUP BY makes groups and HAVING removes groups. Only then SELECT makes the columns. At the end come ORDER BY and LIMIT. So WHERE cannot use a name that I made in SELECT.</p></section>
@@ -216,7 +217,7 @@ GRANT <b class="k">SELECT</b> <b class="k">ON</b> notes TO report_user;         
 </article>
 <article class="q" id="gen-sql-joins">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between INNER, LEFT, RIGHT and FULL JOIN in SQL?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-table-expressions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-table-expressions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-join">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-sql-joins"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>INNER: INNER JOIN: only the rows that have a partner.</li><li>LEFT: LEFT JOIN: every user, also Chandra without an order.</li><li>RIGHT: RIGHT JOIN: every order, also the desk without a user.</li><li>FULL: FULL JOIN: everything. The last column shows who keeps which row.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">INNER JOIN gives only the rows that match in both tables. LEFT JOIN gives all rows of the left table, with NULL where nothing matches. RIGHT JOIN does the same for the right table. FULL JOIN keeps all rows of both tables.</p></section>
@@ -234,7 +235,7 @@ GRANT <b class="k">SELECT</b> <b class="k">ON</b> notes TO report_user;         
 </article>
 <article class="q" id="db-missing-rows">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you find customers who never placed an order?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-table-expressions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-table-expressions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-join">Learn it from zero</a></p>
 <figure class="board" data-pic="db-missing-rows"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two tables: Look for 1, 2 and 3 in orders. 3 is not there.</li><li>LEFT JOIN: Every customer stays. Chandra gets NULL.</li><li>IS NULL: Keep only the row with NULL: Chandra never ordered.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I use a LEFT JOIN from customers to orders. A customer without an order gets NULL in the order columns. Then I keep only those rows with WHERE orders.id IS NULL. NOT EXISTS gives the same answer.</p></section>
@@ -255,7 +256,7 @@ GRANT <b class="k">SELECT</b> <b class="k">ON</b> notes TO report_user;         
 </article>
 <article class="q" id="db-delete-truncate-drop">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between DELETE, TRUNCATE and DROP?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/truncate-table.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/truncate-table.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-change">Learn it from zero</a></p>
 <figure class="board" data-pic="db-delete-truncate-drop"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>DELETE: DELETE removes the rows that you choose.</li><li>TRUNCATE: TRUNCATE empties the table, in one fast step.</li><li>DROP: Some rows. All rows. The table itself.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">DELETE removes the rows I choose with WHERE. TRUNCATE removes all rows at once. It is faster, and the empty table stays. DROP removes the whole table, with its structure. DELETE can be rolled back in a transaction. In MySQL, TRUNCATE and DROP cannot.</p></section>
@@ -288,7 +289,7 @@ TRUNCATE <b class="k">TABLE</b> users;             <span class="c">-- all rows, 
 </article>
 <article class="q" id="db-null">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is NULL in SQL, and which mistakes do people make with it?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/working-with-null.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 12 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/working-with-null.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-null">Learn it from zero</a></p>
 <figure class="board" data-pic="db-null"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>= NULL: NULL = NULL is not true. It is unknown. So: no rows.</li><li>IS NULL: IS NULL is the right question. It finds Bina.</li><li>COUNT: COUNT(*) counts rows. COUNT(salary) skips NULL.</li><li>AVG: Use IS NULL. COUNT(column) and AVG skip the empty value.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">NULL means that the value is unknown or missing. It is not zero and not an empty text. Comparing with NULL gives NULL, never true, so = NULL finds nothing. I use IS NULL. COUNT of a column and AVG skip NULL values, but COUNT(*) counts every row.</p></section>
@@ -306,7 +307,7 @@ TRUNCATE <b class="k">TABLE</b> users;             <span class="c">-- all rows, 
 </article>
 <article class="q" id="gen-group-having">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does GROUP BY do, and what is the difference between WHERE and HAVING?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-agg.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-agg.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-group">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-group-having"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>FROM: start with all the rows.</li><li>WHERE paid = 1 looks at each row and removes some.</li><li>GROUP BY makes one group for each city.</li><li>WHERE removes rows before. HAVING COUNT(*) &gt; 1 removes groups after.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">GROUP BY puts rows with the same value into one group, so I can count or add each group. WHERE removes single rows before the groups are made. HAVING removes whole groups after that, so it can use COUNT or SUM.</p></section>
@@ -323,7 +324,7 @@ TRUNCATE <b class="k">TABLE</b> users;             <span class="c">-- all rows, 
 </article>
 <article class="q" id="db-relations">
 <h2 class="q-title" tabindex="-1" style="outline:0">What are one-to-one, one-to-many and many-to-many relations? How do you store them?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 14 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-constraints.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 14 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/ddl-constraints.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-table">Learn it from zero</a></p>
 <figure class="board" data-pic="db-relations"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One to one: One user has one profile.</li><li>One to many: One customer, many orders. The order holds the customer id.</li><li>Many to many: Each side has many: a third table holds both ids.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">One-to-many: one customer has many orders, so the order keeps the customer id. Many-to-many: students and courses, so I make a third table with both ids. One-to-one: a user and a profile, so the foreign key is also unique.</p></section>
@@ -339,7 +340,7 @@ TRUNCATE <b class="k">TABLE</b> users;             <span class="c">-- all rows, 
 </article>
 <article class="q" id="db-self-join">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a self join? Give an example.</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 15 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-join.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 15 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-join.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-join">Learn it from zero</a></p>
 <figure class="board" data-pic="db-self-join"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One table: The manager of Bibek is number 1. Who is number 1?</li><li>The same table again: Read the same table a second time, with the name m.</li><li>Join: manager_id 1 meets id 1: the manager is Asha.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A self join is a table joined with itself. I use the same table two times with two short names. Example: employees and their managers are in one table, so I join each employee to the row where id is his manager_id.</p></section>
@@ -372,7 +373,7 @@ id INT GENERATED ALWAYS <b class="k">AS</b> IDENTITY <b class="k">PRIMARY</b> <b
 <article class="q" id="db-nosql-kinds">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does NoSQL mean? Which kinds are there?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 17 of 63</span><a class="src" href="https://aws.amazon.com/nosql/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="db-nosql-kinds"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Document: Document: one object with everything in it, like JSON.</li><li>Key-value: Key-value: very fast, but you must know the key.</li><li>Wide column: Wide column: rows stand together by key, on many servers.</li><li>Graph: Four kinds. Each one is made for one way of reading.</li></ol></figure>
+<figure class="board" data-pic="db-nosql-kinds"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Document: one object with everything in it, like JSON.</li><li>Key-value: very fast, but you must know the key.</li><li>Wide column: rows stand together by key, on many servers.</li><li>Graph: Four kinds. Each one is made for one way of reading.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">NoSQL is a name for databases that do not store data in normal tables with joins. There are four main kinds. Document: MongoDB. Key-value: Redis. Wide column: Cassandra. Graph: Neo4j. Each kind is made for one way of reading the data.</p></section>
 <section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Many people read it as &quot;not only SQL&quot;. It does not mean &quot;no rules&quot;: MongoDB has transactions, and Cassandra has a language that looks like SQL.</p></section>
@@ -398,7 +399,7 @@ db.orders.find({ <span class="s">&quot;items.item&quot;</span>: <span class="s">
 </article>
 <article class="q" id="gen-second-salary">
 <h2 class="q-title" tabindex="-1" style="outline:0">Write SQL to find the second highest salary.</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-limit.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-limit.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-cte">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-second-salary"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two people have the highest salary, 90.</li><li>DISTINCT keeps each salary one time.</li><li>Sort from high to low.</li><li>Skip one (90), take one: 70.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I take each different salary one time with DISTINCT, sort from high to low, skip the first with OFFSET 1 and take one with LIMIT 1. DISTINCT matters, because two people can have the highest salary. For number N, I skip N minus 1.</p></section>
@@ -420,7 +421,7 @@ db.orders.find({ <span class="s">&quot;items.item&quot;</span>: <span class="s">
 </article>
 <article class="q" id="db-subquery-cte">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a subquery, and what is a CTE?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-with.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/queries-with.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-cte">Learn it from zero</a></p>
 <figure class="board" data-pic="db-subquery-cte"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Inside: A query inside a query. The database needs the inner result.</li><li>Inner result: The average salary is 700.</li><li>Outer query: Now: who has more than 700? Asha.</li><li>CTE: WITH gives the inner query a name. Same answer, easier to read.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A subquery is a query inside another query. The inner result is used by the outer one. A CTE does the same, but I write it first, with WITH, and give it a name. It is easier to read, I can use it more than once, and it can be recursive, for example for a tree.</p></section>
@@ -438,7 +439,7 @@ db.orders.find({ <span class="s">&quot;items.item&quot;</span>: <span class="s">
 </article>
 <article class="q" id="db-exists-in">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between IN and EXISTS? Why can NOT IN be dangerous?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/functions-subquery.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/functions-subquery.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-null">Learn it from zero</a></p>
 <figure class="board" data-pic="db-exists-in"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>EXISTS: EXISTS asks: is there at least one order? Asha and Bibek: yes.</li><li>NOT IN: Is 3 different from NULL? Unknown. So Chandra is lost.</li><li>NOT EXISTS: With a NULL in the list, only NOT EXISTS finds Chandra.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">IN compares a value with a list. EXISTS only asks if the subquery finds at least one row, so it can stop at the first match. NOT IN is dangerous when the list has a NULL: then it is never true, and I get no rows. NOT EXISTS does not have this problem.</p></section>
@@ -458,8 +459,8 @@ db.orders.find({ <span class="s">&quot;items.item&quot;</span>: <span class="s">
 </article>
 <article class="q" id="db-window-functions">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a window function? How is it different from GROUP BY?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-window.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="db-window-functions"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Rows: 4 people in 2 teams.</li><li>GROUP BY: GROUP BY: 4 rows become 2. The names are gone.</li><li>OVER: OVER: all 4 rows stay, with the average and a rank.</li></ol></figure>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-window.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-window">Learn it from zero</a></p>
+<figure class="board" data-pic="db-window-functions"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Rows: 4 people in 2 teams.</li><li>GROUP BY: 4 rows become 2. The names are gone.</li><li>OVER: all 4 rows stay, with the average and a rank.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A window function calculates over a group of rows, but keeps every row. GROUP BY makes one row for each group. With OVER I say which rows belong together and in which order. I use it for a rank in each department, a running total, or a comparison with the row before.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">SELECT</b> name, pay,
@@ -474,8 +475,8 @@ db.orders.find({ <span class="s">&quot;items.item&quot;</span>: <span class="s">
 </article>
 <article class="q" id="db-row-number-rank">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between ROW_NUMBER, RANK and DENSE_RANK?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/functions-window.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="db-row-number-rank"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>ROW_NUMBER: Asha and Bibek are equal, but each gets an own number.</li><li>RANK: RANK: both are 1. Place 2 is left out.</li><li>DENSE_RANK: DENSE_RANK: both are 1. The next one is 2.</li><li>The answer: Equal rows: 1 2 3, or 1 1 3, or 1 1 2.</li></ol></figure>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/functions-window.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-window">Learn it from zero</a></p>
+<figure class="board" data-pic="db-row-number-rank"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>ROW_NUMBER: Asha and Bibek are equal, but each gets an own number.</li><li>RANK: both are 1. Place 2 is left out.</li><li>DENSE_RANK: both are 1. The next one is 2.</li><li>The answer: Equal rows: 1 2 3, or 1 1 3, or 1 1 2.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">All three number the rows in an order. They differ when two rows are equal. ROW_NUMBER gives every row its own number. RANK gives equal rows the same number and then leaves a gap: 1, 1, 3. DENSE_RANK also gives the same number, but without a gap: 1, 1, 2.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">SELECT</b> name, points,
@@ -491,7 +492,7 @@ db.orders.find({ <span class="s">&quot;items.item&quot;</span>: <span class="s">
 </article>
 <article class="q" id="db-view">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a view? What is a materialized view?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/sql-creatematerializedview.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/sql-creatematerializedview.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-cte">Learn it from zero</a></p>
 <figure class="board" data-pic="db-view"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Two orders: Both show 500.</li><li>A new order: The view shows 600 at once. The stored result is old.</li><li>REFRESH: After a refresh, the stored result is right too.</li><li>The answer: View: always new. Materialized view: fast, but old until refreshed.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A view is a saved query with a name. It stores no data, so it always shows the newest rows. A materialized view stores the result, so reading is fast, but it is old until I refresh it. I use views to hide a complex query or to show only some columns.</p></section>
@@ -643,7 +644,7 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="gen-transaction">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a database transaction, and why do you need one?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 32 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-transactions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 32 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-transactions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-transaction">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-transaction"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Asha sends 100 to Bibek.</li><li>The first change is done, but not final.</li><li>A crash. Without a transaction, 100 is lost.</li><li>Rollback: all changes go back.</li><li>All or nothing: COMMIT keeps both changes, ROLLBACK keeps none.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A transaction puts several changes into one unit: all of them happen, or none. When I send money, one account goes down and the other goes up. If something fails in the middle, the database rolls back, and no money is lost.</p></section>
@@ -658,7 +659,7 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="db-single-statement">
 <h2 class="q-title" tabindex="-1" style="outline:0">Is a transaction only for more than one query?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-transactions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/tutorial-transactions.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-transaction">Learn it from zero</a></p>
 <figure class="board" data-pic="db-single-statement"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One statement: One UPDATE for three rows. You write no BEGIN.</li><li>An error: The last row breaks the rule: 105 is too high.</li><li>All go back: All three rows go back. One statement is a transaction.</li><li>The answer: One statement: automatic. Several statements: write BEGIN and COMMIT.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">No. One statement alone is already a transaction. If an UPDATE of 3 rows fails at the last row, no row is changed. The database commits by itself after each statement. This is called autocommit. I write BEGIN and COMMIT when two or more statements must succeed or fail together.</p></section>
@@ -674,7 +675,7 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="gen-acid">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does ACID mean?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 34 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/glossary.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 34 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/glossary.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-transaction">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-acid"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Atomic: never only half of it.</li><li>Consistent: a change that breaks a rule is refused.</li><li>Isolated: others do not see your unfinished work.</li><li>Durable: after COMMIT, a crash cannot delete it.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">ACID is four promises of a transaction. Atomic: all changes or none. Consistent: the rules of the database stay true. Isolated: transactions at the same time do not disturb each other. Durable: after the commit, the data is safe, even after a crash. How isolated they are depends on the level, from read uncommitted to serializable.</p></section>
@@ -689,7 +690,7 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="gen-index">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a database index? Why not put one on every column?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 35 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/indexes-intro.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 35 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/indexes-intro.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-index">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-index"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Find id 420. Without an index: read all 900 rows.</li><li>With an index, the ids are sorted in a tree. Start at the top.</li><li>420 is more than 300. The other side is out.</li><li>3 steps, not 900 rows. But each write must change the tree too.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">An index is a sorted copy of a column, usually a tree. The database finds a row in a few steps and does not read the whole table. But every insert and update must also change the index, and it needs space. So I add one only for columns I search, join or sort by.</p></section>
@@ -704,7 +705,7 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="db-btree">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does an index find one row among millions? What is a B-tree?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/btree.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 36 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/btree.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-index">Learn it from zero</a></p>
 <figure class="board" data-pic="db-btree"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Top page: 57 is between 30 and 60. Take the middle way.</li><li>Next page: 57 is more than 50. Take the last way.</li><li>Bottom page: 3 pages read, not millions of rows. Here is the row.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A B-tree is a wide, flat, sorted tree. Each page holds many keys, so even millions of rows need only a few steps from the top to the bottom. The bottom pages hold the sorted keys with a pointer to the row. They are linked, so ranges and ORDER BY are fast too.</p></section>
@@ -748,7 +749,7 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="db-index-not-used">
 <h2 class="q-title" tabindex="-1" style="outline:0">You have an index, but the database does not use it. Why?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/mysql-indexes.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 39 of 63</span><a class="src" href="https://dev.mysql.com/doc/refman/9.7/en/mysql-indexes.html" rel="noopener noreferrer" target="_blank">dev.mysql.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-index">Learn it from zero</a></p>
 <figure class="board" data-pic="db-index-not-used"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Function: The index is sorted by email, not by LOWER(email).</li><li>% first: A phone book does not help when you know only the end.</li><li>Date: Leave the column alone. Put the work on the other side.</li><li>Too many rows: Leave the column alone, know the start, ask for few rows.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Common reasons: I use a function on the column, such as LOWER(email). The text search starts with a percent sign. The types do not fit. I ask for the second column of a composite index only. Or the query needs a large part of the table, and then reading everything is faster.</p></section>
@@ -763,8 +764,8 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="db-explain">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does EXPLAIN do, and what do you look for?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 40 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/using-explain.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="db-explain"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Ask: EXPLAIN shows how the query will run. It is a plan.</li><li>Seq Scan: Seq Scan: every row is read, to find only 3.</li><li>Index Scan: Look for the big scan. After an index: 3 rows, not all.</li></ol></figure>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 40 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/using-explain.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-index">Learn it from zero</a></p>
+<figure class="board" data-pic="db-explain"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Ask: EXPLAIN shows how the query will run. It is a plan.</li><li>Seq Scan: every row is read, to find only 3.</li><li>Index Scan: Look for the big scan. After an index: 3 rows, not all.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">EXPLAIN shows the plan: how the database will run my query. I look for a full scan of a big table, for a wrong guess of the number of rows, and for expensive sorts. EXPLAIN ANALYZE really runs the query and shows the real time. Then I add an index and compare.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">EXPLAIN</b> <b class="k">ANALYZE</b>
@@ -782,7 +783,7 @@ CALL archive_orders(<span class="s">&#39;2026-01-01&#39;</span>);</code></pre></
 </article>
 <article class="q" id="gen-orm">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is an ORM? What is good and bad about it?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 41 of 63</span><a class="src" href="https://docs.sqlalchemy.org/en/20/orm/quickstart.html" rel="noopener noreferrer" target="_blank">docs.sqlalchemy.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 41 of 63</span><a class="src" href="https://docs.sqlalchemy.org/en/20/orm/quickstart.html" rel="noopener noreferrer" target="_blank">docs.sqlalchemy.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-database">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-orm"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You ask for an object. The ORM writes the SELECT.</li><li>You change a field. The ORM writes the UPDATE.</li><li>One query for ten users, then one more for each user.</li><li>Less code, but look at the SQL. For hard queries, write it yourself.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">An ORM lets me use database rows as objects. I write code in my own language, and it writes the SQL. Good: less code, and values are sent in a safe way. Bad: I do not see the SQL, so a simple loop can send many slow queries. For a hard report I write SQL.</p></section>
@@ -807,7 +808,7 @@ stmt = select(User).options(selectinload(User.orders)).limit(10)
 </article>
 <article class="q" id="db-sql-injection">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is SQL injection, and how do you stop it?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 42 of 63</span><a class="src" href="https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html" rel="noopener noreferrer" target="_blank">cheatsheetseries.owasp.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 42 of 63</span><a class="src" href="https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html" rel="noopener noreferrer" target="_blank">cheatsheetseries.owasp.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-change">Learn it from zero</a></p>
 <figure class="board" data-pic="db-sql-injection"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Joined text: The input becomes a part of the SQL.</li><li>The attack: &#39;1&#39;=&#39;1&#39; is always true. The attacker sees every user.</li><li>Parameter: With a parameter, the same input is only a strange name.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">SQL injection happens when I build a query by joining text with user input. Then the user can write SQL, and the database runs it. I stop it with parameters: the query and the values are sent separately, so the input is always a value, never a command. An ORM does this for me.</p></section>
@@ -851,7 +852,7 @@ db.execute(<span class="s">&quot;SELECT * FROM users WHERE name = ?&quot;</span>
 </article>
 <article class="q" id="gen-sql-nosql">
 <h2 class="q-title" tabindex="-1" style="outline:0">When do you choose SQL, and when NoSQL?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 45 of 63</span><a class="src" href="https://aws.amazon.com/compare/the-difference-between-relational-and-non-relational-databases/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 45 of 63</span><a class="src" href="https://aws.amazon.com/compare/the-difference-between-relational-and-non-relational-databases/" rel="noopener noreferrer" target="_blank">aws.amazon.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-aws.html#learn-aws-databases">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-sql-nosql"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>SQL: tables. NoSQL: documents, key and value, or graphs.</li><li>SQL checks the shape of each row. NoSQL is more free.</li><li>SQL connects tables. In NoSQL you often store things together.</li><li>NoSQL databases are often made to run on many servers.</li><li>Connected and exact: SQL. Very many simple reads: NoSQL.</li><li>Many projects use both: PostgreSQL for data, Redis as a cache.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I choose SQL when the data has clear connections and must be exactly right, such as orders and payments. I choose NoSQL when the shape of the data changes often, or when I need very many simple reads and writes on many servers.</p></section>
@@ -863,7 +864,7 @@ db.execute(<span class="s">&quot;SELECT * FROM users WHERE name = ?&quot;</span>
 <article class="q" id="db-mongodb-postgresql">
 <h2 class="q-title" tabindex="-1" style="outline:0">MongoDB or PostgreSQL: what is good and bad about each? When does MongoDB become slow?</h2>
 <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 46 of 63</span><a class="src" href="https://www.mongodb.com/docs/manual/data-modeling/design-antipatterns/" rel="noopener noreferrer" target="_blank">mongodb.com<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="db-mongodb-postgresql"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>PostgreSQL: PostgreSQL: connected data, checked by the database.</li><li>MongoDB: MongoDB: a whole object in one document.</li><li>The answer: PostgreSQL: connected data. MongoDB: whole objects, but slow in these four cases.</li></ol></figure>
+<figure class="board" data-pic="db-mongodb-postgresql"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>PostgreSQL: connected data, checked by the database.</li><li>MongoDB: a whole object in one document.</li><li>The answer: PostgreSQL: connected data. MongoDB: whole objects, but slow in these four cases.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">PostgreSQL has tables, joins and foreign keys, so connected data stays correct. But a new column means a change of the table. MongoDB keeps a whole object in one document, and it can split data over many servers. But it has no foreign keys. It becomes slow without an index, with many lookups, or when documents grow without an end.</p></section>
 <section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Do not say that MongoDB has no joins or no transactions. It has $lookup and transactions, but one document is the cheaper way. PostgreSQL can also store JSON documents, in a JSONB column.</p></section>
@@ -915,7 +916,7 @@ sqlite3 shop.db <span class="s">&quot;.backup shop-copy.db&quot;</span></code></
 </article>
 <article class="q" id="db-vector-search">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is vector search, and do you need a special database for it?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 49 of 63</span><a class="src" href="https://github.com/pgvector/pgvector" rel="noopener noreferrer" target="_blank">github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 49 of 63</span><a class="src" href="https://github.com/pgvector/pgvector" rel="noopener noreferrer" target="_blank">github.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-rag.html#learn-rag-nearest">Learn it from zero</a></p>
 <figure class="board" data-pic="db-vector-search"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Points: Each text is a point. Similar meaning means close together.</li><li>Question: The search text becomes a point too.</li><li>Nearest: Take the nearest points. No word is the same, the meaning is.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A model turns a text into a list of numbers, called an embedding. Texts with a similar meaning get numbers that are close. Vector search finds the nearest ones, so &quot;cheap phone&quot; also finds &quot;budget mobile&quot;. I do not always need a new database: PostgreSQL can do it with the pgvector extension.</p></section>
@@ -952,7 +953,7 @@ sqlite3 shop.db <span class="s">&quot;.backup shop-copy.db&quot;</span></code></
 </article>
 <article class="q" id="db-join-algorithms">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does a database run a join? What are nested loop, hash join and merge join?</h2>
-<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 51 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/planner-optimizer.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 51 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/planner-optimizer.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-join">Learn it from zero</a></p>
 <figure class="board" data-pic="db-join-algorithms"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Nested loop: Take row 1, search all of the other table. Then row 2.</li><li>Hash join: Build a table of boxes once. Then each row jumps to its box.</li><li>Merge join: Few rows: loop. Big: hash. Sorted: merge. The planner chooses.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">There are three ways. A nested loop takes each row of one table and looks for partners in the other, which is good for few rows and an index. A hash join puts the smaller table into a hash table and looks up each row, good for big tables without order. A merge join walks through two sorted lists together.</p></section>
@@ -979,7 +980,7 @@ sqlite3 shop.db <span class="s">&quot;.backup shop-copy.db&quot;</span></code></
 </article>
 <article class="q" id="gen-isolation">
 <h2 class="q-title" tabindex="-1" style="outline:0">What are the isolation levels of a transaction?</h2>
-<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 53 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/transaction-iso.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 53 of 63</span><a class="src" href="https://www.postgresql.org/docs/current/transaction-iso.html" rel="noopener noreferrer" target="_blank">postgresql.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-sql.html#learn-sql-transaction">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-isolation"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The weakest level: you can see changes that may be undone.</li><li>Only finished data. This is the normal level in PostgreSQL.</li><li>Read a row two times: it is the same both times.</li><li>SQL standard. Serializable: as if they ran one after another.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">They say how much a transaction sees of others that run at the same time. Read committed never shows data that is not committed. Repeatable read also keeps the rows I have read the same. Serializable acts as if they ran one after another, but I must be ready to try again.</p></section>

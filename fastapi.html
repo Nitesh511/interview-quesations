@@ -19,9 +19,10 @@
 <header class="top">
 <a class="brand" href="index.html">Interview Board</a>
 <nav class="top-nav" id="top-nav" aria-label="Main">
+<ul class="nav-learn"><li><a href="learn.html">Learn</a></li></ul>
 <div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: FastAPI</button><noscript><a href="index.html#topics">Topics</a></noscript>
-<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html" aria-current="page">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
-<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html" aria-current="page">FastAPI</a></li><li><a href="aws.html">AWS and cloud</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="cards.html">Flash cards</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
 </nav>
 <button class="theme" type="button" aria-label="Change to dark"></button>
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
@@ -78,7 +79,7 @@
 <div class="q-view">
 <article class="q" id="fa-what">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is FastAPI, and why would you choose it?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 40</span><a class="src" href="https://fastapi.tiangolo.com/features/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 1 of 40</span><a class="src" href="https://fastapi.tiangolo.com/features/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-first">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-what"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One line connects the address with your function.</li><li>From the types FastAPI checks and converts the input.</li><li>The same types make the documentation.</li><li>You write types once. FastAPI does the rest.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">FastAPI is a Python framework for building APIs. I write a normal function with type hints. From these types FastAPI checks the input, converts it, turns the answer into JSON, and makes the documentation at /docs. So I write less code and get fewer bugs.</p></section>
@@ -99,7 +100,7 @@ app = FastAPI()
 </article>
 <article class="q" id="fa-vs-django-flask">
 <h2 class="q-title" tabindex="-1" style="outline:0">FastAPI, Django or Flask: what is the difference, and when do you use which?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 40</span><a class="src" href="https://fastapi.tiangolo.com/alternatives/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 40</span><a class="src" href="https://fastapi.tiangolo.com/alternatives/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-first">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-vs-django-flask"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Choose by what you build.</li><li>Django uses forms or serializers instead.</li><li>The others need an extra package for this.</li><li>With FastAPI you add SQLAlchemy or SQLModel.</li><li>The admin page is a big reason for Django.</li><li>FastAPI was built on async from the start.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">FastAPI is made for APIs: checks, docs and async are built in. Django is made for full websites and comes with a database layer, login and an admin page. Flask is small, and you add the parts yourself. For an API or an AI service I take FastAPI; for a shop with an admin page, Django.</p></section>
@@ -110,7 +111,7 @@ app = FastAPI()
 </article>
 <article class="q" id="fa-params">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does FastAPI know what is a path, a query and a body parameter?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body/#request-body-path-query-parameters" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body/#request-body-path-query-parameters" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-params">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-params"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>One request brings three pieces of data.</li><li>item_id is also in the path, so it comes from the path.</li><li>q is a simple type and not in the path: query.</li><li>item is a Pydantic model: JSON body.</li><li>In the path: path. Simple type: query. Model: body.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It looks at the function. A name that is also in the path is a path parameter. A simple type such as int or str that is not in the path is a query parameter. A Pydantic model comes from the JSON body. A parameter with a default value is optional.</p></section>
@@ -132,7 +133,7 @@ app = FastAPI()
 </article>
 <article class="q" id="fa-pydantic">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does FastAPI check input data? What does Pydantic do?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body-fields/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body-fields/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-python.html#learn-py-hints">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-pydantic"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The name fits the rule.</li><li>Text &quot;2.5&quot; is converted to a number.</li><li>Good data reaches your function. Bad data gets a 422 error.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I describe the data as a Pydantic model: a class with typed fields and rules. Before my function runs, Pydantic checks the JSON and converts values, for example &quot;2.5&quot; to a number. If something is wrong, the client gets a 422 answer that names the field, and my function does not run.</p></section>
@@ -153,7 +154,7 @@ app = FastAPI()
 </article>
 <article class="q" id="fa-response-model">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is a response model, and why is it important?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/response-model/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 5 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/response-model/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-response">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-response-model"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The database object has everything, also the password hash.</li><li>id is in the model, so it goes out.</li><li>name too.</li><li>The password is not in the model, so it never leaves the server.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It is a Pydantic model for the answer. FastAPI sends only the fields of this model. So a password hash that is in the database object does not go to the client by mistake. The model is also shown in the docs.</p></section>
@@ -176,7 +177,7 @@ app = FastAPI()
 </article>
 <article class="q" id="fa-status-codes">
 <h2 class="q-title" tabindex="-1" style="outline:0">Which status codes should your API return?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/response-status-code/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 6 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/response-status-code/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-http">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-status-codes"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>2xx: it worked.</li><li>204 has no body.</li><li>4xx: the client must change something.</li><li>You raise 404 yourself.</li><li>422 comes from FastAPI by itself.</li><li>5xx: you must fix something.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">200 for a normal answer, 201 when something was created, and 204 for success with no content. 4xx means the client made a mistake: 401 not logged in, 403 not allowed, 404 not found, 422 wrong data. 500 means my code has a bug.</p></section>
@@ -196,7 +197,7 @@ app = FastAPI()
 </article>
 <article class="q" id="fa-401-403">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between authentication and authorization, and between 401 and 403?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 40</span><a class="src" href="https://fastapi.tiangolo.com/how-to/authentication-error-status-code/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 40</span><a class="src" href="https://fastapi.tiangolo.com/how-to/authentication-error-status-code/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-login">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-401-403"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A request to a protected address.</li><li>Authentication. No valid token: stop with 401.</li><li>Authorization. Known user without the right: stop with 403.</li><li>401: I do not know you. 403: I know you, but no.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Authentication asks: who are you? If the token is missing or wrong, the answer is 401. Authorization asks: may you do this? If I know the user but the user has no right, the answer is 403. In FastAPI both checks are usually dependencies.</p></section>
@@ -220,7 +221,7 @@ app = FastAPI()
 </article>
 <article class="q" id="fa-why-fast">
 <h2 class="q-title" tabindex="-1" style="outline:0">Why is FastAPI fast? What is it built on?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 40</span><a class="src" href="https://fastapi.tiangolo.com/benchmarks/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 40</span><a class="src" href="https://fastapi.tiangolo.com/benchmarks/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-first">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-why-fast"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Uvicorn is the server. It takes the request from the network.</li><li>Starlette does the web part: routes, middleware, WebSockets.</li><li>FastAPI adds types. Pydantic checks data, with a Rust core.</li><li>Then your function runs.</li><li>Light, async layers. Waiting requests do not block the others.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">FastAPI stands on Starlette, a light async web framework, and Pydantic, whose core is written in Rust. Uvicorn is the server. While one request waits for the database, the same process can handle other requests. This matters more than the pure speed of the code.</p></section>
@@ -239,7 +240,7 @@ uvicorn main:app --workers 4</code></pre></section>
 </article>
 <article class="q" id="fa-asgi-wsgi">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between WSGI and ASGI?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/manually/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 9 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/manually/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-way">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-asgi-wsgi"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Three requests come. Each one waits for the database.</li><li>ASGI starts the next one during the waiting. All are done.</li><li>WSGI: one after the other. ASGI: many at a time.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both are rules for how a Python server talks to a Python app. WSGI is the old one: one worker handles one request at a time, start to end. ASGI is async: one worker can handle many requests while they wait, and it supports WebSockets. FastAPI uses ASGI; Flask uses WSGI.</p></section>
@@ -284,7 +285,7 @@ app.include_router(router)</code></pre></section>
 </article>
 <article class="q" id="fa-settings">
 <h2 class="q-title" tabindex="-1" style="outline:0">Where do you keep settings and secret keys?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/settings/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/settings/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-live">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-settings"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The values live outside the code.</li><li>The class says which values you need, with types.</li><li>Text is converted: &quot;1&quot; becomes True.</li><li>Keys stay out of the code. A missing value stops the start.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">In environment variables, never in the code. pydantic-settings reads them into a class with types. I read them when the app starts, so a missing or wrong value stops it at once. On my computer I use a .env file that is not in git. The endpoint gets the settings as a dependency.</p></section>
@@ -309,7 +310,7 @@ SettingsDep = Annotated[Settings, Depends(get_settings)]</code></pre></section>
 </article>
 <article class="q" id="fa-request-path">
 <h2 class="q-title" tabindex="-1" style="outline:0">What happens with a request inside FastAPI, from start to answer?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 12 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/middleware/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 12 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/middleware/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-way">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-request-path"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The server receives the request.</li><li>Middleware sees every request first.</li><li>The router looks for method and path. Nothing found: 404.</li><li>Dependencies run, input is checked. Wrong input: 422.</li><li>Only now your function runs.</li><li>The answer is filtered and becomes JSON.</li><li>In: all steps in this order. Out: back through the middleware.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Uvicorn receives it and calls the app. It goes through the middleware, then the router finds the right function. FastAPI runs the dependencies and checks the input. Then my function runs. The answer is filtered by the response model, turned into JSON, and goes back through the middleware.</p></section>
@@ -320,7 +321,7 @@ SettingsDep = Annotated[Settings, Depends(get_settings)]</code></pre></section>
 </article>
 <article class="q" id="fa-pydantic-v2">
 <h2 class="q-title" tabindex="-1" style="outline:0">What changed between Pydantic version 1 and version 2?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 13 of 40</span><a class="src" href="https://docs.pydantic.dev/latest/migration/" rel="noopener noreferrer" target="_blank">docs.pydantic.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 13 of 40</span><a class="src" href="https://docs.pydantic.dev/latest/migration/" rel="noopener noreferrer" target="_blank">docs.pydantic.dev<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-pydantic">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-pydantic-v2"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Methods of a model now start with model_.</li><li>The same for JSON.</li><li>validate instead of parse.</li><li>There is also @model_validator for several fields.</li><li>model_config = ConfigDict(...).</li><li>For objects from SQLAlchemy.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">The core was written again in Rust, so it is much faster, and the methods got new names that start with model_. For example dict() is now model_dump(), and parse_obj() is model_validate(). @validator became @field_validator, and class Config became model_config. FastAPI now needs version 2.</p></section>
@@ -344,7 +345,7 @@ print(user.model_dump())
 </article>
 <article class="q" id="fa-patch">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between PUT and PATCH? How do you update only some fields?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 14 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body-updates/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 14 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/body-updates/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-params">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-patch"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The client sends only the new price.</li><li>PUT replaces everything. What was not sent is lost.</li><li>PATCH, but wrong: the name that was not sent becomes None.</li><li>PUT replaces everything. PATCH with exclude_unset changes only what was sent.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">PUT replaces the whole object. PATCH changes only the fields that were sent. In FastAPI all fields of the update model are optional, and I call model_dump(exclude_unset=True). It returns only the fields that the client really sent, so the others are not replaced by None.</p></section>
@@ -364,7 +365,7 @@ print(user.model_dump())
 </article>
 <article class="q" id="fa-depends">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does dependency injection work in FastAPI? Why is it useful?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 15 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/dependencies/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 15 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/dependencies/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-depends">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-depends"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The endpoint says what it needs. It does not create it.</li><li>It needs a user, the settings and a database session.</li><li>get_user needs a token first. So that runs before it.</li><li>FastAPI runs all of them from the bottom to the top.</li><li>You ask, FastAPI delivers. In tests you replace any part.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I write a function that gives something, for example the current user, and ask for it with Depends. FastAPI runs it before the endpoint and passes the result in. A dependency can need other ones. The same one runs only once per request. In tests I can replace it.</p></section>
@@ -389,7 +390,7 @@ Page = Annotated[dict, Depends(page)]
 </article>
 <article class="q" id="fa-yield">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does a dependency with yield do? When does the code after yield run?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 16 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/#early-exit-and-scope" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 16 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/#early-exit-and-scope" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-depends">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-yield"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Before yield: open the session.</li><li>The endpoint works with it.</li><li>function: closed before the answer is sent.</li><li>request, the normal way: closed after the answer was sent.</li><li>function: before the answer. request: after it. lifespan: when the app stops.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Code before yield prepares something, for example a database session. The endpoint uses it. Code after yield cleans up, also after an error. By default it runs after the answer was sent. With scope=&quot;function&quot; it runs before that, and with scope=&quot;lifespan&quot; only when the app stops.</p></section>
@@ -411,7 +412,7 @@ DB = Annotated[Session, Depends(get_db)]</code></pre></section>
 </article>
 <article class="q" id="fa-async-def">
 <h2 class="q-title" tabindex="-1" style="outline:0">When do you write async def, and when a normal def?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 17 of 40</span><a class="src" href="https://fastapi.tiangolo.com/async/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 17 of 40</span><a class="src" href="https://fastapi.tiangolo.com/async/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-async">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-async-def"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Three requests come. Each one needs 3 seconds of waiting.</li><li>def and await: all three are done.</li><li>Blocking code in async def: one after the other.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">async def runs in the event loop, so it must never block: I use it with libraries that have await. A normal def runs in a thread pool, so blocking code is safe there. The worst case is async def with blocking code: then all other requests have to wait.</p></section>
@@ -452,7 +453,7 @@ DB = Annotated[Session, Depends(get_db)]</code></pre></section>
 </article>
 <article class="q" id="fa-middleware">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is middleware, and in which order does it run?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/middleware/#multiple-middleware-execution-order" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/middleware/#multiple-middleware-execution-order" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-way">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-middleware"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>In: the outer one runs first. It was added last.</li><li>In: then the inner one.</li><li>Then your function makes the answer.</li><li>Out: the answer goes through A first.</li><li>In: B, A, function. Out: A, B. Like the layers of an onion.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Middleware is code around every request. It sees the request on the way in and the response on the way out. I use it for logging, timing and request ids. The middleware that was added last is the outer one: it runs first on the way in and last on the way out.</p></section>
@@ -470,7 +471,7 @@ DB = Annotated[Session, Depends(get_db)]</code></pre></section>
 </article>
 <article class="q" id="fa-cors">
 <h2 class="q-title" tabindex="-1" style="outline:0">The front end gets a CORS error. What is it, and how do you fix it in FastAPI?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/cors/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 20 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/cors/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-errors">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-cors"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The page and the API have different addresses.</li><li>For PUT or JSON the browser asks first, with OPTIONS.</li><li>CORSMiddleware answers with the allowed address.</li><li>The server makes the list. The browser obeys it.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A browser does not let a page read data from another origin, unless the server allows it. The origin is protocol, domain and port. I add CORSMiddleware with the exact address of the front end in allow_origins. The browser reads this from the response headers.</p></section>
@@ -490,7 +491,7 @@ app.add_middleware(
 </article>
 <article class="q" id="fa-errors">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you handle errors in FastAPI?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/handling-errors/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 21 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/handling-errors/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-errors">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-errors"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>You raise it, FastAPI makes the answer.</li><li>Wrong input: your function does not even run.</li><li>Your own error: one handler for the whole app.</li><li>Expected errors get a clear code. Bugs become 500.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">For expected errors I raise HTTPException with a status code. My business code raises its own exceptions, such as OutOfStock, and one exception handler turns them into an answer. FastAPI makes 422 for wrong input by itself. Everything else becomes a 500, which I write to the log.</p></section>
@@ -513,7 +514,7 @@ app.add_middleware(
 </article>
 <article class="q" id="fa-jwt">
 <h2 class="q-title" tabindex="-1" style="outline:0">How does login with OAuth2 and JWT work in FastAPI?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-login">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-jwt"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The user logs in one time.</li><li>FastAPI compares the password with the Argon2 hash.</li><li>It signs a token with the user id and an end time.</li><li>Every request brings the token. FastAPI checks it.</li><li>One login, then a signed token. Wrong or old token: 401.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">The user sends name and password once. I compare the password with the stored hash, then return a signed token with the user id and a short expiry time. The client sends this token with every request. A dependency checks signature and time, and gives the user to the endpoint.</p></section>
@@ -537,7 +538,7 @@ app.add_middleware(
 </article>
 <article class="q" id="fa-db-session">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you handle database connections when many people use the API?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/sql-databases/#create-a-session-dependency" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 23 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/sql-databases/#create-a-session-dependency" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-depends">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-db-session"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The app starts with one engine. It keeps connections open.</li><li>Request 1 opens a session and borrows a connection.</li><li>Request 2 takes the other one. Request 3 has to wait.</li><li>Request 1 ends and gives it back. Request 3 can start.</li><li>One pool for the app. One session for each request.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">One engine for the whole app. It holds a pool of open connections. Each request gets its own session from a dependency with yield, takes a connection from the pool, and gives it back at the end. I never share one session between requests.</p></section>
@@ -562,7 +563,7 @@ SessionDep = Annotated[Session, Depends(get_session)]
 </article>
 <article class="q" id="fa-migrations">
 <h2 class="q-title" tabindex="-1" style="outline:0">What are database migrations? How do you add a column in production?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 40</span><a class="src" href="https://alembic.sqlalchemy.org/en/latest/tutorial.html" rel="noopener noreferrer" target="_blank">alembic.sqlalchemy.org<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 24 of 40</span><a class="src" href="https://alembic.sqlalchemy.org/en/latest/tutorial.html" rel="noopener noreferrer" target="_blank">alembic.sqlalchemy.org<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-database">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-migrations"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Model and table are the same.</li><li>You add a field to the model. The table does not know it.</li><li>Alembic compares both and writes a file. You read it.</li><li>upgrade changes the table. The data stays.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">A migration is a small file that changes the tables step by step, and it is in git. With Alembic I change the model, let it create the migration, read the file, and run upgrade before the new version of the app starts. create_all only creates missing tables; it never changes one.</p></section>
@@ -581,7 +582,7 @@ alembic downgrade -1</code></pre></section>
 </article>
 <article class="q" id="fa-pagination">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you return a long list page by page? What do you do with wrong values?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/query-params-str-validations/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/query-params-str-validations/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-params">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-pagination"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>The first page is fast in both ways.</li><li>A late page with offset: the database reads everything before it.</li><li>A cursor starts at the last id. Every page is fast.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With limit and offset as query parameters. Query(ge=1, le=100) stops wrong values with a 422, so nobody can ask for a million rows. Offset gets slow on late pages, because the database reads and drops all earlier rows. For big tables I use a cursor: give me 20 rows after id 5000.</p></section>
@@ -604,7 +605,7 @@ alembic downgrade -1</code></pre></section>
 </article>
 <article class="q" id="fa-testing">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you test a FastAPI app without the real database?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/testing-dependencies/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 40</span><a class="src" href="https://fastapi.tiangolo.com/advanced/testing-dependencies/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-tests">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-testing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Normally the endpoint gets the real database.</li><li>The test writes a replacement into this dict.</li><li>Same endpoint, same code, but a test database.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With pytest and TestClient, which calls the app directly, without a running server. In app.dependency_overrides I replace get_db with a function that gives a test database. The endpoint does not notice it. After the test I clear the overrides.</p></section>
@@ -651,7 +652,7 @@ Model = Annotated[dict, Depends(load_model, scope=<span class="s">&quot;lifespan
 </article>
 <article class="q" id="fa-upload">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you accept a file upload? What is the difference between bytes and UploadFile?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/request-files/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 28 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/request-files/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-rag.html#learn-rag-load">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-upload"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>A user uploads a big file.</li><li>With bytes everything goes into memory. Ten users: 5 GB.</li><li>bytes: all in memory. UploadFile: the big part goes to disk.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With bytes the whole file is in memory. With UploadFile only the first megabyte stays in memory; the rest goes to a temporary file on disk, so big files are safe. UploadFile also gives name, type and size. I set a size limit and never trust the file name.</p></section>
@@ -672,7 +673,7 @@ Model = Annotated[dict, Depends(load_model, scope=<span class="s">&quot;lifespan
 </article>
 <article class="q" id="fa-stream">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you send an answer piece by piece, for example text from an AI model?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/server-sent-events/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 29 of 40</span><a class="src" href="https://fastapi.tiangolo.com/tutorial/server-sent-events/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-live">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-stream"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>With streaming the user already reads the first words.</li><li>Each new part is sent at once.</li><li>Same total time, but the first words come much earlier.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With streaming. The endpoint uses yield instead of return, and each piece is sent at once. For a browser I use server-sent events with EventSourceResponse. The user sees the first words early, and the server does not keep the whole answer in memory.</p></section>
@@ -741,7 +742,7 @@ Mine = Annotated[Todo, Depends(my_todo)]  <span class="c"># also for DELETE</spa
 </article>
 <article class="q" id="fa-many-users">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you keep an API fast and safe when many people use it?</h2>
-<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 32 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/concepts/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 32 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/concepts/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-async">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-many-users"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Many users come. One worker, big queries, no checks.</li><li>Measure. Often the database is slow: add an index and small pages.</li><li>Redis: a cache, a queue for slow jobs, a limit for each user.</li><li>API: more workers. Each one checks the login and the input.</li><li>Every place does one thing for speed and one thing for safety.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I measure first and fix the slowest part. For speed: an index and small pages in the database, a cache, slow jobs in a queue, and then more workers. For safety: HTTPS, a login check on every private endpoint, checked input, queries with parameters, and a limit for each user.</p></section>
@@ -786,7 +787,7 @@ query = select(Author).options(selectinload(Author.books))
 </article>
 <article class="q" id="fa-workers">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you run FastAPI in production? How many workers do you need?</h2>
-<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 34 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/docker/#one-process-per-container" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 34 of 40</span><a class="src" href="https://fastapi.tiangolo.com/deployment/docker/#one-process-per-container" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-fastapi.html#learn-fa-live">Learn it from zero</a></p>
 <figure class="board" data-pic="fa-workers"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Users reach only the proxy. It does HTTPS.</li><li>Each worker is a process of its own, on its own core.</li><li>A counter in memory is wrong: each worker has its own.</li><li>About one worker per core. Shared data lives outside.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With fastapi run behind a proxy that does HTTPS. One worker is one process and uses one CPU core, so on one server I start about one worker per core. In Kubernetes I run one process per container and add containers. Workers share no memory, so shared data goes to Redis or the database.</p></section>

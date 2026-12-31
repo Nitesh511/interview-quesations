@@ -19,9 +19,10 @@
 <header class="top">
 <a class="brand" href="index.html">Interview Board</a>
 <nav class="top-nav" id="top-nav" aria-label="Main">
+<ul class="nav-learn"><li><a href="learn.html">Learn</a></li></ul>
 <div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups" data-here>Topic: CSS</button><noscript><a href="index.html#topics">Topics</a></noscript>
-<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html" aria-current="page">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
-<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
+<div class="nav-groups" id="nav-groups"><div><h3>Front end</h3><ul><li><a href="html.html">HTML</a></li><li><a href="css.html" aria-current="page">CSS</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="typescript.html">TypeScript</a></li><li><a href="react.html">React</a></li><li><a href="nextjs.html">Next.js</a></li></ul></div><div><h3>Back end</h3><ul><li><a href="python.html">Python</a></li><li><a href="fastapi.html">FastAPI</a></li><li><a href="aws.html">AWS and cloud</a></li></ul></div><div><h3>Data and AI</h3><ul><li><a href="databases.html">Databases</a></li><li><a href="datascience.html">Data Science</a></li><li><a href="machinelearning.html">Machine Learning</a></li><li><a href="ai.html">AI</a></li></ul></div><div><h3>Every interview</h3><ul><li><a href="general.html">General</a></li></ul></div></div></div>
+<div class="nav-practise"><h2>Practise</h2><ul><li><a href="practice.html">Mock interview</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="cards.html">Flash cards</a></li><li><a href="code.html">Code</a></li><li><a href="asked.html">Really asked</a></li><li><a href="pictures.html">Pictures</a></li></ul></div>
 </nav>
 <button class="theme" type="button" aria-label="Change to dark"></button>
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top-nav"></button>
@@ -100,7 +101,7 @@
 <article class="q" id="css-box-sizing">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does box-sizing: border-box do?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 2 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-box-sizing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>content-box: Normal: padding and border are added. The box is too wide.</li><li>border-box: border-box: padding and border go inside. The box is 200px.</li><li>Both: Same width, same padding, same border. Only border-box keeps 200px.</li></ol></figure>
+<figure class="board" data-pic="css-box-sizing"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>content-box: Normal: padding and border are added. The box is too wide.</li><li>border-box: padding and border go inside. The box is 200px.</li><li>Both: Same width, same padding, same border. Only border-box keeps 200px.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Normally width is only the content, and padding and border are added to it. So a box of 200 pixels can become 250 pixels wide. With border-box the width includes padding and border, so the box stays exactly as wide as I wrote. Most projects set it for all elements.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">*, *::before, *::after </b>{
@@ -114,7 +115,7 @@
 <article class="q" id="css-display">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between block, inline, inline-block and none?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 3 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/display" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-display"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>block: block: each box takes its own line.</li><li>inline: inline: like a word. Width and height do nothing.</li><li>inline-block: inline-block: in the line, but with your width and height.</li><li>none: none: the element is gone and takes no space.</li></ol></figure>
+<figure class="board" data-pic="css-display"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>block: each box takes its own line.</li><li>inline: like a word. Width and height do nothing.</li><li>inline-block: in the line, but with your width and height.</li><li>none: the element is gone and takes no space.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">block takes a full line. inline stays in the text, and width and height do nothing. inline-block stays in the text too, but width and height work. none removes the element completely, so it takes no space.</p></section>
 <section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">display: flex and display: grid are different: they change how the children are placed. From outside, the container itself is still a block.</p></section>
@@ -125,7 +126,7 @@
 <article class="q" id="css-position">
 <h2 class="q-title" tabindex="-1" style="outline:0">What are the values of position?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 4 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-position"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>static: static: the normal place, one after the other.</li><li>relative: relative: it moves, but its old space stays empty.</li><li>absolute: absolute: out of the flow. The next box moves up.</li><li>fixed: fixed: the page scrolls, the box stays on the screen.</li><li>sticky: sticky: it scrolls first, then it sticks at the top.</li></ol></figure>
+<figure class="board" data-pic="css-position"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>static: the normal place, one after the other.</li><li>relative: it moves, but its old space stays empty.</li><li>absolute: out of the flow. The next box moves up.</li><li>fixed: the page scrolls, the box stays on the screen.</li><li>sticky: it scrolls first, then it sticks at the top.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">static is the normal place. relative moves the box, but keeps its old space. absolute takes it out of the page flow and places it in the nearest parent that has a position. fixed stays on the screen when you scroll. sticky is normal first, then sticks when it reaches the edge.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">.menu  </b>{ position: sticky; top: 0 }
@@ -168,7 +169,7 @@
 <article class="q" id="css-units">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between px, %, em, rem and vw?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 7 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-units"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>px: px: always the same size.</li><li>%: %: a part of the parent, the dashed box.</li><li>em and rem: em: text size of this element. rem: text size of the page.</li><li>vw: vw: a part of the window. 100vw is the full width.</li><li>User wants bigger text: em and rem grow with the text. px does not.</li></ol></figure>
+<figure class="board" data-pic="css-units"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>px: always the same size.</li><li>%: a part of the parent, the dashed box.</li><li>em and rem: em: text size of this element. rem: text size of the page.</li><li>vw: a part of the window. 100vw is the full width.</li><li>User wants bigger text: em and rem grow with the text. px does not.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">px is a fixed size. Percent depends on the parent. em depends on the font size of this element, and rem on the font size of the html element. vw is one percent of the window width. For text I use rem, so it grows when a user chooses bigger text.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">html    </b>{ font-size: 100% }   <span class="c">/* 16px, or what the user wants */</span>
@@ -184,7 +185,7 @@
 <article class="q" id="css-center">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you centre a box, across and up and down?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 8 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Center_an_element" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-center"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>text-align: Only the text is in the middle. The box did not move.</li><li>margin: auto: Left and right are good. Up and down not.</li><li>flex: flex: both directions, with two lines on the parent.</li><li>grid: grid: both directions, with one line on the parent.</li></ol></figure>
+<figure class="board" data-pic="css-center"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>text-align: Only the text is in the middle. The box did not move.</li><li>margin: auto: Left and right are good. Up and down not.</li><li>flex: both directions, with two lines on the parent.</li><li>grid: both directions, with one line on the parent.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With grid: display grid and place-items center on the parent. Or with flex: justify-content center and align-items center. margin auto centres only from left to right, and text-align only the text. The parent needs a height, or up and down does nothing.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">.parent </b>{
@@ -235,7 +236,7 @@
 <article class="q" id="css-overflow">
 <h2 class="q-title" tabindex="-1" style="outline:0">What does overflow do?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 11 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-overflow"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>visible: visible: the normal value. The text goes over the edge.</li><li>hidden: hidden: the rest is cut.</li><li>scroll: scroll: always with scrollbars, also when not needed.</li><li>auto: auto: a scrollbar only when the content is too big.</li></ol></figure>
+<figure class="board" data-pic="css-overflow"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>visible: the normal value. The text goes over the edge.</li><li>hidden: the rest is cut.</li><li>scroll: always with scrollbars, also when not needed.</li><li>auto: a scrollbar only when the content is too big.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">It decides what happens when the content is bigger than the box. visible, the normal value, lets it stick out. hidden cuts it. scroll always shows scrollbars. auto shows a scrollbar only when it is needed.</p></section>
 <section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">overflow: hidden on a parent stops position: sticky inside it. If you only want to cut, use overflow: clip. It does not make a scroll box.</p></section>
@@ -265,7 +266,7 @@
 <article class="q" id="css-object-fit">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you put an image in a box without making it look wrong?</h2>
 <p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 13 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-object-fit"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>fill: fill: the image is pressed into the box. It looks wrong.</li><li>contain: contain: you see all of it, with empty space.</li><li>cover: cover: no empty space and the right shape. Good for cards.</li></ol></figure>
+<figure class="board" data-pic="css-object-fit"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>fill: the image is pressed into the box. It looks wrong.</li><li>contain: you see all of it, with empty space.</li><li>cover: no empty space and the right shape. Good for cards.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With object-fit. cover fills the whole box and cuts the edges, so it is good for cards and profile photos. contain shows the full image, but can leave empty space. The normal value, fill, pulls the image out of shape.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">.card img </b>{
@@ -359,7 +360,7 @@
 <article class="q" id="css-flex-or-grid">
 <h2 class="q-title" tabindex="-1" style="outline:0">When do you use flexbox, and when grid?</h2>
 <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 19 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Relationship_with_other_layout_methods" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-flex-or-grid"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>flex: flex: things in one line. Each row makes its own widths.</li><li>grid: grid: rows and columns together. Everything lines up.</li><li>Together: Often both: grid (green) for the page, flex (blue) inside.</li></ol></figure>
+<figure class="board" data-pic="css-flex-or-grid"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>flex: things in one line. Each row makes its own widths.</li><li>grid: rows and columns together. Everything lines up.</li><li>Together: Often both: grid (green) for the page, flex (blue) inside.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Flexbox is for one direction: a row or a column, such as a menu or buttons. The content decides the size. Grid is for two directions: rows and columns together, such as a page or a list of cards. The parent decides the size. I often use both: grid for the page, flex inside.</p></section>
 <section class="q-part part-trap"><h3>Common trap</h3><p class="q-trap">Grid is not only for full pages, and flexbox is not old. If you write widths in percent to make flex columns line up, you want grid.</p></section>
@@ -465,7 +466,7 @@
 <article class="q" id="css-dark-mode">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you add a dark mode?</h2>
 <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 25 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/light-dark" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-dark-mode"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>light: light: the browser takes the first colour.</li><li>dark: dark: the second colour. The field changes too.</li><li>light-dark(): One line for each colour: light-dark(white, black).</li></ol></figure>
+<figure class="board" data-pic="css-dark-mode"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>light: the browser takes the first colour.</li><li>dark: the second colour. The field changes too.</li><li>light-dark(): One line for each colour: light-dark(white, black).</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I write color-scheme light dark, so the browser uses the setting of the computer, also for fields and scrollbars. Then I put my colours in custom properties with light-dark, which has two values. For a button on the page, I set color-scheme on the html element and save the choice.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">:root </b>{
@@ -484,7 +485,7 @@
 <article class="q" id="css-bem">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is BEM?</h2>
 <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 26 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-bem"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Block: Block: one part of the page. Here the card.</li><li>Element: Element: a piece of the block. Two underscores.</li><li>Modifier: Modifier: another version. Two dashes.</li></ol></figure>
+<figure class="board" data-pic="css-bem"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Block: one part of the page. Here the card.</li><li>Element: a piece of the block. Two underscores.</li><li>Modifier: another version. Two dashes.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">BEM is a way to name classes: block, element, modifier. A block is a part of the page, such as card. An element is inside it, such as card__title. A modifier is a different version, such as card--sale. Names do not clash, and all selectors stay one class strong.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">&lt;article</b> class=<span class="s">&quot;card card--sale&quot;</span><b class="k">&gt;</b>
@@ -614,7 +615,7 @@
 <article class="q" id="css-ellipsis">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you cut a long text and show three dots?</h2>
 <p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 33 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-ellipsis"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Normal: Normal: a long text makes a new line.</li><li>nowrap: nowrap: one line, but it sticks out.</li><li>overflow: hidden: hidden: it is cut in the middle of a letter.</li><li>ellipsis: ellipsis: now you see three dots. All three are needed.</li><li>Two lines: One line: three properties. More lines: line-clamp.</li></ol></figure>
+<figure class="board" data-pic="css-ellipsis"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Normal: a long text makes a new line.</li><li>nowrap: one line, but it sticks out.</li><li>overflow: hidden: hidden: it is cut in the middle of a letter.</li><li>ellipsis: now you see three dots. All three are needed.</li><li>Two lines: One line: three properties. More lines: line-clamp.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">For one line I need three properties together: white-space nowrap, overflow hidden and text-overflow ellipsis. The box also needs a limited width. For two or three lines I use line-clamp, with the webkit prefix.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">.one-line </b>{
@@ -710,7 +711,7 @@
 <article class="q" id="css-smooth-animation">
 <h2 class="q-title" tabindex="-1" style="outline:0">Which CSS properties should you animate, and which not?</h2>
 <p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 38 of 44</span><a class="src" href="https://web.dev/articles/animations-guide" rel="noopener noreferrer" target="_blank">web.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-smooth-animation"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>left: left: three steps for every frame.</li><li>transform: transform: only one step. The two look the same now.</li><li>The page is busy: JavaScript is busy: left jumps, transform stays smooth.</li></ol></figure>
+<figure class="board" data-pic="css-smooth-animation"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>left: three steps for every frame.</li><li>transform: only one step. The two look the same now.</li><li>The page is busy: JavaScript is busy: left jumps, transform stays smooth.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I animate transform and opacity. The browser can do them on a separate thread, the compositor, so they stay smooth when JavaScript is busy. I do not animate width, height, top or left, because each frame needs layout and paint again. That can look rough.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">/* rough */</span>
@@ -759,7 +760,7 @@
 <article class="q" id="css-subgrid">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is subgrid for?</h2>
 <p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 41 of 44</span><a class="src" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Subgrid" rel="noopener noreferrer" target="_blank">developer.mozilla.org<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-subgrid"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Each card alone: Each card has its own heights. Nothing lines up.</li><li>Card is a grid: The buttons are at the bottom, but the texts do not line up.</li><li>subgrid: subgrid: titles, texts and buttons share the same rows.</li></ol></figure>
+<figure class="board" data-pic="css-subgrid"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Each card alone: Each card has its own heights. Nothing lines up.</li><li>Card is a grid: The buttons are at the bottom, but the texts do not line up.</li><li>subgrid: titles, texts and buttons share the same rows.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">With it, a child uses the rows or columns of its parent grid. For example, in a row of cards the titles have different lengths. With subgrid all titles, texts and buttons line up over all cards. Without it, each card only knows itself.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><b class="k">.cards </b>{
@@ -816,7 +817,7 @@
 <article class="q" id="css-modern">
 <h2 class="q-title" tabindex="-1" style="outline:0">Which new CSS features can you use in all browsers now?</h2>
 <p class="q-meta"><span class="q-level" data-level="3">Hard</span><span>Question 44 of 44</span><a class="src" href="https://web.dev/baseline" rel="noopener noreferrer" target="_blank">web.dev<span class="sr"> (official page, opens a new tab)</span></a></p>
-<figure class="board" data-pic="css-modern"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>2023: 2023: a parent can react to its child, a card to its place.</li><li>2024: 2024: balanced headings and two themes in one line.</li><li>2026: All of these are real CSS. No JavaScript in this picture.</li></ol></figure>
+<figure class="board" data-pic="css-modern"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>2023: a parent can react to its child, a card to its place.</li><li>2024: balanced headings and two themes in one line.</li><li>2026: All of these are real CSS. No JavaScript in this picture.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Since 2023: :has, container queries, nesting and subgrid. Since 2024: light-dark for dark mode and text-wrap balance for headings. In 2026 came anchor positioning, for tips and menus, and scroll-driven animations. Many of them replace JavaScript. For the newest ones I check my users first.</p></section>
 <section class="q-part part-code"><h3>In code</h3><pre class="code" tabindex="0"><code><span class="c">/* new: use it only where the browser knows it */</span>

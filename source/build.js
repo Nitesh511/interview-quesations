@@ -27,6 +27,7 @@ const ALL = [
   ['nextjs', 'Next.js', 'Front end', 'Server Components, caching, routing', 'tsx'],
   ['python', 'Python', 'Back end', 'Data types, functions, classes, async', 'python'],
   ['fastapi', 'FastAPI', 'Back end', 'Routes, validation, dependencies, tests', 'python'],
+  ['aws', 'AWS and cloud', 'Back end', 'AWS, Docker, going live, safety, cost', 'python'],
   ['databases', 'Databases', 'Data and AI', 'SQL, SQLite, MySQL, PostgreSQL, NoSQL', 'sql'],
   ['datascience', 'Data Science', 'Data and AI', 'NumPy, pandas, statistics, charts', 'python'],
   ['machinelearning', 'Machine Learning', 'Data and AI', 'Models, training, testing, overfitting', 'python'],
@@ -42,7 +43,7 @@ const json = v => JSON.stringify(v).replace(/</g, '\\u003c').replace(/\u2028/g, 
 const pre = (code, lang) => `<pre class="code" tabindex="0"><code>${colour(code, lang)}</code></pre>`;
 const guess = (code, lang) => /^\s*(select|insert|update|create table|delete from|begin)\b/i.test(code) ? 'sql' : /^\s*(\$ )?(git|npm|npx|curl|docker|cd|uvicorn|pip)\b/.test(code) ? 'bash' : lang;
 const picture = (p, lang) => p && (p.kind === 'lanes' && p.code ? { ...p, lines: lines(p.code, guess(p.code, lang)) } : p); // the code in a picture gets its colours here
-const says = p => p.kind === 'widget' ? [] : p.kind === 'compare' ? p.say : (p.options || p.steps).map(s => (p.options ? s.name + ': ' : '') + s.say);
+const says = p => p.kind === 'widget' ? [] : p.kind === 'compare' ? p.say : (p.options || p.steps).map(s => (p.options && !s.say.startsWith(s.name + ':') ? s.name + ': ' : '') + s.say);
 // Without JavaScript the picture is a list of its steps. board.js draws the real picture in its place.
 const figure = (id, p) => `<figure class="board" data-pic="${esc(id)}"><ol style="padding:28px 28px 28px 48px;list-style:decimal">${says(p).map(s => `<li>${rich(s)}</li>`).join('') || '<li style="list-style:none">Turn on JavaScript to play with this picture.</li>'}</ol></figure>`;
 const MAKER = { name: 'Nitesh Karki', website: 'https://nitesh-karki.com.np/', github: 'https://github.com/Nitesh511' };   // the owner asked for this line in the footer
@@ -64,10 +65,16 @@ const GROUPS = [
 ].filter(g => g[1].length), EXERCISES = GROUPS.flatMap(g => g[1]);
 const ASKED = load('asked.js');
 
+// ---------- the courses: every lesson with text gets its place in the course ----------
+const COURSES = load('lessons/courses.js').map(c => { const text = Object.fromEntries((fs.existsSync(path.join(FROM, `lessons/${c.id}.js`)) ? load(`lessons/${c.id}.js`) : []).map(x => [x.id, x]));
+  const way = c.lessons.map(([id, title, short], i) => ({ id, title, short, n: i + 1, of: c.lessons.length, ...text[id] })); return { ...c, file: `learn-${c.id}.html`, way, list: way.filter(x => x.pic) }; });
+const LESSONS = COURSES.flatMap(c => c.list), LANG = { python: 'python', fastapi: 'python', machinelearning: 'python', rag: 'python', sql: 'sql', aiengineer: 'python', aws: 'python' };
+const PLAN = fs.existsSync(path.join(FROM, 'plan.js')) ? load('plan.js') : [], QUIZ = LESSONS.length > 0;
+
 // ---------- the frame of every page ----------
-const PRACTISE = [['practice.html', 'Mock interview', () => TOPICS.length], ['code.html', 'Code', () => EXERCISES.length], ['asked.html', 'Really asked', () => ASKED.length], ['pictures.html', 'Pictures', () => TOPICS.length]];
+const PRACTISE = [['practice.html', 'Mock interview', () => TOPICS.length], ['quiz.html', 'Quiz', () => QUIZ], ['cards.html', 'Flash cards', () => LESSONS.length], ['code.html', 'Code', () => EXERCISES.length], ['asked.html', 'Really asked', () => ASKED.length], ['pictures.html', 'Pictures', () => TOPICS.length]];
 function page(file, { title, about, body, data, script = '' }) {
-  const link = (f, name) => `<li><a href="${f}"${f === file ? ' aria-current="page"' : ''}>${esc(name)}</a></li>`, kind = topicOf[file.replace('.html', '')] ? 'topic' : file.replace('.html', '');
+  const link = (f, name) => `<li><a href="${f}"${f === file ? ' aria-current="page"' : ''}>${esc(name)}</a></li>`, kind = topicOf[file.replace('.html', '')] ? 'topic' : /^learn-/.test(file) ? 'lesson' : file.replace('.html', '');
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -89,7 +96,7 @@ function page(file, { title, about, body, data, script = '' }) {
 <header class="top">
 <a class="brand" href="index.html">${SITE}</a>
 <nav class="top-nav" id="top-nav" aria-label="Main">
-<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups"${kind === 'topic' ? ' data-here' : ''}>${kind === 'topic' ? 'Topic: ' + esc(nameOf(file.replace('.html', ''))) : 'Topics'}</button><noscript><a href="index.html#topics">Topics</a></noscript>
+${LESSONS.length ? `<ul class="nav-learn"><li><a href="learn.html"${file === 'learn.html' ? ' aria-current="page"' : kind === 'lesson' ? ' aria-current="true"' : ''}>Learn</a></li></ul>\n` : ''}<div class="nav-topics"><h2>Topics</h2><button class="nav-open" type="button" aria-expanded="false" aria-controls="nav-groups"${kind === 'topic' ? ' data-here' : ''}>${kind === 'topic' ? 'Topic: ' + esc(nameOf(file.replace('.html', ''))) : 'Topics'}</button><noscript><a href="index.html#topics">Topics</a></noscript>
 <div class="nav-groups" id="nav-groups">${topicGroups.map(([g, list]) => `<div><h3>${g}</h3><ul>${list.map(t => link(t.id + '.html', t.name)).join('')}</ul></div>`).join('')}</div></div>
 <div class="nav-practise"><h2>Practise</h2><ul>${PRACTISE.filter(p => p[2]()).map(p => link(p[0], p[1])).join('')}</ul></div>
 </nav>
@@ -114,7 +121,7 @@ const seg = (legend, name, options, on = 0, shown) => { // shown: the name of th
 };
 const find = (text, label) => `<label class="find"><span class="sr">${label}</span><input class="field" type="search" placeholder="${text}" autocomplete="off"></label>`;
 const topicPick = list => `<label class="pick"><span class="sr">Topic</span><select class="field"><option value="">All topics</option>${list.map(([id, n]) => `<option value="${id}">${esc(n)}</option>`).join('')}</select></label>`;
-const list = (groups, label) => { let n = 0; return groups.filter(g => g[1].length).map(([name, items]) => `<h3 class="q-group">${name} <span>${items.length}</span></h3>\n<ol>${items.map(([id, text]) => `<li><a class="q-link" href="#${id}"><span class="q-num">${++n}</span><span>${rich(text)}</span></a></li>`).join('\n')}</ol>`).join('\n'); };
+const list = (groups, label) => { let n = 0; return groups.filter(g => g[1].length).map(([name, items]) => `<h3 class="q-group">${name} <span>${items.length}</span></h3>\n<ol>${items.map(([id, text, own]) => `<li><a class="q-link" href="#${id}"><span class="q-num">${own || ++n}</span><span>${rich(text)}</span></a></li>`).join('\n')}</ol>`).join('\n'); };
 const learn = ({ h1, count, noun, groups, search, articles, filter }) => `<div class="learn">
 <div class="learn-head"><h1>${h1}</h1><p data-known>${count} ${noun}</p><span class="known-line" style="--done:0"></span><button class="btn q-toggle" type="button" aria-expanded="false" aria-controls="q-list">All ${noun}</button></div>
 <nav class="q-list" id="q-list" aria-label="${h1} ${noun}">
@@ -130,11 +137,12 @@ const steps = (all, i, main = 'Next') => `<div class="q-actions">${i ? `<a class
 const byLevel = all => [1, 2, 3].map(l => [LEVEL[l], all.filter(q => q.level === l).map(q => [q.id, q.q])]);
 
 // ---------- topics ----------
+const learnIt = {}; for (const c of COURSES) for (const x of c.list) for (const id of x.ask) learnIt[id] = learnIt[id] || `${c.file}#${x.id}`; // from a question back to its lesson
 for (const t of TOPICS) {
   t.list = [1, 2, 3].flatMap(l => t.list.filter(q => q.level === l)); // basic to hard, in the order of the file
   const n = t.list.length, articles = t.list.map((q, i) => inside(`questions/${t.id}.js`, q, () => `<article class="q" id="${q.id}">
 <h2 class="q-title" tabindex="-1" style="outline:0">${rich(q.q)}</h2>
-<p class="q-meta">${level(q.level)}<span>Question ${i + 1} of ${n}</span><a class="src" href="${esc(q.src)}" rel="noopener noreferrer" target="_blank">${esc(site(q.src))}<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta">${level(q.level)}<span>Question ${i + 1} of ${n}</span><a class="src" href="${esc(q.src)}" rel="noopener noreferrer" target="_blank">${esc(site(q.src))}<span class="sr"> (official page, opens a new tab)</span></a>${learnIt[q.id] ? `<a href="${learnIt[q.id]}">Learn it from zero</a>` : ''}</p>
 ${figure(q.id, q.pic)}
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">${rich(q.a)}</p></section>
@@ -144,6 +152,77 @@ ${steps(t.list, i)}
 </article>`)).join('\n');
   page(t.id + '.html', { title: `${n} ${t.name} interview questions with pictures | ${SITE}`.replace('General interview', 'general interview'), about: `${t.name} interview questions from basic to hard: ${t.text}. Every answer is a picture that plays step by step.`,
     body: learn({ h1: t.name, count: n, noun: 'questions', groups: byLevel(t.list), search: `Search ${n} questions`, articles, filter: LEVELS }), data: { topic: t.id, name: t.name, pics: Object.fromEntries(t.list.map(q => [q.id, picture(q.pic, q.lang || t.lang)])) } });
+}
+
+// ---------- lessons ----------
+const homeOfQ = {}; for (const t of TOPICS) for (const q of t.list) homeOfQ[q.id] = [t.id, q.q];
+const quick = (c, i) => `<div class="quick" data-answer="${c.answer}"><p class="quick-q" id="${c.id}-${i}">${rich(c.q)}</p><div class="choices" role="group" aria-labelledby="${c.id}-${i}">${c.choices.map((x, k) => `<button class="choice" type="button" data-n="${k}"><span>${rich(x)}</span></button>`).join('')}</div><details class="fold" data-nojs><summary>Show the answer</summary><p><b>${rich(c.choices[c.answer])}</b></p><p>${rich(c.why)}</p></details><p class="quick-why" role="status">${rich(c.why)}</p></div>`;
+for (const c of COURSES) if (c.list.length) {
+  const n = c.list.length, articles = c.list.map((x, i) => inside(`lessons/${c.id}.js`, x, () => `<article class="q lesson" id="${x.id}">
+<h2 class="q-title" tabindex="-1" style="outline:0">${rich(x.title)}</h2>
+<p class="q-meta"><span>Lesson ${x.n} of ${x.of} in ${esc(c.name)}</span><a class="src" href="${esc(x.src)}" rel="noopener noreferrer" target="_blank">${esc(site(x.src))}<span class="sr"> (official page, opens a new tab)</span></a></p>
+${figure(x.id, x.pic)}
+<div class="lesson-body">
+<section class="q-part"><h3>In simple words</h3><p class="q-say">${rich(x.say)}</p></section>
+<section class="q-part remember"><h3>Remember</h3><p>${rich(x.remember)}</p>${x.letters ? `<ol>${x.letters.split(', ').map(w => `<li><b>${esc(w[0])}</b>${esc(w.slice(1))}</li>`).join('')}</ol>` : ''}</section>
+<section class="q-part part-code"><h3>In code</h3>${pre(x.code, x.lang)}${x.prints ? `<h4>It prints</h4><pre class="code" tabindex="0"><code>${esc(x.prints)}</code></pre>` : ''}${x.result ? `<h4>${esc(x.result[0])}</h4><pre class="code" tabindex="0"><code>${esc(x.result[1])}</code></pre>` : ''}${x.after || x.result ? `<p class="lesson-note">${rich(x.after || x.result[2])}</p>` : ''}</section>
+<section class="q-part"><h3>Check yourself</h3>${x.check.map((q, k) => quick({ ...q, id: x.id }, k + 1)).join('')}</section>
+<section class="q-part"><h3>In the interview</h3><ul class="lesson-asks">${x.ask.map(id => { if (!homeOfQ[id]) throw new Error('there is no question ' + id); return `<li><a href="${homeOfQ[id][0]}.html#${id}">${rich(homeOfQ[id][1])}</a></li>`; }).join('')}</ul></section>
+</div>
+${steps(c.list, i)}
+</article>`)).join('\n');
+  page(c.file, { title: `Learn ${c.name} from zero, with pictures that play | ${SITE}`, about: `${c.name}, one idea at a time: ${c.text}. A picture, simple words, code, a line to remember and a quick test.`,
+    body: learn({ h1: `Learn ${esc(c.name)}`, count: n, noun: 'lessons', groups: [['Lessons', c.list.map(x => [x.id, x.title, x.n])]], search: 'Search the lessons', articles, filter: '' }), data: { topic: c.id, name: 'Learn ' + c.name, pics: Object.fromEntries(c.list.map(x => [x.id, picture(x.pic, x.lang || LANG[c.id])])), cards: Object.fromEntries(c.list.map(x => [x.id, x.cards.map((_, k) => `${x.id}-${k + 1}`)])) } });
+}
+if (LESSONS.length) {
+  const cards = LESSONS.map(x => x.id), rows = c => c.way.map(x => `<li${x.pic ? '' : ' class="later"'}><span class="q-num">${x.n}</span>${x.pic ? `<a href="${c.file}#${x.id}" data-lesson="${x.id}">${rich(x.title)}</a><span class="way-line">${rich(x.remember)}</span>` : `<span>${rich(x.title)}</span>`}</li>`).join('');
+  page('learn.html', { title: `Learn Python, SQL, FastAPI, machine learning, RAG, AI engineering and AWS from zero | ${SITE}`, about: `${COURSES.length} courses in small lessons, from the first line of Python to an AI app in the cloud. Each lesson has a picture that plays and flash cards.`,
+    data: { lessons: COURSES.flatMap(c => c.list.map(x => ({ id: x.id, title: plain(x.title), course: c.name, href: `${c.file}#${x.id}` }))), cards: Object.fromEntries(LESSONS.map(x => [x.id, x.cards.map((_, k) => `${x.id}-${k + 1}`)])) },
+    body: `<div class="wrap">
+<div class="page-head"><h1>Learn from zero</h1><p>One idea at a time: see it, read it, try it, remember it. Take the courses in this order. Each one needs the one before.</p></div>
+<div class="today" id="today"><a class="btn btn-main btn-next" data-go href="${COURSES.find(c => c.list.length).file}#${cards[0]}">Start with the first lesson</a><a class="btn" data-cards href="cards.html">Flash cards</a>${PLAN.length ? '<a class="btn" href="plan.html">The 8-week plan</a>' : ''}<p role="status"></p></div>
+${COURSES.map((c, i) => `<section class="course" id="${c.id}"><div class="course-head"><h2>${esc(c.name)}</h2><p>${esc(c.text)}</p><p class="course-ready">${c.list.length === c.way.length ? `${c.way.length} lessons` : c.list.length ? `${c.list.length} of ${c.way.length} lessons ${c.list.length === 1 ? 'is' : 'are'} ready` : `${c.way.length} lessons, not written yet`}</p>${c.list.length ? `<span class="known-line" data-course="${c.list.map(x => x.id).join(' ')}" style="--done:0"></span><p><a href="quiz.html#${c.id}">Quiz: ${esc(c.name)}</a></p>` : ''}</div><ol class="course-way">${rows(c)}</ol></section>`).join('\n')}
+</div>` });
+
+  // ---------- the plan: 8 weeks, made from source/plan.js ----------
+  const weeks = PLAN.map((w, i) => ({ ...w, n: i + 1, list: w.lessons.flatMap(([id, from, to]) => { const c = COURSES.find(x => x.id === id); if (!c || !c.way[to - 1]) throw new Error(`plan.js, week ${i + 1}: ${id} has no lesson ${to}`); return c.way.slice(from - 1, to).filter(x => x.short).map(x => ({ ...x, c })); }) }));
+  const planned = weeks.flatMap(w => w.list), left = COURSES.flatMap(c => c.way.filter(x => !planned.some(p => p.id === x.id))), ready = planned.filter(x => x.pic), there = f => /^(practice|code|asked|pictures)\.html$/.test(f) || topicOf[f.replace('.html', '')];
+  if (ready.length) page('plan.html', { title: `From zero to interview-ready in ${weeks.length} weeks | ${SITE}`, about: `A plan for ${weeks.length} weeks: ${planned.length} lessons, two hours a day, one project and practice for the interview.`,
+    data: { lessons: ready.map(x => ({ id: x.id, title: plain(x.title), course: x.c.name, href: `${x.c.file}#${x.id}` })), cards: Object.fromEntries(ready.map(x => [x.id, x.cards.map((_, k) => `${x.id}-${k + 1}`)])) },
+    body: `<div class="wrap">
+<div class="page-head"><h1>Interview-ready in ${weeks.length} weeks</h1><p>${planned.length} lessons, one project that grows every week, and practice for the interview. Plan about two hours a day, six days a week.</p></div>
+<div class="today" id="today"><a class="btn btn-main btn-next" data-go href="${ready[0].c.file}#${ready[0].id}">Start with the first lesson</a><a class="btn" data-cards href="cards.html">Flash cards</a><p role="status"></p></div>
+<section class="plan-day"><h2>Every day</h2><ol><li><b>10 minutes</b><span>Flash cards for today.</span></li><li><b>60 minutes</b><span>2 or 3 new lessons. Type the code yourself and run it.</span></li><li><b>40 minutes</b><span>The project of the week.</span></li><li><b>10 minutes</b><span>3 interview questions. Say the answer aloud, then look.</span></li></ol><p>On day 6, take the quiz of the week. On day 7, rest. If a week is too full, take more days for it. A lesson you understand is worth more than three you only read.</p></section>
+${weeks.map(w => `<section class="course" id="week-${w.n}"><div class="course-head"><h2>Week ${w.n}</h2><p>${esc(w.title)}</p><p class="course-ready">${w.list.length} lessons</p>${w.list.some(x => x.pic) ? `<span class="known-line" data-course="${w.list.filter(x => x.pic).map(x => x.id).join(' ')}" style="--done:0"></span>` : ''}</div><div><ol class="course-way">${w.list.map((x, k) => `<li${x.pic ? '' : ' class="later"'}><span class="q-num">${k + 1}</span>${x.pic ? `<a href="${x.c.file}#${x.id}" data-lesson="${x.id}">${rich(x.title)}</a>` : `<span>${rich(x.title)}</span>`}${k && w.list[k - 1].c === x.c ? '' : `<span class="plan-course">${esc(x.c.name)}</span>`}</li>`).join('')}</ol>
+<h3>Build</h3><p>${esc(w.build)}</p><h3>Practise</h3><ul class="plan-links">${w.practise.filter(p => there(p[0])).map(([f, name]) => `<li><a href="${f}">${esc(name)}</a></li>`).join('')}${w.quiz.filter(q => !q || COURSES.find(c => c.id === q).list.length).map(q => `<li><a href="quiz.html${q ? '#' + q : ''}">Quiz: ${q ? esc(COURSES.find(c => c.id === q).name) : 'all courses'}</a></li>`).join('')}</ul></div></section>`).join('\n')}
+<section class="plan-day"><h2>After the plan</h2><p>No plan can prepare you for every question. When you do not know something, say what you do know, and how you would find out. Interviewers value that more than a guess.</p>${left.length ? `<p>Not in the 8 weeks, because you can learn them later: ${left.map(x => rich(x.title)).join(', ')}. You find them on the <a href="learn.html#machinelearning">Learn page</a>.</p>` : ''}</section>
+</div>` });
+
+  // ---------- quiz: the quick questions of all lessons ----------
+  const asks = COURSES.flatMap(c => c.list.flatMap(x => x.check.map((q, k) => ({ id: `${x.id}-q${k + 1}`, c: c.id, title: plain(x.title), href: `${c.file}#${x.id}`, q: q.q, choices: q.choices, answer: q.answer, why: q.why }))));
+  page('quiz.html', { title: `Quiz: test what you learned | ${SITE}`, about: `${asks.length} questions from the lessons, from Python to AWS. See your marks, the right answers and the lesson for each mistake.`, data: { quiz: asks, courses: Object.fromEntries(COURSES.map(c => [c.id, c.name])) },
+    body: `<div class="wrap" id="setup">
+<div class="page-head"><h1>Quiz</h1><p>Choose one answer for each question. You see at once if it is right, and why. At the end you get your marks and the lessons to read again.</p></div>
+<noscript><p class="empty"><b>The quiz needs JavaScript.</b> Every lesson shows its questions without it.</p></noscript>
+<form class="setup">
+${seg('Course', 'course', [['', 'All'], ...COURSES.filter(c => c.list.length).map(c => [c.id, esc(c.name)])], 0, true)}
+${seg('Questions', 'size', [[10, '10'], [20, '20'], [40, '40']], 0, true)}
+<div class="ask-bar"><button class="btn btn-main btn-next" type="submit">Start</button><p role="status"></p></div>
+</form>
+</div>
+<div class="wrap round" id="round" hidden></div>` });
+  const all = COURSES.flatMap(c => c.list.flatMap(x => x.cards.map((k, i) => [`${x.id}-${i + 1}`, { c: c.id, l: x.id, title: plain(x.title), href: `${c.file}#${x.id}`, front: k.front, back: k.back, ...(k.hide ? { hide: k.hide, pic: picture(x.pic, x.lang), ...(k.step !== undefined ? { step: k.step } : {}) } : {}) }])));
+  page('cards.html', { title: `Flash card quiz: remember what you learned | ${SITE}`, about: `${all.length} flash cards from the lessons. Say the answer, turn the card, and see it again on the right day.`, data: { cards: Object.fromEntries(all), courses: Object.fromEntries(COURSES.filter(c => c.list.length).map(c => [c.id, c.name])) },
+    body: `<div class="wrap" id="setup">
+<div class="page-head"><h1>Flash cards</h1><p>Say the answer aloud. Then turn the card. A card that you know comes back after 1, 3, 7 and 21 days.</p></div>
+<noscript><p class="empty"><b>The flash cards need JavaScript.</b> You can read all lessons without it.</p></noscript>
+<form class="setup">
+${seg('Course', 'course', [['', 'All'], ...COURSES.filter(c => c.list.length).map(c => [c.id, esc(c.name)])], 0, true)}
+${seg('Cards', 'which', [['today', 'For today'], ['all', 'All cards']], 0, true)}
+<div class="ask-bar"><button class="btn btn-main btn-next" type="submit">Start</button><p role="status"></p></div>
+</form>
+</div>
+<div class="wrap round" id="round" hidden></div>` });
 }
 
 // ---------- code exercises ----------
@@ -273,13 +352,18 @@ ${t.list.map(q => `<article><h3><a href="${t.id}.html#${q.id}">${rich(q.q)}</a><
   const hero = ['event-loop', 'virtual-dom', 'closure'].map(id => TOPICS.flatMap(t => t.list.map(q => ({ q, t }))).find(x => x.q.id === id)).find(Boolean) || TOPICS.flatMap(t => t.list.map(q => ({ q, t }))).find(x => x.q.pic.kind === 'lanes') || { q: TOPICS[0].list[0], t: TOPICS[0] };
   const way = (f, name, text) => `<li><a class="way" href="${f}"><b>${name}</b><span>${text}</span></a></li>`;
   page('index.html', { title: `${SITE}: developer interview questions, answered with pictures that play`, about: `${total} interview questions from basic to hard: ${TOPICS.map(t => t.name).join(', ')}. Every answer is a picture that plays.`,
-    data: { pics: { [hero.q.id]: picture(hero.q.pic, hero.q.lang || hero.t.lang) }, topics: Object.fromEntries(TOPICS.map(t => [t.id, t.list.map(q => q.id)])) },
+    data: { pics: { [hero.q.id]: picture(hero.q.pic, hero.q.lang || hero.t.lang) }, topics: Object.fromEntries([...TOPICS.map(t => [t.id, t.list.map(q => q.id)]), ...COURSES.map(c => ['learn-' + c.id, c.list.map(x => x.id)])]) },
     body: `<section class="hero wrap">
 <div class="hero-text"><h1>See the answer. Then say it.</h1><p>${total} interview questions from basic to hard. Every answer is a picture that plays, so you understand it before you read.</p></div>
 <div class="hero-q"><h2>${rich(hero.q.q)}</h2><a href="${hero.t.id}.html#${hero.q.id}">Open this question</a></div>
 ${figure(hero.q.id, hero.q.pic)}
 </section>
-<section class="home-part wrap">
+${LESSONS.length ? `<section class="home-part wrap">
+<h2>New to it? Learn it from zero</h2>
+<ul class="topics">${COURSES.filter(c => c.list.length).map(c => `<li><a class="topic" href="${c.file}" data-topic="learn-${c.id}" style="--done:0"><b>${esc(c.name)}</b><span>${esc(c.text)}</span><small>${c.list.length} ${c.list.length === 1 ? 'lesson' : 'lessons'}</small></a></li>`).join('')}</ul>
+<p class="home-more"><a href="learn.html">See the whole way, lesson by lesson</a>${PLAN.length ? ' <a href="plan.html">The plan for 8 weeks</a>' : ''}</p>
+</section>
+` : ''}<section class="home-part wrap">
 <h2 id="topics">Choose a topic</h2>
 <div class="topic-groups">
 ${topicGroups.map(([g, list]) => `<section><h3>${g}</h3><ul class="topics">${list.map(t => `<li><a class="topic" href="${t.id}.html" data-topic="${t.id}" style="--done:0"><b>${esc(t.name)}</b><span>${esc(t.text)}</span><small>${t.list.length} questions</small></a></li>`).join('')}</ul></section>`).join('\n')}
@@ -289,13 +373,13 @@ ${topicGroups.map(([g, list]) => `<section><h3>${g}</h3><ul class="topics">${lis
 <h2>Practise like in the interview</h2>
 <div class="ways">
 <div class="way-main"><h3>Mock interview</h3><p>Read a question and write your own answer. Then the picture plays, and you see which points you said and which you forgot.</p><a class="btn btn-main btn-next" href="practice.html">Start a mock interview</a></div>
-<ul class="way-list">${EXERCISES.length ? way('code.html', 'Code exercises', 'What does it print? Write code and SQL, and run it here.') : ''}${ASKED.length ? way('asked.html', 'Really asked', 'Questions people reported from interviews in Nepal and other countries.') : ''}${way('pictures.html', 'All pictures', 'See every answer as a picture, topic by topic.')}</ul>
+<ul class="way-list">${EXERCISES.length ? way('code.html', 'Code exercises', 'What does it print? Write code and SQL, and run it here.') : ''}${ASKED.length ? way('asked.html', 'Really asked', 'Questions people reported from interviews in Nepal and other countries.') : ''}${QUIZ ? way('quiz.html', 'Quiz', 'Questions from the lessons, with marks at the end.') : ''}${LESSONS.length ? way('cards.html', 'Flash cards', 'Short cards from the lessons. They come back on the right day.') : ''}${way('pictures.html', 'All pictures', 'See every answer as a picture, topic by topic.')}</ul>
 </div>
 </section>` });
 }
 fs.mkdirSync(path.join(TO, 'assets'), { recursive: true }); for (const [f, text] of made) fs.writeFileSync(path.join(TO, f), text);
 if (TO !== HOME) for (const f of ['board.js', 'app.js', 'find.js', 'run.js', 'sql.js', 'sqlite', 'style.css', 'icon.svg', 'fonts']) if (fs.existsSync(path.join(HOME, 'assets', f))) fs.cpSync(path.join(HOME, 'assets', f), path.join(TO, 'assets', f), { recursive: true });
-console.log(`${TOPICS.map(t => `${t.name} ${t.list.length}`).join(', ')}. Exercises ${EXERCISES.length}. Reported questions ${ASKED.length}.`);
+console.log(`${TOPICS.map(t => `${t.name} ${t.list.length}`).join(', ')}. Exercises ${EXERCISES.length}. Reported questions ${ASKED.length}. Lessons ${LESSONS.length}.`);
 console.log(`Made ${made.length} files: ` + made.map(([f, n]) => `${f} ${Math.round(n.length / 1024)} KB`).join(', '));
 notes.forEach(n => console.log('  note: ' + n));
 }
