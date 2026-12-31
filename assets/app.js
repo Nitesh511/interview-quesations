@@ -109,6 +109,16 @@
     $$('[data-course]').forEach(e => { const ids = e.dataset.course.split(' '); e.style.setProperty('--done', ids.filter(id => markOf(id) === 'known').length / ids.length); });
   }; refresh(); };
   PAGE.plan = PAGE.learn; // the same marks, in the order of the weeks
+  PAGE['ai-engineer'] = () => { // the full-time plan: 60 days, each one can be marked as done
+    const all = Array.from({ length: S.days }, (_, i) => i + 1), isDone = n => part('days')[n] === true, near = new IntersectionObserver(l => l.forEach(x => { if (!x.isIntersecting) return; near.unobserve(x.target); draw(x.target); }), { rootMargin: '700px 0px' });
+    const draw = f => board(f, f.dataset.pic, S.pics, { title: f.closest('section').querySelector('h2').textContent, start: 'last' }); $$('.board').forEach(f => near.observe(f));
+    $$('.day-done').forEach(b => b.addEventListener('click', () => { const n = b.dataset.day, on = !isDone(n); save(m => { if (on) sub(m, 'days')[n] = true; else delete sub(m, 'days')[n]; }); refresh(); }));
+    refresh = () => { const next = all.find(n => !isDone(n)), ready = all.filter(isDone).length, go = $('[data-day-go]'), due = dueCards(Object.values(S.cards).flat()).length;
+      go.hidden = !next; if (next) { go.href = '#day-' + next; go.textContent = ready ? `Go on with day ${next}` : 'Start with day 1'; } $('[data-cards]').textContent = due ? `Flash cards: ${due} for today` : 'Flash cards';
+      $('[data-day-text]').textContent = ready === all.length ? 'All days are done. Now practise with mock interviews.' : `${ready} of ${all.length} days done`; $('.days-line').style.setProperty('--done', ready / all.length);
+      $$('.day-done').forEach(b => { const on = isDone(b.dataset.day); b.setAttribute('aria-pressed', on); b.textContent = on ? 'Done' : 'Mark as done'; b.setAttribute('aria-label', `Day ${b.dataset.day}: ${on ? 'done' : 'mark as done'}`); b.closest('.day').toggleAttribute('data-done', on); b.closest('.day').toggleAttribute('data-next', +b.dataset.day === next); });
+      $$('[data-days]').forEach(e => { const l = e.dataset.days.split(' '); e.style.setProperty('--done', l.filter(isDone).length / l.length); }); $$('[data-lesson]').forEach(a => { a.closest('li').dataset.mark = markOf(a.dataset.lesson); }); }; refresh();
+  };
 
   // ---------- quiz: one question at a time, one try, marks at the end ----------
   PAGE.quiz = () => {

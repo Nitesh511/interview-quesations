@@ -230,7 +230,7 @@ PATCH = { city: <span class="s">&#39;Patan&#39;</span> }                 <span c
 </article>
 <article class="q" id="gen-pull-request">
 <h2 class="q-title" tabindex="-1" style="outline:0">How do you work with branches and pull requests in Git?</h2>
-<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 38</span><a class="src" href="https://docs.github.com/en/pull-requests/reference/pull-requests" rel="noopener noreferrer" target="_blank">docs.github.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="1">Basic</span><span>Question 10 of 38</span><a class="src" href="https://docs.github.com/en/pull-requests/reference/pull-requests" rel="noopener noreferrer" target="_blank">docs.github.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-aitools.html#learn-at-git">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-pull-request"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>Start from main. Work in your own branch.</li><li>Save small steps, then send the branch to GitHub.</li><li>Ask to put your branch into main.</li><li>The tests run, and a person reads the code.</li><li>Now main has your change, and main never broke.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">I make a new branch from main, so main always works. I make small commits, push the branch and open a pull request that says what I changed and why. After the tests pass and a person has reviewed it, it is merged into main.</p></section>
@@ -428,7 +428,7 @@ crypto.timingSafeEqual(saved, now)   <span class="c">// true</span></code></pre>
 </article>
 <article class="q" id="gen-merge-rebase">
 <h2 class="q-title" tabindex="-1" style="outline:0">What is the difference between git merge and git rebase?</h2>
-<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 38</span><a class="src" href="https://git-scm.com/book/en/v2/Git-Branching-Rebasing" rel="noopener noreferrer" target="_blank">git-scm.com<span class="sr"> (official page, opens a new tab)</span></a></p>
+<p class="q-meta"><span class="q-level" data-level="2">Medium</span><span>Question 22 of 38</span><a class="src" href="https://git-scm.com/book/en/v2/Git-Branching-Rebasing" rel="noopener noreferrer" target="_blank">git-scm.com<span class="sr"> (official page, opens a new tab)</span></a><a href="learn-aitools.html#learn-at-git">Learn it from zero</a></p>
 <figure class="board" data-pic="gen-merge-rebase"><ol style="padding:28px 28px 28px 48px;list-style:decimal"><li>1. Start: main has a new commit B. Your branch has C and D.</li><li>2. git merge: Merge adds one commit M that joins both lines.</li><li>3. git rebase: Rebase copies C and D and puts them after B.</li><li>Both: Merge keeps the true history. Rebase makes one straight line of copies.</li></ol></figure>
 <div class="q-body">
 <section class="q-part part-say"><h3>Say this</h3><p class="q-say">Both bring the changes of two branches together. Merge keeps all commits as they are and adds one merge commit. Rebase copies my commits and puts them after the last commit of main, so the history is one straight line. I never rebase commits that other people already use.</p></section>

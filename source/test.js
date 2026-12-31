@@ -165,6 +165,18 @@ PART.quiz = async open => {
   same(await w.js("return $$('.plan-links a').map(a=>a.getAttribute('href')).filter(h=>!h).length"), 0, 'the links of the plan'); await w.close();
 };
 
+// ---------- AI-Engineer: 60 days, marks for each day, a picture for each week ----------
+PART.engineer = async open => {
+  const plan = require('./ai-engineer.js'), days = plan.weeks.length * 6, p = await open('ai-engineer.html'), press = n => p.js("$('#day-" + n + " .day-done').click()"), head = () => p.js("return [$('[data-day-text]').textContent,$('[data-day-go]').getAttribute('href'),$$('.day[data-done]').length]");
+  same(await p.js("return [$$('.full-week').length,$$('.day').length,$$('.board').length,$$('.day-lessons a').length]"), [plan.weeks.length, days, plan.weeks.length + 1, plan.weeks.flatMap(w => w.days).flatMap(d => d[0].split(' ').filter(Boolean)).length], 'every week, day, picture and lesson');
+  same(await head(), ['0 of ' + days + ' days done', '#day-1', 0], 'at the start'); await press(1); await press(2); same(await head(), ['2 of ' + days + ' days done', '#day-3', 2], 'two days done');
+  await p.go('ai-engineer.html'); same(await head(), ['2 of ' + days + ' days done', '#day-3', 2], 'it is still there after a reload'); same(await p.js("return $('#day-1 .day-done').getAttribute('aria-pressed')"), 'true', 'a screen reader hears it'); await press(1); same(await head(), ['1 of ' + days + ' days done', '#day-1', 1], 'a day can be opened again');
+  await p.js("$$('.day-done').forEach(b=>b.getAttribute('aria-pressed')==='false'&&b.click())"); same(await p.js("return [$('[data-day-go]').hidden,$('[data-day-text]').textContent]"), [true, 'All days are done. Now practise with mock interviews.'], 'the end of the plan');
+  for (let i = 0; i <= plan.weeks.length; i++) { await p.js("$$('.board')[" + i + "].scrollIntoView()"); ok(await p.until("!!$$('.board')[" + i + "].board"), 'picture ' + i + ' is drawn'); } await p.close();
+  for (const width of [360, 768, 1280]) { const w = await open('ai-engineer.html', { width }); same(await w.js('return document.documentElement.scrollWidth<=innerWidth'), true, 'nothing is too wide at ' + width); await w.close(); }
+  const block = "Object.defineProperty(window,'localStorage',{get(){throw new DOMException('blocked','SecurityError')}})", b = await open('ai-engineer.html', { before: block }); await b.js("$('#day-1 .day-done').click()"); ok((await b.js("return $('[data-day-text]').textContent")).startsWith('1 of'), 'without storage: the page works'); await b.close();
+};
+
 // ---------- player: play, pause, steps, speed, end ----------
 PART.player = async open => {
   const p = await open('javascript.html#event-loop'), get = () => p.js("const f=$('.board'),b=f.board;return {step:b.step,count:b.count,state:f.dataset.state,label:$('.bar-play',f).textContent,now:$$('.bar-dot',f).findIndex(d=>d.getAttribute('aria-current')==='step')}"), click = s => p.js(`$('.board ${s}').click()`);
@@ -330,7 +342,7 @@ const THIRDS = 3, fit = (width, pages, third) => async open => { for (const page
   ok(!r[2].length, `${page}: ${r[2].length} of ${r[0]} pictures have no room at board width ${r[1]}`, '\n    ' + r[2].join('\n    ')); good += r[0] - r[2].length; await p.close();
 } };
 const GROUP = {};
-for (const [name, widths] of [['fit-small', [360, 430]], ['fit-middle', [664, 760]], ['fit-big', [924, 1100]]]) GROUP[name] = widths.flatMap(w => [...Array(THIRDS).keys()].map(k => { const id = `fit-${w}-questions-${k + 1}`; PART[id] = fit(w, ['pictures.html'], k); return id; }).concat((PART[`fit-${w}-lessons`] = fit(w, ['code.html', ...HTML.filter(f => /^learn-/.test(f))], 0), `fit-${w}-lessons`)));
+for (const [name, widths] of [['fit-small', [360, 430]], ['fit-middle', [664, 760]], ['fit-big', [924, 1100]]]) GROUP[name] = widths.flatMap(w => [...Array(THIRDS).keys()].map(k => { const id = `fit-${w}-questions-${k + 1}`; PART[id] = fit(w, ['pictures.html'], k); return id; }).concat((PART[`fit-${w}-lessons`] = fit(w, ['code.html', ...HTML.filter(f => /^(learn-|ai-engineer)/.test(f))], 0), `fit-${w}-lessons`)));
 
 // ---------- start ----------
 (async () => {
@@ -340,6 +352,6 @@ for (const [name, widths] of [['fit-small', [360, 430]], ['fit-middle', [664, 76
     console.log(`${failed.length ? 'FAIL' : 'ok  '} ${name}: ${good} good, ${failed.length} bad, ${((Date.now() - t) / 1000).toFixed(0)} s`); failed.forEach(f => console.log('  - ' + f)); process.exit(failed.length ? 1 : 0);
   }
   const names = process.argv.slice(2).flatMap(n => GROUP[n] || [n]), wrong = names.filter(n => !PART[n]); if (wrong.length) { console.log(`No part ${wrong.join(', ')}. Parts: ${Object.keys(PART).join(', ')}`); process.exit(1); }
-  const todo = names.length ? names : ['code', 'text', ...Object.values(GROUP).flat(), 'player', 'practice', 'learn', 'lessons', 'cards', 'quiz', 'pages', 'lists', 'sql', 'data', 'python', 'words']; let bad = 0;
+  const todo = names.length ? names : ['code', 'text', ...Object.values(GROUP).flat(), 'player', 'practice', 'learn', 'lessons', 'cards', 'quiz', 'engineer', 'pages', 'lists', 'sql', 'data', 'python', 'words']; let bad = 0;
   await Promise.all([0, 1, 2].map(async () => { while (todo.length) { const name = todo.shift(); const one = await new Promise(r => fork(__filename, ['--part', name]).on('exit', c => r(c ? 1 : 0))); bad += one; } })); console.log(bad ? `${bad} ${bad === 1 ? 'part has' : 'parts have'} mistakes.` : 'All good.'); process.exit(bad ? 1 : 0);
 })();

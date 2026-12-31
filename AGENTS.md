@@ -29,6 +29,7 @@ What the user asked for, in their words:
 11. "Add a learn section: Python, FastAPI, machine learning, RAG. From the beginning I want to clear all my concepts." With diagrams, flow charts, animation and short memory lines that are easy to understand.
 12. "Also add a flash card quiz, so it is easy to remember." The plan for 11 and 12 is in `LEARN-PLAN.md`.
 13. "Add in Learn: AI engineer, from zero to interview-ready, all from basic to hero. Also add quizzes. Make me ready for a job within 2 months. I also want to learn the AWS cloud." So there are three more courses (SQL, AI Engineer, AWS Cloud), a topic with AWS questions, a quiz page and a plan for 8 weeks.
+14. "I want to learn this in 3 to 2 months instead of 5. Create me this full learn, name it AI-Engineer, and add the basic small things also. I will learn 7-8 hours a day. Also the image, how it works, flow chart. Make me interview ready for this role." So there is the page `ai-engineer.html` and an eighth course, AI Tools and Projects.
 
 **The one rule that decides everything: the picture is the answer.** A person who looks only at the picture for ten seconds must get the right answer. Text supports the picture.
 
@@ -51,7 +52,7 @@ What the user asked for, in their words:
 
 | Role | Owns |
 |---|---|
-| Project manager (the main session) | `AGENTS.md`, `source/check.js`, `source/lessons/courses.js`, `source/plan.js`, joining the parts, last decision |
+| Project manager (the main session) | `AGENTS.md`, `source/check.js`, `source/lessons/courses.js`, `source/plan.js`, `source/ai-engineer.js`, joining the parts, last decision |
 | UI/UX designer | `DESIGN.md`, `assets/style.css`, `assets/fonts/`, `assets/icon.svg`, `source/prototype.html` |
 | Front-end developer | `assets/board.js`, `assets/app.js`, `source/build.js`, `README.md`, all generated `*.html` and `assets/data.js` |
 | Writer: HTML and CSS | `source/questions/html.js`, `source/questions/css.js` |
@@ -74,9 +75,10 @@ What the user asked for, in their words:
 |---|---|
 | `index.html` | A real answer playing on the board at once, then the topics with your progress, then ways to practise |
 | `html.html`, `css.html`, `javascript.html`, `typescript.html`, `react.html`, `nextjs.html`, `python.html`, `fastapi.html`, `databases.html`, `datascience.html`, `machinelearning.html`, `ai.html`, `aws.html`, `general.html` | One question at a time: question, picture, what to say, code, common trap. A list of all questions with search and level filter. Next and Previous |
-| `learn.html` | The way through the seven courses: Python, SQL, FastAPI, Machine Learning, RAG, AI Engineer, AWS Cloud. "Go on" with the next lesson, and the flash cards for today |
-| `learn-python.html`, `learn-sql.html`, `learn-fastapi.html`, `learn-machinelearning.html`, `learn-rag.html`, `learn-aiengineer.html`, `learn-aws.html` | One lesson at a time: picture, simple words, the line to remember, code, two quick questions, links to interview questions. A page is made when its course has a lesson |
+| `learn.html` | The way through the eight courses: Python, SQL, FastAPI, Machine Learning, RAG, AI Engineer, AWS Cloud, AI Tools and Projects. "Go on" with the next lesson, and the flash cards for today |
+| `learn-python.html`, `learn-sql.html`, `learn-fastapi.html`, `learn-machinelearning.html`, `learn-rag.html`, `learn-aiengineer.html`, `learn-aws.html`, `learn-aitools.html` | One lesson at a time: picture, simple words, the line to remember, code, two quick questions, links to interview questions. A page is made when its course has a lesson |
 | `plan.html` | From zero to interview-ready in 8 weeks: the lessons, the project and the practice of each week, with your progress |
+| `ai-engineer.html` | "AI-Engineer": the full-time way, 7 to 8 hours a day. 10 weeks, 60 days, 124 lessons, two projects, a picture for each week and an exam at the end of each week. Each day can be marked as done |
 | `quiz.html` | A quiz from the quick questions of the lessons. Choose a course and 10 or 20 questions. Marks at the end, and the lesson of each mistake |
 | `cards.html` | Flash card quiz. 10 cards in a round. A card you know comes back after 1, 3, 7 and 21 days |
 | `practice.html` | Mock interview. Choose topics, level and number. Read the question, **write your own answer**, press Check. The picture plays, your points are ticked and give marks. At the end: a marked paper with the total, your answers, the right answers and the points you missed |
@@ -211,7 +213,7 @@ A result is written as text: values of a row joined by `, `, rows by ` / `, NULL
 
 ## 7b. Lessons and flash cards
 
-`source/lessons/courses.js` has the names and the order of all lessons. A lesson without text is grey on `learn.html`. The text is in `source/lessons/python.js`, `sql.js`, `fastapi.js`, `machinelearning.js`, `rag.js`, `aiengineer.js` and `aws.js`:
+`source/lessons/courses.js` has the names and the order of all lessons. A lesson without text is grey on `learn.html`. The text is in `source/lessons/python.js`, `sql.js`, `fastapi.js`, `machinelearning.js`, `rag.js`, `aiengineer.js`, `aws.js` and `aitools.js`:
 ```js
 {
   id: 'learn-py-names',               // the same id as in courses.js
@@ -232,7 +234,7 @@ A result is written as text: values of a row joined by `, `, rows by ` / `, NULL
 ```
 `hide` makes a card with a picture: the first text becomes `?`, the others disappear. Each text must be in the picture exactly once. `step` is the step to show; without it the last one.
 
-`prints` works for Python and for SQL. SQL runs on SQLite: each row is one line, its values joined by `, `. Python code may import numpy, pandas, sklearn, fastapi, pydantic, sqlalchemy, sqlmodel, httpx, jwt, pytest, boto3 and moto when you run the check with `DATA_PYTHON=/path/to/python`. An API can be tested with `TestClient` and `print`. For everything else use `result`, only with what you really ran or what the official page shows.
+`prints` works for Python and for SQL. SQL runs on SQLite: each row is one line, its values joined by `, `. Python code may import numpy, pandas, sklearn, fastapi, pydantic, sqlalchemy, sqlmodel, httpx, jwt, pytest, boto3, moto, langchain_core, langgraph, langfuse and mcp when you run the check with `DATA_PYTHON=/path/to/python`. An API can be tested with `TestClient` and `print`. For everything else use `result`, only with what you really ran or what the official page shows.
 
 The quiz page uses the same `check` questions without the picture next to them. So each question must make sense alone.
 

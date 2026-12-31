@@ -742,6 +742,33 @@ code:not(pre code,.widget-css code){padding:.08em .32em;border-radius:4px;backgr
 .course-way+h3,.course p+h3{margin:28px 0 8px;font-size:1.1875rem}
 .course>div>p{max-width:44rem;line-height:1.5}
 .plan-course{color:var(--ink-2)}
+/* AI-Engineer: the full-time plan */
+.today .days-line{flex-basis:100%}
+.full-part{margin-bottom:64px}
+.full-part h2{font-size:1.75rem;letter-spacing:-.02em;margin-bottom:12px}
+.week-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 32px}
+.week-list a{display:block;min-height:44px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.week-goal{font-size:1.25rem;margin-bottom:16px}
+.days{margin-top:36px}
+.day{padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--head) + 12px)}
+.day-head{display:flex;align-items:center;gap:14px}
+.day-head h3{font-size:1.375rem;letter-spacing:-.01em}
+.day-exam{padding:2px 10px;border:2px solid var(--wait);border-radius:99px;font-size:.9375rem;font-weight:600}
+.day-head .btn{margin-left:auto}
+.day[data-done] .day-done{border-color:var(--good);background:var(--good-wash)}
+.day[data-next]>.day-head h3{text-decoration:underline 3px var(--now);text-underline-offset:6px}
+.day h4{margin:14px 0 4px;font-size:1rem;color:var(--ink-2)}
+.day p{max-width:44rem;line-height:1.5}
+.day-lessons li,.day-say li{padding:5px 0;line-height:1.4}
+.day-lessons a{font-weight:700}
+.day-lessons li[data-mark=known]::after{content:"";display:inline-block;width:15px;height:15px;margin-left:8px;vertical-align:-2px;background:var(--good);mask:var(--i-yes) center/contain no-repeat}
+.week-done{margin-top:28px;padding:18px 22px;border:2.5px solid var(--ink);border-radius:10px;max-width:44rem}
+.week-done h3{font-size:1.1875rem;margin-bottom:8px}
+.week-done li{padding:5px 0 5px 28px;position:relative;line-height:1.45}
+.week-done li::before{content:"";position:absolute;left:0;top:8px;width:16px;height:16px;border:2px solid var(--ink-3);border-radius:4px}
+.plan-day .full-asked li{grid-template-columns:minmax(0,1fr) 7em}
+.full-asked a{font-weight:600}
+.full-end{margin-top:72px}
 .plan-links{display:flex;flex-wrap:wrap;gap:4px 24px}
 .plan-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .quiz-from{margin-bottom:8px;font-weight:600;color:var(--ink-2)}

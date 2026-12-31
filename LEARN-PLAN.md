@@ -246,3 +246,11 @@ Step 1 is small on purpose. If the form of a lesson is wrong, we change 3 lesson
 - **`quiz.html`:** the two quick questions of each lesson, mixed. One try for each question, marks at the end, then only the mistakes again.
 - **`plan.html`:** 8 weeks, about two hours a day, 104 lessons. Eight machine learning lessons are left out, because AI engineer interviews need them less. The weeks are in `source/plan.js`.
 - **One honest point:** nobody can be ready for every question in 8 weeks. The plan makes the usual questions safe, and gives one real project to talk about.
+
+## 10. Added on 31 December 2026
+
+- **An eighth course, AI Tools and Projects** (20 lessons): terminal, Git, keys, prompts, Postgres, pgvector, LangChain, LangGraph, Langfuse, MCP, GitHub Actions, and the two projects step by step. Together there are now 8 courses with 132 lessons.
+- **`ai-engineer.html`, named AI-Engineer:** 10 weeks, 6 days a week, 7 to 8 hours a day, 124 lessons, each one once. The weeks are in `source/ai-engineer.js`. It is the fast way. `plan.html` is the way for two hours a day.
+- **Two projects:** a study assistant that answers from a PDF and shows the page, and a booking agent for a clinic.
+- **Eight more AI questions** about these tools and projects.
+- **What was not tried:** no lesson code ran against a paid model or a real AWS account.

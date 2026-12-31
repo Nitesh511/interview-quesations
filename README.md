@@ -11,8 +11,9 @@ Double-click `index.html`. The site opens in your browser.
 | Page | What you do there |
 | --- | --- |
 | A topic, for example `react.html` | Read one question at a time: picture, spoken answer, code, common trap |
-| `learn.html` | Learn Python, SQL, FastAPI, machine learning, RAG, AI engineering and AWS from zero, one small lesson at a time |
+| `learn.html` | Learn Python, SQL, FastAPI, machine learning, RAG, AI engineering, AWS and the AI tools from zero, one small lesson at a time |
 | `plan.html` | From zero to interview-ready in 8 weeks: lessons, one project and practice for each week. The weeks are in `source/plan.js` |
+| `ai-engineer.html` | AI-Engineer: 10 weeks of 7 to 8 hours a day, day by day, with two projects and an exam every week. The days are in `source/ai-engineer.js` |
 | `quiz.html` | A quiz from the questions of the lessons, with marks and the lesson for each mistake |
 | `cards.html` | Flash card quiz. A card that you know comes back after 1, 3, 7 and 21 days |
 | `practice.html` | Mock interview. Write your answer, then compare it with the picture |

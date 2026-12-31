@@ -1,5 +1,5 @@
-// The way through the seven courses. A lesson that has no text yet is shown in grey on learn.html.
-// [id, title, true when the lesson is in the 2-month plan (source/plan.js)]
+// The way through the eight courses. A lesson that has no text yet is shown in grey on learn.html.
+// [id, title, true when the lesson is in the 8-week plan (source/plan.js). The AI-Engineer plan (source/ai-engineer.js) names its lessons itself]
 module.exports = [
   { id: 'python', name: 'Python', text: 'From the first line to classes, async and tests', lessons: [
     ['learn-py-how-it-runs', 'How Python runs your file', true],
@@ -126,5 +126,27 @@ module.exports = [
     ['learn-aws-bedrock', 'Bedrock: AI models on AWS', true],
     ['learn-aws-deploy', 'CI/CD and infrastructure as code', true],
     ['learn-aws-design', 'Design: a RAG app on AWS', true],
+  ] },
+  { id: 'aitools', name: 'AI Tools and Projects', text: 'Git, Postgres, LangChain, LangGraph, Langfuse, MCP, and two projects to show', lessons: [
+    ['learn-at-terminal', 'The terminal', false],
+    ['learn-at-git', 'Git: save every step', false],
+    ['learn-at-keys', 'API keys and .env', false],
+    ['learn-at-prompt', 'A prompt that works', false],
+    ['learn-at-postgres', 'Postgres in Docker', false],
+    ['learn-at-pgvector', 'pgvector: search by meaning in SQL', false],
+    ['learn-at-pdf', 'Study assistant 1: read the PDF', false],
+    ['learn-at-cite', 'Study assistant 2: the page, or “I don’t know”', false],
+    ['learn-at-quiz', 'Study assistant 3: make a quiz', false],
+    ['learn-at-langchain', 'LangChain: the same with ready parts', false],
+    ['learn-at-testset', '50 test questions', false],
+    ['learn-at-compare', 'Before and after, with numbers', false],
+    ['learn-at-langfuse', 'Langfuse: see every step', false],
+    ['learn-at-langgraph', 'LangGraph: an agent as a graph', false],
+    ['learn-at-pause', 'Pause and ask a person', false],
+    ['learn-at-booking', 'Booking agent: ask, confirm, book', false],
+    ['learn-at-mcpserver', 'Build your own MCP server', false],
+    ['learn-at-inject', 'Stop hidden orders', false],
+    ['learn-at-actions', 'GitHub Actions: test every push', false],
+    ['learn-at-coding', 'The coding interview', false],
   ] },
 ];
